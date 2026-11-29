@@ -68,7 +68,7 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
 .terms{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px}.term{background:#fff;border:1px solid var(--line);border-radius:13px;padding:12px 16px;font-size:13px;line-height:1.75}.term b{display:block;font-size:14px;color:#1d5c5c}.term a{font-size:12px}
 @media(max-width:590px){.terms{grid-template-columns:1fr}}
 .note-s{font-size:12px;color:var(--sub);line-height:1.8;margin:12px 0 0}
-.matrix{margin-top:20px;padding:24px 26px}.matrix h3{margin:0 0 4px;font-size:17px}.mx{display:grid;grid-template-columns:110px 1fr 1fr;gap:8px;margin-top:14px}.mx .hd{font-size:12px;font-weight:850;color:#325d61;text-align:center;align-self:end;padding:4px}.mx .rh{font-size:12px;font-weight:850;color:#325d61;display:flex;align-items:center}.mx .q{border-radius:12px;padding:13px 14px;font-size:12.5px;line-height:1.8}.mx .q b{display:block;font-size:13px;margin-bottom:3px}.q1{background:#e8f6f2}.q2{background:#eef5fb}.q3{background:#fff6e9}.q4{background:#fff2eb}
+.matrix{margin-top:20px;padding:24px 26px}.matrix h3{margin:0 0 4px;font-size:17px}.mx{display:grid;grid-template-columns:110px 1fr 1fr;gap:8px;margin-top:14px}.mx .hd{font-size:12px;font-weight:850;color:#325d61;text-align:center;align-self:end;padding:4px}.mx .rh{font-size:12px;font-weight:850;color:#325d61;display:flex;align-items:center}.mx .q{border-radius:12px;padding:13px 14px;font-size:12.5px;line-height:1.8}.mx .q b{display:block;font-size:13px;margin-bottom:3px}.q1{background:#f1f6fb}.q1 b{color:#2c6489}.q2{background:#fff6ee}.q2 b{color:#a0502f}.q3{background:#b9d3ea;color:#22323a}.q3 b{color:#1e4d78}.q4{background:#f3be9c;color:#22323a}.q4 b{color:#7e3417}.mx .hd.g{color:#2c6489}.mx .hd.c{color:#a0502f}.mx .rh small{font-weight:600;color:#567078;margin-right:4px}
 @media(max-width:590px){.mx{grid-template-columns:1fr 1fr}.mx .corner{display:none}.mx .rh{grid-column:1/-1;margin-top:6px}.resil{padding:19px}.matrix{padding:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 @media print{
@@ -184,11 +184,12 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
   <tr><td>Tolerance（耐病性）</td><td>病原体負荷・病原体の種類と、発育・疾病転帰との関係</td><td>病原体負荷による健康被害の程度を評価。重症化しやすい病原体種かどうかも考慮</td></tr>
   <tr><td>Resilience（レジリエンス）</td><td>胸囲充足率、疾病発生状況など</td><td>曝露がある環境で健康・発育を維持する能力を考察</td></tr>
  </tbody></table></div>
- <div class="matrix card"><div class="eyebrow" style="margin-bottom:6px">Concept map</div><h3>胸囲充足率 × PSP検出率：概念的な解釈</h3>
-  <div class="mx"><div class="corner"></div><div class="hd">PSP検出率が低い</div><div class="hd">PSP検出率が高い</div>
-   <div class="rh">胸囲充足率が高い</div><div class="q q1"><b>曝露が少ない、または増殖が抑えられている</b>Resistanceが働いている可能性</div><div class="q q2"><b>検出されても健康を維持</b>Toleranceを含むレジリエンスが良好な可能性</div>
-   <div class="rh">胸囲充足率が低い</div><div class="q q3"><b>病原体以外の要因を疑う</b>栄養・飼養環境、既往感染や他の病原体が発育に影響している可能性</div><div class="q q4"><b>検出と発育不良が重なる</b>病原体負荷、宿主の状態、飼養環境を総合的に検討</div>
+ <div class="matrix card"><div class="eyebrow" style="margin-bottom:6px">Concept map</div><h3>PSP検出率 × 胸囲充足率：概念的な解釈</h3>
+  <div class="mx"><div class="corner"></div><div class="hd g">胸囲充足率が高い（子牛の状態が良好）</div><div class="hd c">胸囲充足率が低い（子牛に課題）</div>
+   <div class="rh"><span><small>PSP検出率</small>低い</span></div><div class="q q1"><b>曝露が少ない、または増殖が抑えられている</b>Resistanceが働いている可能性</div><div class="q q2"><b>病原体以外の要因を疑う</b>栄養・飼養環境、既往感染や他の病原体が発育に影響している可能性</div>
+   <div class="rh"><span><small>PSP検出率</small>高い</span></div><div class="q q3"><b>検出されても健康を維持</b>Toleranceを含むレジリエンスが良好な可能性</div><div class="q q4"><b>検出と発育不良が重なる</b>病原体負荷、宿主の状態、飼養環境を総合的に検討</div>
   </div>
+  <p class="note-s">色は子牛の状態（青＝良好、橙＝課題）、濃さは検出率（淡い＝低い、濃い＝高い）を表します。農家向けの農場プロファイルレポートの「この農場の総合的な読み解き」は、この図を「要注意病原体（<i>M. bovis</i>・BCoV・BRSV）の曝露圧 × 子牛の免疫力（育ち・発病・重症化）」に置き換え、同じ向き・同じ色で、状態と次に取れる行動を示したものです。レポートのマスを指しながら、この図で理由を説明できます。</p>
   <p class="note-s">※ 農場プロファイルを解釈するための模式図です。どの象限に入ったかだけで、ResistanceやToleranceを測定できたという意味ではありません。検出率は同じ病原体の中で比べます。Ct値による定量（鼻咽頭スワブの回収率で補正する方法）は検討中のため、現時点では検出率で読みます。採材をくり返しても検出率が高い場合は、感染・増殖を十分に抑えられていない状態に近いと考えます。</p>
  </div>
 </section>
