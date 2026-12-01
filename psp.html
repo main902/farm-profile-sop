@@ -321,7 +321,7 @@ svg.fg{width:100%;height:auto;display:block}svg.fg text{paint-order:stroke fill;
  <p class="intro">農場プロファイルでは、健常牛のPSP検出状況と胸囲充足率（子牛の発育を胸囲で評価する指標）を<strong>組み合わせ</strong>、病原体への曝露や子牛の健康維持能力に関する情報を捉えます。さらに、BRDC・下痢症の発生状況や飼養管理情報と照らし合わせることで、農場ごとの強みと課題を考え、実行可能なカイゼンにつなげます。</p>
  <div class="graph-card card">
   <div>
-   <svg viewBox="0 0 560 380" role="img" aria-label="農場プロファイルをグラフで読む4ステップの図。①PSPでX軸の位置を決め、②病原体の種類で傾きを決め、③記録や胸囲充足率などで傾きを補正し、④補正した線との交点から左へ進んで健康状態を読む。補正前の線では発症ラインより上でも、補正すると下回ることがある。">
+   <svg viewBox="0 0 560 380" role="img" aria-label="農場プロファイルをグラフで読む5ステップの図。①PSPでX軸の位置を決め、②胸囲充足率と聞き取りで基礎体力（Y切片）を推定し、③病原体の種類で傾きを決め、④記録やストレス要因で傾きを補正し、⑤補正した線との交点から左へ進んで健康状態を読む。補正前の線では発症ラインより上でも、補正すると下回ることがある。">
     <rect x="72" y="196" width="468" height="104" fill="#fff3e6"/>
     <line x1="72" y1="196" x2="540" y2="196" stroke="#c0763a" stroke-width="2" stroke-dasharray="7 5"/>
     <text x="536" y="188" text-anchor="end" font-size="13" font-weight="700" fill="#a0602a">発症ライン</text>
@@ -337,27 +337,30 @@ svg.fg{width:100%;height:auto;display:block}svg.fg text{paint-order:stroke fill;
     <circle cx="72" cy="196" r="7" fill="#29454c"/>
     <circle cx="260" cy="300" r="8" fill="#183f49"/>
     <text x="236" y="116" text-anchor="end" font-size="12.5" font-weight="700" fill="#4f6166">補正前</text>
-    <text x="536" y="150" text-anchor="end" font-size="13" font-weight="800" fill="#4f6166">② 病原体の傾き</text>
-    <text x="384" y="250" font-size="13" font-weight="800" fill="#9a5a22">③ 補正した線</text>
-    <text x="96" y="222" font-size="13" font-weight="800" fill="#29454c">④ 交点から左へ</text>
+    <text x="536" y="150" text-anchor="end" font-size="13" font-weight="800" fill="#2c6489">③ 病原体の傾き</text>
+    <text x="384" y="250" font-size="13" font-weight="800" fill="#9a5a22">④ 補正した線</text>
+    <text x="96" y="222" font-size="13" font-weight="800" fill="#1d6a5f">⑤ 交点から左へ</text>
+    <circle cx="72" cy="60" r="7" fill="#1d6a5f" stroke="#fff" stroke-width="2"/>
+    <text x="86" y="48" font-size="13" font-weight="800" fill="#1d6a5f">← ② 基礎体力（Y切片）</text>
     <line x1="72" y1="30" x2="72" y2="300" stroke="#29454c" stroke-width="2"/>
     <line x1="72" y1="300" x2="545" y2="300" stroke="#29454c" stroke-width="2"/>
     <path d="M545 300 l-9 -5 v10z" fill="#29454c"/>
     <text x="60" y="44" text-anchor="end" font-size="12" fill="#567078">良い</text>
     <text x="60" y="296" text-anchor="end" font-size="12" fill="#567078">悪い</text>
     <text transform="translate(30 170) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#29454c">Y：健康状態（発症リスク）</text>
-    <text x="260" y="326" text-anchor="middle" font-size="13" font-weight="800" fill="#183f49">① PSPでX軸の位置</text>
+    <text x="260" y="326" text-anchor="middle" font-size="13" font-weight="800" fill="#2c6489">① PSPでX軸の位置</text>
     <text x="306" y="356" text-anchor="middle" font-size="13" font-weight="700" fill="#29454c">X：子牛が保有している病原体（量）</text>
    </svg>
   </div>
-  <div class="gtxt"><div class="eyebrow" style="margin-bottom:6px">Reading in 4 steps</div><h3>農場プロファイルを、グラフで読む4ステップ</h3>
+  <div class="gtxt"><div class="eyebrow" style="margin-bottom:6px">Reading in 5 steps</div><h3>農場プロファイルを、グラフで読む5ステップ</h3>
    <ol class="steps4">
-    <li><b class="n">1</b><span><strong>X軸の位置を決める</strong>PSP：要注意病原体が何頭中何頭から検出されたか</span></li>
-    <li><b class="n">2</b><span><strong>傾きを決める</strong>検出された病原体の種類（要注意病原体：<i>M. bovis</i>・BCoV は傾きが急）</span></li>
-    <li><b class="n">3</b><span><strong>傾き・切片の補正を検討する</strong>発症・治療記録、胸囲充足率（土台＋これまでの病気の影響）、聞き取り・気象（ストレス要因・飼養管理）を考慮。土台が薄い農場では切片が低くなる。1つの農場の1点だけでは、傾きが急なのか切片が低いのか区別できないので、これらを総合して検討する</span></li>
-    <li><b class="n">4</b><span><strong>健康状態（Y軸）を読む</strong>補正した線との交点から左へ進み、発症リスクを読む</span></li>
+    <li><b class="n">1</b><span><strong>X軸の位置を決める</strong><b>PSP</b>：要注意病原体が何頭中何頭から検出されたか</span></li>
+    <li><b class="n">2</b><span><strong>基礎体力（Y切片）を推定する</strong><b>胸囲充足率</b>と、<b>聞き取り</b>（母牛管理・栄養・初乳など）から、線の出発点の高さを考える</span></li>
+    <li><b class="n">3</b><span><strong>傾きを決める</strong>病原体の種類（要注意病原体：<i>M. bovis</i>・BCoV は傾きが急）</span></li>
+    <li><b class="n">4</b><span><strong>傾きの補正を検討する</strong><b>発症・治療記録</b>、<b>聞き取り・気象</b>（ストレス要因）、胸囲充足率（これまでの病気の影響）を考慮。胸囲充足率には基礎体力と傾きの影響の両方が混ざり、1つの農場の1点だけでは区別できないので、これらを総合して検討する</span></li>
+    <li><b class="n">5</b><span><strong>健康状態（Y軸）を読む</strong><b>補正した線</b>との交点から左へ進み、発症リスクを読む</span></li>
    </ol>
-   <p class="note-s" style="margin-top:14px">補正前の線では健康に見える農場でも、胸囲充足率が低くストレス要因が重なっていれば、補正すると発症ラインを下回ることがあります。X軸と傾きを分けて読むと、発症リスクが高い理由が<b>曝露圧なのか、子牛の力なのか</b>が分かり、対策の向きが決まります（X軸が右 → 曝露圧を下げる／傾きが急 → ストレス要因を重ねない・飼養管理を見直す）。</p>
+   <p class="note-s" style="margin-top:14px">補正前の線では健康に見える農場でも、補正すると発症ラインを下回ることがあります。<b>X軸・基礎体力（Y切片）・傾きを分けて読む</b>と、発症リスクが高い理由が分かり、対策の向きが決まります（X軸が右 → 曝露圧を下げる／基礎体力が低い → 母牛管理・栄養・初乳を見直す／傾きが急 → ストレス要因を減らす）。</p>
   </div>
  </div>
  <div class="profile-intro card">
@@ -564,7 +567,7 @@ svg.fg{width:100%;height:auto;display:block}svg.fg text{paint-order:stroke fill;
   <div class="cyc-goal"><b class="english">GOAL</b><span>子牛の感染症を減らし、農場の生産性を上げる</span></div>
   <div class="cycle">
    <div class="cy on"><span class="k english">Observe</span><h4>農場プロファイルで現状把握</h4><p>PSP・胸囲充足率・発症記録・聞き取り（遠隔アセスメント）。</p><span class="flag">ものさし</span></div>
-   <div class="cy"><span class="k english">Plan</span><h4>X軸と傾きを分けて読み、対策を決める</h4><p>X軸が右 → 曝露圧を下げる／傾きが急 → ストレス要因を減らす・飼養管理を見直す。</p></div>
+   <div class="cy"><span class="k english">Plan</span><h4>X軸・基礎体力・傾きを分けて読み、対策を決める</h4><p>X軸が右 → 曝露圧を下げる／基礎体力が低い → 母牛管理・栄養・初乳を見直す／傾きが急 → ストレス要因を減らす。</p></div>
    <div class="cy"><span class="k english">Do</span><h4>決めた対策を実行する</h4><p>曝露圧を下げる・子牛の力（レジリエンス）を支える。できる対策から。</p></div>
    <div class="cy on"><span class="k english">Check</span><h4>同じものさしで、前と後を比べる</h4><p>再プロファイル：同じパッケージで前回と比べる。</p><span class="flag">ものさし</span></div>
    <div class="cy"><span class="k english">Act</span><h4>続けるか、変えるか</h4><p>効果のあった対策は継続した農場管理へ。変化がなければ見直す。</p></div>
