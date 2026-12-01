@@ -86,9 +86,10 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
 .hgr{display:grid;grid-template-columns:190px minmax(0,1fr);gap:24px;align-items:center}.stack{width:150px;margin:0 auto}.stack .cut{height:58px;border:2px dashed #c0763a;border-bottom:0;background:#fff3e6;border-radius:8px 8px 0 0;display:grid;place-items:center;font-size:11px;font-weight:800;color:#9a5a22;text-align:center;line-height:1.4}.stack .kept{height:150px;background:#1f6a5f;color:#fff;border-radius:0 0 8px 8px;display:grid;place-items:center;font-size:13px;font-weight:850;text-align:center;line-height:1.5}.stack-cap{text-align:center;font-size:12px;font-weight:800;color:#1d5c5c;margin-top:8px;line-height:1.5}
 .steepen{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}.steepen .s{border-radius:13px;padding:15px 17px}.steepen .s b{display:block;font-size:15px;margin-bottom:4px}.steepen .s p{margin:0;font-size:12.5px;line-height:1.8;color:var(--ink2)}.steepen .s.st{background:#fdf0e3}.steepen .s.st b{color:#9a5a22}.steepen .s.pt{background:#eaf2f8}.steepen .s.pt b{color:#2c6489}
 .issues{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.issue{background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px 20px}.issue small{display:block;font-size:10.5px;font-weight:900;letter-spacing:.06em;color:#a0652a}.issue h4{margin:4px 0 8px;font-size:16px}.issue ul{margin:0;padding-left:1.2em;font-size:12.5px;line-height:1.85;color:var(--ink2)}.future{margin-top:14px;background:#183f49;color:#e5f5ef;border-radius:16px;padding:22px 26px}.future h4{margin:0 0 8px;font-size:17px;color:#fff}.future ul{margin:0;padding-left:1.2em;font-size:13px;line-height:1.9}.future p{margin:10px 0 0;font-size:13.5px;font-weight:800;color:#bde9de}
+svg.fg{width:100%;height:auto;display:block}svg.fg text{paint-order:stroke fill;stroke:#fff;stroke-width:4px;stroke-linejoin:round}.case-graph.cg2{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:16px;align-items:center;background:#fff}.case-graph.cg2 p{margin:0}.fg-over{margin-top:20px}.fg-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.fgc{border:1px solid var(--line);border-radius:13px;padding:12px;background:#fff}.fgc h4{margin:0 0 4px;font-size:14px}.fgc h4 small{display:block;font-size:11px;color:var(--sub);font-weight:600}.fgc ul{margin:6px 0 0;padding-left:1.1em;font-size:11.5px;line-height:1.7;color:var(--ink2)}.fgc li.r{font-weight:800;color:#a0502f}.fgc li.r.ok{color:#2c6489}
 .case-graph{margin:0 0 18px;padding:12px 16px;border-radius:10px;background:#f4f7fa;border:1px solid #dfe8ef;font-size:13px;line-height:1.8;color:#29454c}.case-graph b{color:#2c6489;margin-right:6px}
-@media(max-width:820px){.hgr,.steepen,.issues{grid-template-columns:1fr}.cycle{grid-template-columns:1fr}.cy:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-15px;transform:translateX(-50%)}.graph-card{grid-template-columns:1fr}.types,.why-row{grid-template-columns:1fr}.measure{grid-template-columns:1fr}.measure .arr{transform:rotate(90deg);line-height:1}}
-@media(max-width:590px){.cyc,.graph-card{padding:18px}.cyc-goal{flex-direction:column;align-items:flex-start;gap:2px}}
+@media(max-width:820px){.fg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hgr,.steepen,.issues{grid-template-columns:1fr}.cycle{grid-template-columns:1fr}.cy:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-15px;transform:translateX(-50%)}.graph-card{grid-template-columns:1fr}.types,.why-row{grid-template-columns:1fr}.measure{grid-template-columns:1fr}.measure .arr{transform:rotate(90deg);line-height:1}}
+@media(max-width:590px){.case-graph.cg2,.fg-grid{grid-template-columns:1fr}.cyc,.graph-card{padding:18px}.cyc-goal{flex-direction:column;align-items:flex-start;gap:2px}}
 @media print{.cyc,.graph-card,.types,.measure,.why-row{break-inside:avoid}.cycle{grid-template-columns:repeat(5,1fr)}.cy:not(:last-child)::after{content:"→";left:auto;right:-14px;top:50%;bottom:auto;transform:translateY(-50%)}.graph-card{grid-template-columns:1.08fr .92fr}.types{grid-template-columns:repeat(3,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 @media print{
@@ -399,7 +400,19 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
   <div class="case-panels">
    <article class="case-panel card" role="tabpanel" id="panel-a" aria-labelledby="tab-a" tabindex="0">
     <div class="case-heading"><div><h3>病原体も多く、発症・重症化も多い農場</h3><p>複数の病原体が検出され、子牛の健康状態も低い</p></div><span class="case-number">農場 A</span></div>
-    <div class="case-graph"><b>グラフでは</b>要注意病原体でX軸が右寄り、胸囲充足率の低さと発症・重症化の多さから傾きも急。発症Aと発症Bの両方の型が重なっている。</div>
+    <div class="case-graph cg2"><svg class="fg" viewBox="0 0 300 215" role="img" aria-label="農場Aの模式図。X軸が右、切片が低く、傾きが急で、発症ラインより深く下回る。">
+<rect x="40" y="120" width="245" height="60" fill="#fff3e6"/>
+<line x1="40" y1="120" x2="285" y2="120" stroke="#c0763a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="282" y="113" text-anchor="end" font-size="10" font-weight="700" fill="#a0602a">発症ライン</text>
+<line x1="40" y1="45" x2="285" y2="180" stroke="#aab6b8" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="40" y1="70" x2="217" y2="180" stroke="#d08a45" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="240" y1="180" x2="240" y2="180" stroke="#29454c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="240" y1="180" x2="46" y2="180" stroke="#a0502f" stroke-width="1.8"/>
+<circle cx="40" cy="180" r="5" fill="#a0502f"/><circle cx="240" cy="180" r="4" fill="#a0502f"/><circle cx="240" cy="180" r="5" fill="#183f49"/>
+<text x="46" y="110" font-size="10" font-weight="800" fill="#a0502f">農場A</text>
+<line x1="40" y1="15" x2="40" y2="180" stroke="#29454c" stroke-width="1.5"/><line x1="40" y1="180" x2="288" y2="180" stroke="#29454c" stroke-width="1.5"/>
+<text transform="translate(22 100) rotate(-90)" text-anchor="middle" font-size="10" fill="#29454c">健康状態</text>
+<text x="165" y="200" text-anchor="middle" font-size="10" fill="#29454c">要注意病原体の保有量（PSP）</text></svg><p><b>グラフでは</b>要注意病原体（BCoV・<i>M. bovis</i>）が高陽性でX軸が右。要注意病原体なので傾きは急で、胸囲充足率が低い（切片が低い）うえにストレス要因でさらに急。発症ラインより深く下＝重症化も多い（発症Aと発症Bの両方の型）。</p></div>
     <div class="case-facts"><div class="fact"><span class="fact-label">BCoV / M. bovis</span><span class="fact-value high">高陽性</span></div><div class="fact"><span class="fact-label">Eimeria</span><span class="fact-value high">高陽性</span></div><div class="fact"><span class="fact-label">胸囲充足率</span><span class="fact-value high">低い</span></div><div class="fact"><span class="fact-label">BRDC・下痢症</span><span class="fact-value high">多い</span></div><div class="fact"><span class="fact-label">重症化・死亡</span><span class="fact-value high">多い</span></div><div class="fact"><span class="fact-label">総合的な印象</span><span class="fact-value high">要重点改善</span></div></div>
     <div class="case-insight"><strong>この農場の読み取り：</strong>病原体の検出と、発育・疾病の悪化が重なっています。曝露の多さ、感染・増殖の制御、飼養管理に、複合的な課題がある可能性があります。</div>
     <div class="case-three"><div class="vcard"><small>01 / EXPOSURE</small><b>曝露圧が高そう</b><p>BCoV・M. bovis・Eimeriaの複数が高陽性。</p></div><div class="vcard"><small>02 / RESILIENCE</small><b>健康維持に課題</b><p>PSP高陽性に、胸囲充足率の低さと発症の多さが重なる。</p></div><div class="vcard"><small>03 / SEVERITY</small><b>重症化も多い</b><p>発症後の重症化や死亡も多い。耐病性の低さ、重症化しやすい病原体の関与、治療の遅れを検討。</p></div></div>
@@ -409,7 +422,19 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
    </article>
    <article class="case-panel card" role="tabpanel" id="panel-b" aria-labelledby="tab-b" tabindex="0" hidden>
     <div class="case-heading"><div><h3><i>M. bovis</i>がほぼ陰性なのに、発症は多い農場</h3><p>BCoV・Eimeriaの検出が多く、胸囲充足率が低い</p></div><span class="case-number">農場 B</span></div>
-    <div class="case-graph"><b>グラフでは</b><i>M. bovis</i> ではX軸が左、BCoV では右寄り。胸囲充足率が低く発症が多いことから傾きが急で、BCoVの曝露圧とストレス要因の両面が考えられる。</div>
+    <div class="case-graph cg2"><svg class="fg" viewBox="0 0 300 215" role="img" aria-label="農場Bの模式図。X軸がやや右、切片が低く、傾きが急で、発症ラインを下回る。">
+<rect x="40" y="120" width="245" height="60" fill="#fff3e6"/>
+<line x1="40" y1="120" x2="285" y2="120" stroke="#c0763a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="282" y="113" text-anchor="end" font-size="10" font-weight="700" fill="#a0602a">発症ライン</text>
+<line x1="40" y1="45" x2="285" y2="180" stroke="#aab6b8" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="40" y1="70" x2="240" y2="180" stroke="#d08a45" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="190" y1="180" x2="190" y2="152" stroke="#29454c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="190" y1="152" x2="46" y2="152" stroke="#a0502f" stroke-width="1.8"/>
+<circle cx="40" cy="152" r="5" fill="#a0502f"/><circle cx="190" cy="152" r="4" fill="#a0502f"/><circle cx="190" cy="180" r="5" fill="#183f49"/>
+<text x="46" y="110" font-size="10" font-weight="800" fill="#a0502f">農場B</text>
+<line x1="40" y1="15" x2="40" y2="180" stroke="#29454c" stroke-width="1.5"/><line x1="40" y1="180" x2="288" y2="180" stroke="#29454c" stroke-width="1.5"/>
+<text transform="translate(22 100) rotate(-90)" text-anchor="middle" font-size="10" fill="#29454c">健康状態</text>
+<text x="165" y="200" text-anchor="middle" font-size="10" fill="#29454c">要注意病原体の保有量（PSP）</text></svg><p><b>グラフでは</b>BCoVが高陽性でX軸がやや右。要注意病原体なので傾きは急。胸囲充足率が低く切片も低いため、発症ラインを下回る。<i>M. bovis</i> はほぼ陰性で、その分X軸は抑えられている。</p></div>
     <div class="case-facts"><div class="fact"><span class="fact-label"><i>M. bovis</i></span><span class="fact-value low">ほぼ陰性</span></div><div class="fact"><span class="fact-label">BCoV / Eimeria</span><span class="fact-value high">高陽性</span></div><div class="fact"><span class="fact-label">胸囲充足率</span><span class="fact-value high">低い</span></div><div class="fact"><span class="fact-label">疾病発症</span><span class="fact-value high">多い</span></div><div class="fact"><span class="fact-label">重症化・死亡</span><span class="fact-value low">少ない</span></div><div class="fact"><span class="fact-label">総合的な印象</span><span class="fact-value mid">発症対策が中心</span></div></div>
     <div class="case-insight"><strong>この農場の読み取り：</strong>子牛の健康維持に課題がありそうでも、<i>M. bovis</i>はほぼ検出されません。<strong><i>M. bovis</i>への曝露が少ない、または増殖が制御されている</strong>可能性があり、この点は農場の強みと考えられます。他の病原体への曝露と、子牛の健康維持能力が改善の焦点です。</div>
     <div class="case-three"><div class="vcard"><small>01 / EXPOSURE</small><b>病原体ごとに差</b><p><i>M. bovis</i>は低い一方、BCoV・Eimeriaは高陽性。</p></div><div class="vcard"><small>02 / RESILIENCE</small><b>健康維持に課題</b><p>胸囲充足率が低く、発症も多い。</p></div><div class="vcard"><small>03 / SEVERITY</small><b>重篤化は少ない</b><p>発症は多いものの、重症化・死亡は低い水準。耐病性のほか、早期治療の効果も考えられる。</p></div></div>
@@ -419,7 +444,19 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
    </article>
    <article class="case-panel card" role="tabpanel" id="panel-c" aria-labelledby="tab-c" tabindex="0" hidden>
     <div class="case-heading"><div><h3><i>M. bovis</i>が陽性でも、健康状態が良好な農場</h3><p>病原体検出と疾病発生が必ずしも一致しない</p></div><span class="case-number">農場 C</span></div>
-    <div class="case-graph"><b>グラフでは</b><i>M. bovis</i> でX軸はやや右だが、胸囲充足率が高く発症が少ないことから傾きがゆるく、発症ラインの上にとどまっている。</div>
+    <div class="case-graph cg2"><svg class="fg" viewBox="0 0 300 215" role="img" aria-label="農場Cの模式図。傾きは急だが、切片が高く、X軸が中ほどにとどまるため、発症ラインの上にある。">
+<rect x="40" y="120" width="245" height="60" fill="#fff3e6"/>
+<line x1="40" y1="120" x2="285" y2="120" stroke="#c0763a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="282" y="113" text-anchor="end" font-size="10" font-weight="700" fill="#a0602a">発症ライン</text>
+<line x1="40" y1="45" x2="285" y2="180" stroke="#aab6b8" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="40" y1="22" x2="285" y2="157" stroke="#3a7197" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="115" y1="180" x2="115" y2="63" stroke="#29454c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="115" y1="63" x2="46" y2="63" stroke="#3a7197" stroke-width="1.8"/>
+<circle cx="40" cy="63" r="5" fill="#3a7197"/><circle cx="115" cy="63" r="4" fill="#3a7197"/><circle cx="115" cy="180" r="5" fill="#183f49"/>
+<text x="150" y="70" font-size="10" font-weight="800" fill="#2c6489">農場C</text>
+<line x1="40" y1="15" x2="40" y2="180" stroke="#29454c" stroke-width="1.5"/><line x1="40" y1="180" x2="288" y2="180" stroke="#29454c" stroke-width="1.5"/>
+<text transform="translate(22 100) rotate(-90)" text-anchor="middle" font-size="10" fill="#29454c">健康状態</text>
+<text x="165" y="200" text-anchor="middle" font-size="10" fill="#29454c">要注意病原体の保有量（PSP）</text></svg><p><b>グラフでは</b><i>M. bovis</i> が検出されるので傾きは急。それでも胸囲充足率が高く（切片が高い）、X軸が中ほどにとどまるため、発症ラインの上で健康を維持している。</p></div>
     <div class="case-facts"><div class="fact"><span class="fact-label"><i>M. bovis</i></span><span class="fact-value mid">中程度陽性</span></div><div class="fact"><span class="fact-label">胸囲充足率</span><span class="fact-value low">高い</span></div><div class="fact"><span class="fact-label">BRDC発症</span><span class="fact-value low">少ない</span></div><div class="fact"><span class="fact-label">重症化・死亡</span><span class="fact-value low">少ない</span></div><div class="fact"><span class="fact-label">牛群の健康状態</span><span class="fact-value low">良好</span></div><div class="fact"><span class="fact-label">総合的な印象</span><span class="fact-value low">強みを維持</span></div></div>
     <div class="case-insight"><strong>この農場の読み取り：</strong><i>M. bovis</i>が検出されても、健康と発育を維持できています。良好なレジリエンスを示唆し、耐病性の関与も考えられます。</div>
     <div class="case-three"><div class="vcard"><small>01 / EXPOSURE</small><b><i>M. bovis</i>への曝露あり</b><p>牛群内で病原体が検出される。</p></div><div class="vcard"><small>02 / RESILIENCE</small><b>健康と発育を維持</b><p>病原体が検出されても、胸囲充足率が高く、発症も少ない。</p></div><div class="vcard"><small>03 / SEVERITY</small><b>重症化・死亡が少ない</b><p>耐病性を含むレジリエンスが良好な可能性。</p></div></div>
@@ -429,7 +466,19 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
    </article>
    <article class="case-panel card" role="tabpanel" id="panel-d" aria-labelledby="tab-d" tabindex="0" hidden>
     <div class="case-heading"><div><h3>BCoV・<i>M. bovis</i>は低いのに、疾病が多い農場</h3><p>Eimeriaは高陽性で、BRDCと下痢症が日常的に発生</p></div><span class="case-number">農場 D</span></div>
-    <div class="case-graph"><b>グラフでは</b>呼吸器の要注意病原体ではX軸が左。それでも発症が多く胸囲充足率が低いので、傾きが急になっている（発症Bの型）。ストレス要因と飼養管理を見直す。</div>
+    <div class="case-graph cg2"><svg class="fg" viewBox="0 0 300 215" role="img" aria-label="農場Dの模式図。要注意病原体はほぼ陰性。P. multocida などの線は本来ゆるやかだが、ストレス要因で急になり、切片も低いため発症ラインを下回る。">
+<rect x="40" y="120" width="245" height="60" fill="#fff3e6"/>
+<line x1="40" y1="120" x2="285" y2="120" stroke="#c0763a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="282" y="113" text-anchor="end" font-size="10" font-weight="700" fill="#a0602a">発症ライン</text>
+<line x1="40" y1="45" x2="285" y2="138" stroke="#aab6b8" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="40" y1="70" x2="260" y2="180" stroke="#d08a45" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="225" y1="180" x2="225" y2="162" stroke="#29454c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="225" y1="162" x2="46" y2="162" stroke="#a0502f" stroke-width="1.8"/>
+<circle cx="40" cy="162" r="5" fill="#a0502f"/><circle cx="225" cy="162" r="4" fill="#a0502f"/><circle cx="225" cy="180" r="5" fill="#183f49"/>
+<text x="46" y="110" font-size="10" font-weight="800" fill="#a0502f">農場D</text>
+<line x1="40" y1="15" x2="40" y2="180" stroke="#29454c" stroke-width="1.5"/><line x1="40" y1="180" x2="288" y2="180" stroke="#29454c" stroke-width="1.5"/>
+<text transform="translate(22 100) rotate(-90)" text-anchor="middle" font-size="10" fill="#29454c">健康状態</text>
+<text x="165" y="200" text-anchor="middle" font-size="10" fill="#29454c">P. multocida などの保有量（PSP）</text></svg><p><b>グラフでは</b>要注意病原体はほぼ陰性なので、健康牛でも検出される <i>P. multocida</i> などで描いています。本来は傾きがゆるやかな病原体ですが、ストレス要因や共感染で傾きが急になり、胸囲充足率も低い（切片が低い）ため発症ラインを下回る（発症Bの型）。</p></div>
     <div class="case-facts"><div class="fact"><span class="fact-label">BCoV / <i>M. bovis</i></span><span class="fact-value low">ほぼ陰性</span></div><div class="fact"><span class="fact-label">Eimeria</span><span class="fact-value high">高陽性</span></div><div class="fact"><span class="fact-label">胸囲充足率</span><span class="fact-value high">低い</span></div><div class="fact"><span class="fact-label">BRDC・下痢症</span><span class="fact-value high">多い</span></div><div class="fact"><span class="fact-label">重症化・死亡</span><span class="fact-value low">少ない</span></div><div class="fact"><span class="fact-label">総合的な印象</span><span class="fact-value mid">飼養管理を重点確認</span></div></div>
     <div class="case-insight"><strong>この農場の読み取り：</strong>呼吸器と消化器で検出パターンが異なります。BCoV・<i>M. bovis</i>は低い一方、Eimeriaは高陽性で、胸囲充足率も低い農場です。初乳・栄養・飼養環境など、子牛の健康維持能力に関係する要因を優先して検討します。</div>
     <div class="case-three"><div class="vcard"><small>01 / EXPOSURE</small><b>病原体間で異なる</b><p>BCoV・<i>M. bovis</i>は低いが、Eimeriaは高陽性。</p></div><div class="vcard"><small>02 / RESILIENCE</small><b>健康維持に課題</b><p>胸囲充足率が低く、日常的な発症が多い。</p></div><div class="vcard"><small>03 / SEVERITY</small><b>重篤化は少ない</b><p>発症は多いが、死亡や重症化には比較的至りにくい。早期治療の効果も考えられる。</p></div></div>
@@ -439,6 +488,59 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
    </article>
    <div class="case-pager"><button class="pager-btn" type="button" id="previous-case">← 前の農場</button><span class="pager-count" id="case-position" aria-live="polite">1 / 4</span><button class="pager-btn" type="button" id="next-case">次の農場 →</button></div>
   </div>
+ </div>
+ <div class="matrix card fg-over"><div class="eyebrow" style="margin-bottom:6px">Four farms on one scale</div><h3>4つの仮想農場を、同じグラフで比べる</h3>
+  <p class="note-s" style="margin:0 0 12px">灰色の点線＝比べるための基準の線（標準的な切片で、その病原体本来の傾き）。太線＝その農場の線。●＝PSPでのX軸の位置と、そこから読む健康状態。要注意病原体が検出されると、傾きは急になります。<i>Eimeria</i>（消化器）はこの図には含めていません。</p>
+  <div class="fg-grid"><div class="fgc"><h4>農場 A<small>病原体も多く、発症・重症化も多い</small></h4><svg class="fg" viewBox="0 0 300 215" role="img" aria-label="農場Aの模式図。X軸が右、切片が低く、傾きが急で、発症ラインより深く下回る。">
+<rect x="40" y="120" width="245" height="60" fill="#fff3e6"/>
+<line x1="40" y1="120" x2="285" y2="120" stroke="#c0763a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="282" y="113" text-anchor="end" font-size="10" font-weight="700" fill="#a0602a">発症ライン</text>
+<line x1="40" y1="45" x2="285" y2="180" stroke="#aab6b8" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="40" y1="70" x2="217" y2="180" stroke="#d08a45" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="240" y1="180" x2="240" y2="180" stroke="#29454c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="240" y1="180" x2="46" y2="180" stroke="#a0502f" stroke-width="1.8"/>
+<circle cx="40" cy="180" r="5" fill="#a0502f"/><circle cx="240" cy="180" r="4" fill="#a0502f"/><circle cx="240" cy="180" r="5" fill="#183f49"/>
+<text x="46" y="110" font-size="10" font-weight="800" fill="#a0502f">農場A</text>
+<line x1="40" y1="15" x2="40" y2="180" stroke="#29454c" stroke-width="1.5"/><line x1="40" y1="180" x2="288" y2="180" stroke="#29454c" stroke-width="1.5"/>
+<text transform="translate(22 100) rotate(-90)" text-anchor="middle" font-size="10" fill="#29454c">健康状態</text>
+<text x="165" y="200" text-anchor="middle" font-size="10" fill="#29454c">要注意病原体の保有量（PSP）</text></svg><ul><li>X軸：右（BCoV・<i>M. bovis</i> 高陽性）</li><li>切片：低い／傾き：急＋ストレス要因</li><li class="r">発症ラインより深く下＝重症化も多い</li></ul></div><div class="fgc"><h4>農場 B<small><i>M. bovis</i> は低いが、発症は多い</small></h4><svg class="fg" viewBox="0 0 300 215" role="img" aria-label="農場Bの模式図。X軸がやや右、切片が低く、傾きが急で、発症ラインを下回る。">
+<rect x="40" y="120" width="245" height="60" fill="#fff3e6"/>
+<line x1="40" y1="120" x2="285" y2="120" stroke="#c0763a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="282" y="113" text-anchor="end" font-size="10" font-weight="700" fill="#a0602a">発症ライン</text>
+<line x1="40" y1="45" x2="285" y2="180" stroke="#aab6b8" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="40" y1="70" x2="240" y2="180" stroke="#d08a45" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="190" y1="180" x2="190" y2="152" stroke="#29454c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="190" y1="152" x2="46" y2="152" stroke="#a0502f" stroke-width="1.8"/>
+<circle cx="40" cy="152" r="5" fill="#a0502f"/><circle cx="190" cy="152" r="4" fill="#a0502f"/><circle cx="190" cy="180" r="5" fill="#183f49"/>
+<text x="46" y="110" font-size="10" font-weight="800" fill="#a0502f">農場B</text>
+<line x1="40" y1="15" x2="40" y2="180" stroke="#29454c" stroke-width="1.5"/><line x1="40" y1="180" x2="288" y2="180" stroke="#29454c" stroke-width="1.5"/>
+<text transform="translate(22 100) rotate(-90)" text-anchor="middle" font-size="10" fill="#29454c">健康状態</text>
+<text x="165" y="200" text-anchor="middle" font-size="10" fill="#29454c">要注意病原体の保有量（PSP）</text></svg><ul><li>X軸：やや右（BCoV 高陽性）</li><li>切片：低い／傾き：急</li><li class="r">発症ラインを下回る＝発症が多い</li></ul></div><div class="fgc"><h4>農場 C<small><i>M. bovis</i> 陽性でも、健康良好</small></h4><svg class="fg" viewBox="0 0 300 215" role="img" aria-label="農場Cの模式図。傾きは急だが、切片が高く、X軸が中ほどにとどまるため、発症ラインの上にある。">
+<rect x="40" y="120" width="245" height="60" fill="#fff3e6"/>
+<line x1="40" y1="120" x2="285" y2="120" stroke="#c0763a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="282" y="113" text-anchor="end" font-size="10" font-weight="700" fill="#a0602a">発症ライン</text>
+<line x1="40" y1="45" x2="285" y2="180" stroke="#aab6b8" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="40" y1="22" x2="285" y2="157" stroke="#3a7197" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="115" y1="180" x2="115" y2="63" stroke="#29454c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="115" y1="63" x2="46" y2="63" stroke="#3a7197" stroke-width="1.8"/>
+<circle cx="40" cy="63" r="5" fill="#3a7197"/><circle cx="115" cy="63" r="4" fill="#3a7197"/><circle cx="115" cy="180" r="5" fill="#183f49"/>
+<text x="150" y="70" font-size="10" font-weight="800" fill="#2c6489">農場C</text>
+<line x1="40" y1="15" x2="40" y2="180" stroke="#29454c" stroke-width="1.5"/><line x1="40" y1="180" x2="288" y2="180" stroke="#29454c" stroke-width="1.5"/>
+<text transform="translate(22 100) rotate(-90)" text-anchor="middle" font-size="10" fill="#29454c">健康状態</text>
+<text x="165" y="200" text-anchor="middle" font-size="10" fill="#29454c">要注意病原体の保有量（PSP）</text></svg><ul><li>X軸：中ほど（<i>M. bovis</i> 中程度）</li><li>切片：高い／傾き：急</li><li class="r ok">発症ラインの上＝健康を維持</li></ul></div><div class="fgc"><h4>農場 D<small>要注意病原体は低いのに、疾病が多い</small></h4><svg class="fg" viewBox="0 0 300 215" role="img" aria-label="農場Dの模式図。要注意病原体はほぼ陰性。P. multocida などの線は本来ゆるやかだが、ストレス要因で急になり、切片も低いため発症ラインを下回る。">
+<rect x="40" y="120" width="245" height="60" fill="#fff3e6"/>
+<line x1="40" y1="120" x2="285" y2="120" stroke="#c0763a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="282" y="113" text-anchor="end" font-size="10" font-weight="700" fill="#a0602a">発症ライン</text>
+<line x1="40" y1="45" x2="285" y2="138" stroke="#aab6b8" stroke-width="2" stroke-dasharray="4 4"/>
+<line x1="40" y1="70" x2="260" y2="180" stroke="#d08a45" stroke-width="3.5" stroke-linecap="round"/>
+<line x1="225" y1="180" x2="225" y2="162" stroke="#29454c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="225" y1="162" x2="46" y2="162" stroke="#a0502f" stroke-width="1.8"/>
+<circle cx="40" cy="162" r="5" fill="#a0502f"/><circle cx="225" cy="162" r="4" fill="#a0502f"/><circle cx="225" cy="180" r="5" fill="#183f49"/>
+<text x="46" y="110" font-size="10" font-weight="800" fill="#a0502f">農場D</text>
+<line x1="40" y1="15" x2="40" y2="180" stroke="#29454c" stroke-width="1.5"/><line x1="40" y1="180" x2="288" y2="180" stroke="#29454c" stroke-width="1.5"/>
+<text transform="translate(22 100) rotate(-90)" text-anchor="middle" font-size="10" fill="#29454c">健康状態</text>
+<text x="165" y="200" text-anchor="middle" font-size="10" fill="#29454c">P. multocida などの保有量（PSP）</text></svg><ul><li>X軸：<i>P. multocida</i> など（要注意はほぼ陰性）</li><li>切片：低い／ストレス要因で傾きが急に</li><li class="r">ストレス要因で下回る＝発症Bの型</li></ul></div></div>
+  <p class="note-s">※ 説明用の模式図で、線の位置は実際の数値ではありません。</p>
  </div>
  <div class="compare"><table><thead><tr><th>農場</th><th>見えてくる農場の状態</th><th>カイゼンの方向性</th></tr></thead><tbody><tr><td>A 農場</td><td>複数病原体の曝露と、子牛側の健康管理に課題</td><td>飼養管理と曝露低減を組み合わせる</td></tr><tr><td>B 農場</td><td><i>M. bovis</i>の曝露は低そうだが、他のPSP・発症が多い</td><td>現在の強みを維持し、子牛の健康維持能力を底上げする</td></tr><tr><td>C 農場</td><td><i>M. bovis</i>が検出されても健康と発育を維持（レジリエンス良好）</td><td>良好な飼養管理を維持し、可能な伝播対策を加える</td></tr><tr><td>D 農場</td><td>呼吸器PSP低・Eimeria高、胸囲充足率も低い</td><td>初乳・栄養・飼養環境と消化器関連曝露を重点的に見直す</td></tr></tbody></table></div>
 </section>
