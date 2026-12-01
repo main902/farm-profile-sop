@@ -83,8 +83,11 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
 .why-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin-top:17px}.why-row .w{padding:15px 16px;background:#eef6f3;border-radius:12px}.why-row .w b{display:block;font-size:13.5px;color:#1d5c5c}.why-row .w p{font-size:12px;color:var(--sub);line-height:1.75;margin:4px 0 0}
 .path-item p b{display:inline;font-size:inherit}.type-label.warn{background:#fdecdc;color:#94511d}
 .steps4{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px;counter-reset:s}.steps4 li{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;font-size:12.5px;line-height:1.75;color:var(--ink2)}.steps4 li b.n{display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:#183f49;color:#fff;font-size:13px}.steps4 li strong{display:block;font-size:13.5px;color:var(--ink)}
+.hgr{display:grid;grid-template-columns:190px minmax(0,1fr);gap:24px;align-items:center}.stack{width:150px;margin:0 auto}.stack .cut{height:58px;border:2px dashed #c0763a;border-bottom:0;background:#fff3e6;border-radius:8px 8px 0 0;display:grid;place-items:center;font-size:11px;font-weight:800;color:#9a5a22;text-align:center;line-height:1.4}.stack .kept{height:150px;background:#1f6a5f;color:#fff;border-radius:0 0 8px 8px;display:grid;place-items:center;font-size:13px;font-weight:850;text-align:center;line-height:1.5}.stack-cap{text-align:center;font-size:12px;font-weight:800;color:#1d5c5c;margin-top:8px;line-height:1.5}
+.steepen{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}.steepen .s{border-radius:13px;padding:15px 17px}.steepen .s b{display:block;font-size:15px;margin-bottom:4px}.steepen .s p{margin:0;font-size:12.5px;line-height:1.8;color:var(--ink2)}.steepen .s.st{background:#fdf0e3}.steepen .s.st b{color:#9a5a22}.steepen .s.pt{background:#eaf2f8}.steepen .s.pt b{color:#2c6489}
+.issues{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.issue{background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px 20px}.issue small{display:block;font-size:10.5px;font-weight:900;letter-spacing:.06em;color:#a0652a}.issue h4{margin:4px 0 8px;font-size:16px}.issue ul{margin:0;padding-left:1.2em;font-size:12.5px;line-height:1.85;color:var(--ink2)}.future{margin-top:14px;background:#183f49;color:#e5f5ef;border-radius:16px;padding:22px 26px}.future h4{margin:0 0 8px;font-size:17px;color:#fff}.future ul{margin:0;padding-left:1.2em;font-size:13px;line-height:1.9}.future p{margin:10px 0 0;font-size:13.5px;font-weight:800;color:#bde9de}
 .case-graph{margin:0 0 18px;padding:12px 16px;border-radius:10px;background:#f4f7fa;border:1px solid #dfe8ef;font-size:13px;line-height:1.8;color:#29454c}.case-graph b{color:#2c6489;margin-right:6px}
-@media(max-width:820px){.cycle{grid-template-columns:1fr}.cy:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-15px;transform:translateX(-50%)}.graph-card{grid-template-columns:1fr}.types,.why-row{grid-template-columns:1fr}.measure{grid-template-columns:1fr}.measure .arr{transform:rotate(90deg);line-height:1}}
+@media(max-width:820px){.hgr,.steepen,.issues{grid-template-columns:1fr}.cycle{grid-template-columns:1fr}.cy:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-15px;transform:translateX(-50%)}.graph-card{grid-template-columns:1fr}.types,.why-row{grid-template-columns:1fr}.measure{grid-template-columns:1fr}.measure .arr{transform:rotate(90deg);line-height:1}}
 @media(max-width:590px){.cyc,.graph-card{padding:18px}.cyc-goal{flex-direction:column;align-items:flex-start;gap:2px}}
 @media print{.cyc,.graph-card,.types,.measure,.why-row{break-inside:avoid}.cycle{grid-template-columns:repeat(5,1fr)}.cy:not(:last-child)::after{content:"→";left:auto;right:-14px;top:50%;bottom:auto;transform:translateY(-50%)}.graph-card{grid-template-columns:1.08fr .92fr}.types{grid-template-columns:repeat(3,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
@@ -99,7 +102,7 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
 <a class="skip" href="#main">本文へ移動</a>
 <header class="topbar"><div class="topbar-inner">
  <a class="brand" href="#top" aria-label="ページ先頭へ"><span class="brand-glyph">FP</span><span><span class="brand-title">農場プロファイルの読み方</span><span class="brand-sub">臨床獣医師向け解説ガイド</span></span></a>
- <nav class="nav" aria-label="ページ内案内"><a href="#factors">曝露とレジリエンス</a><a href="#psp">PSPとは</a><a href="#profile">農場プロファイル</a><a href="#farms">仮想農場</a><a href="#kaizen">カイゼン</a><a href="#refs">参考文献</a></nav>
+ <nav class="nav" aria-label="ページ内案内"><a href="#factors">曝露とレジリエンス</a><a href="#psp">PSPとは</a><a href="#profile">農場プロファイル</a><a href="#farms">仮想農場</a><a href="#kaizen">カイゼン</a><a href="#tasks">課題と今後</a><a href="#refs">参考文献</a></nav>
  <button type="button" class="print-btn" onclick="window.print()" aria-label="印刷またはPDF保存"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v7H6z"/></svg>印刷 / PDF</button>
 </div></header>
 <main class="wrap" id="main">
@@ -183,7 +186,8 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
    <p>X軸の値から上へ進んで線に当たり、そこから左へ進んでY軸に打った点が、その子牛（牛群）の健康状態です。発症ラインより下に入ると発症し、深いほど重症・死亡です。</p>
    <ul class="glist">
     <li><b>X軸</b>子牛が保有している病原体（量）。曝露圧が高いと右へ、抵抗性が強いと左へ動く</li>
-    <li class="am"><b>傾き</b>耐病性。弱いと急に下がる。輸送・群編成・離乳・寒暖差などの<b>負担</b>で急になり、母牛・栄養・初乳などの<b>飼養管理</b>でゆるやかになる</li>
+    <li class="am"><b>傾き</b>耐病性。弱いと急に下がる。輸送・群編成・離乳・寒暖差などの<b>ストレス要因</b>や、<b>病原体の種類</b>で急になる</li>
+    <li class="bl"><b>Y切片</b>線の出発点＝基礎体力（子牛自身の土台の強さ）。母牛・栄養・初乳などの<b>飼養管理</b>で高くなる（傾きをゆるやかにする可能性もある）</li>
     <li class="bl"><b>Y軸</b>健康状態（発症リスク）。発症・治療の記録や聞き取りで分かる</li>
    </ul>
   </div>
@@ -192,7 +196,7 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
   <div class="types">
    <div class="ty"><small>健常：不顕性感染</small><h4>子牛の力 ＞ 曝露圧</h4><div class="bars"><span>曝露圧</span><div class="bar ex" style="width:40%"></div><span>子牛の力</span><div class="bar re" style="width:80%"></div></div><span class="nose">鼻咽頭にとどまる</span><p>病原体は鼻咽頭にとどまり（不顕性感染）、健康と発育を保てる。</p></div>
    <div class="ty a"><small>発症A：曝露圧が上回る</small><h4>導入・混合・密飼いで曝露圧が上がる</h4><div class="bars"><span>曝露圧</span><div class="bar ex" style="width:92%"></div><span>子牛の力</span><div class="bar re" style="width:62%"></div></div><span class="nose">鼻咽頭の病原体：多い</span><p>耐病性が強くても、病原体が増えて細菌叢が乗っ取られ（ディスバイオーシス）、気管・肺へ広がる。</p><div class="todo">→ 曝露圧を下げる</div></div>
-   <div class="ty b"><small>発症B：耐病性が下がる</small><h4>移行・離乳・寒暖差などの負担</h4><div class="bars"><span>曝露圧</span><div class="bar ex" style="width:38%"></div><span>子牛の力</span><div class="bar re lo" style="width:26%"></div></div><span class="nose">鼻咽頭の病原体：少ない</span><p>曝露圧は低く、病原体も増えていないのに発症する。負担が続くと抵抗性も下がり、病原体が増えて発症Aに近づく。</p><div class="todo">→ 負担を重ねない・飼養管理を見直す</div></div>
+   <div class="ty b"><small>発症B：耐病性が下がる</small><h4>移行・離乳・寒暖差などのストレス要因</h4><div class="bars"><span>曝露圧</span><div class="bar ex" style="width:38%"></div><span>子牛の力</span><div class="bar re lo" style="width:26%"></div></div><span class="nose">鼻咽頭の病原体：少ない</span><p>曝露圧は低く、病原体も増えていないのに発症する。ストレスが続くと抵抗性も下がり、病原体が増えて発症Aに近づく。</p><div class="todo">→ ストレス要因を重ねない・飼養管理を見直す</div></div>
   </div>
   <p class="note-s">※ 仮説の図です。棒の長さは説明用の模式です。定義：Råberg et al. 2007; Medzhitov et al. 2012; Knap &amp; Doeschl-Wilson 2020</p>
  </div>
@@ -200,10 +204,57 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
  <div class="eq"><span>曝露圧（農場・環境側）</span><i>のもとで</i><span class="r">レジリエンス</span><i>＝</i><span class="b">抵抗性</span><i>＋</i><span class="a">耐病性</span></div>
  <p>抵抗性と耐病性は本来は個体の性質ですが、この資料では、初乳・栄養・飼養環境などの管理によって<b>牛群として現れる状態</b>として扱います。</p>
  <p>また、病原体を増やしてしまう子牛は病原体を多く排出し、農場の曝露圧を高めます。子牛の力を支える管理は、曝露を減らすことにもつながります。</p></div>
- <div class="measure">
-  <div class="m old"><small>これまで</small><h4>個体の中の、見えない仕組み</h4><ul><li>免疫細胞・サイトカイン・抗体価</li><li>発症や発育との結びつきが間接的</li><li>農場で繰り返し測りにくい</li></ul></div>
-  <div class="arr">→</div>
-  <div class="m new"><small>農場プロファイル</small><h4>曝露圧とレジリエンスに関わる「アウトプット」で測る</h4><ul><li><b>胸囲充足率</b>：母牛管理（遺伝を含む）・飼養管理・発症の経過が積み重なった結果。子牛の力を映し、X軸と傾きの両方に関わる。巻尺で測れ、日齢の違う子牛も比べられる</li><li><b>発症・治療記録、聞き取り</b>：Y軸（健康状態）と、負担・飼養管理が分かる</li><li><b>PSP</b>：残るX軸（子牛が保有している病原体）を測る → <a href="#psp">03へ</a></li></ul><div class="lim">胸囲充足率は積み重ねの指標なので、今の曝露や、短く軽い発症は表れにくい。だからX軸を測るものさしが別に必要です。</div></div>
+ <div class="graph-card card">
+  <div>
+   <svg viewBox="0 0 600 380" role="img" aria-label="切片と傾きの違いを示す模式図。農場Aは胸囲充足率が高く線の出発点（Y切片）が高いが、傾きが急なため、同じ病原体の量で発症ラインを下回り病気が多い。農場Bは胸囲充足率は普通で出発点は低めだが、傾きがゆるやかなため発症ラインの上にとどまり病気が少ない。">
+    <rect x="72" y="212" width="468" height="88" fill="#fff3e6"/>
+    <line x1="72" y1="212" x2="540" y2="212" stroke="#c0763a" stroke-width="2" stroke-dasharray="7 5"/>
+    <text x="536" y="204" text-anchor="end" font-size="13" font-weight="700" fill="#a0602a">発症ライン</text>
+    <line x1="72" y1="57" x2="423" y2="300" stroke="#d08a45" stroke-width="4" stroke-linecap="round"/>
+    <line x1="72" y1="114" x2="540" y2="260" stroke="#3a7197" stroke-width="4" stroke-linecap="round"/>
+    <line x1="319" y1="300" x2="319" y2="186" stroke="#6e7b78" stroke-width="1.6" stroke-dasharray="4 4"/>
+    <line x1="319" y1="228" x2="84" y2="228" stroke="#a0502f" stroke-width="2.2"/><path d="M78 228 l10 -6 v12z" fill="#a0502f"/>
+    <line x1="319" y1="191" x2="84" y2="191" stroke="#2c6489" stroke-width="2.2"/><path d="M78 191 l10 -6 v12z" fill="#2c6489"/>
+    <circle cx="319" cy="228" r="6" fill="#a0502f"/><circle cx="319" cy="191" r="6" fill="#2c6489"/>
+    <text x="92" y="178" font-size="12.5" font-weight="800" fill="#2c6489">病気が少ない</text>
+    <text x="92" y="250" font-size="12.5" font-weight="800" fill="#a0502f">病気が多い</text>
+    <text x="84" y="44" font-size="13" font-weight="800" fill="#9a5a22">農場A</text>
+    <text x="546" y="266" font-size="13" font-weight="800" fill="#2c6489">農場B</text>
+    <line x1="72" y1="30" x2="72" y2="300" stroke="#29454c" stroke-width="2"/>
+    <line x1="72" y1="300" x2="545" y2="300" stroke="#29454c" stroke-width="2"/>
+    <path d="M545 300 l-9 -5 v10z" fill="#29454c"/>
+    <text x="60" y="44" text-anchor="end" font-size="12" fill="#567078">良い</text>
+    <text x="60" y="296" text-anchor="end" font-size="12" fill="#567078">悪い</text>
+    <text transform="translate(30 170) rotate(-90)" text-anchor="middle" font-size="13" font-weight="700" fill="#29454c">Y：健康状態（発症リスク）</text>
+    <text x="319" y="320" text-anchor="middle" font-size="12" font-weight="700" fill="#4f6166">同じ病原体の量</text>
+    <text x="306" y="350" text-anchor="middle" font-size="13" font-weight="700" fill="#29454c">X：子牛が保有している病原体（量）</text>
+   </svg>
+  </div>
+  <div class="gtxt"><div class="eyebrow" style="margin-bottom:6px">Intercept and slope · 模式図</div><h3>見える（客観的に測定できる）アウトプットで、発症要因を測る</h3>
+   <p>免疫細胞・サイトカイン・抗体価のような、外から見えない個体の中の仕組みではなく、農場で繰り返し測れる<b>アウトプット</b>をこのグラフに当てはめます。</p>
+   <ul class="glist">
+    <li class="am"><b>農場A</b>胸囲充足率が高い（基礎体力があり、切片が高い）。しかし傾きが急なので、同じ病原体の量で発症ラインを下回り、<b>病気が多い</b></li>
+    <li class="bl"><b>農場B</b>胸囲充足率は普通。傾きがゆるやかなので、発症ラインの上にとどまり、<b>病気が少ない</b></li>
+   </ul>
+   <p style="margin-top:10px">「胸囲充足率が高いのに病気が多い」「普通なのに病気が少ない」農場は、この傾きの違いで説明できます。</p>
+  </div>
+ </div>
+ <div class="resil"><div class="eyebrow" style="margin-bottom:8px">Heart girth ratio · 仮説</div><h3>胸囲充足率は、2つの成分を映す</h3>
+  <div class="hgr">
+   <div><div class="stack"><div class="cut">② これまでの<br>病気の影響<br>（削られた分）</div><div class="kept">測れる<br>胸囲充足率</div></div><div class="stack-cap">全体の高さ ＝ ① 土台（Y切片）</div></div>
+   <div>
+    <p><b>① 基礎体力（Y切片）</b>：母牛管理（遺伝を含む）・栄養・初乳など、子牛自身の土台の強さ。主に飼養管理で上がります。</p>
+    <p><b>② これまでの病気の影響（傾きの影響）</b>：病原体負荷や下痢など、生まれてから削られた分。「傾き×病原体量の積み重ねの結果」と「削られた子牛は次の感染にも弱い（傾きが急になる原因）」の2つの向きがあり、悪循環になっている可能性もあります。横断的な調査では区別できないため、「傾きの影響を映す」と表現しています。</p>
+    <p class="note-s" style="margin-top:4px">巻尺で簡単に測れ、日齢の違う子牛も比べられます。ただし、測れるのは1つの数字で①と②が混ざります。また、今の曝露や、短く軽い発症は表れにくい指標です。①と②を分けるには、日齢別の解析や同じ農場での繰り返し測定が必要です。</p>
+   </div>
+  </div>
+ </div>
+ <div class="matrix card"><div class="eyebrow" style="margin-bottom:6px">What steepens the slope?</div><h3>農場Aの傾きを急にするのは何？</h3>
+  <div class="steepen">
+   <div class="s st"><b>ストレス要因</b><p>輸送・群編成・離乳・飼養環境・寒暖差など。発症・治療記録や聞き取り、気象データから分かります。</p></div>
+   <div class="s pt"><b>病原体の種類</b><p>マウスなどの研究では、耐病性の仕組みは病原体ごとに異なると報告されています（Medzhitov et al. 2012）。ウイルスと細菌の共感染で耐病性が下がる例もあります（Jamieson et al. 2013）。では、牛では？</p></div>
+  </div>
+  <p class="note-s">発症・治療記録、胸囲充足率、聞き取りで分かるのはY軸・切片・ストレス要因です。農場の発症リスクを知るには、残る<b>X軸（病原体の量）と病原体の種類</b>を客観的に測るアウトプットが必要です → <a href="#psp">03 PSPへ</a></p>
  </div>
 <div class="one-liner">大切なのは「病原体を増やさないこと」と「病原体がいても健康を保てること」を分けて考えることです。前者が抵抗性、後者が耐病性です。</div>
 </section>
@@ -218,13 +269,14 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
  </div>
  <div class="mini-types"><div class="mini-type"><b>Subclinical infection</b><p>明らかな症状を伴わない感染</p></div><div class="mini-type"><b>Asymptomatic colonization</b><p>症状を伴わない定着・保菌</p></div><div class="mini-type"><b>Molecular detection</b><p>核酸検出によって存在を把握する状態</p></div></div>
  <div class="why-row" aria-label="健常牛の鼻咽頭スワブを使う理由">
-  <div class="w"><b>発症前のX軸を測れる</b><p>発症した牛では病原体が増えて肺まで広がっており、その量は発症の「結果」になってしまう。</p></div>
-  <div class="w"><b>治療の影響を受けない</b><p>2週間以内に抗菌薬治療を受けていない牛を選べば、薬の影響を除ける。</p></div>
-  <div class="w"><b>群として見られる</b><p>日齢を分けて複数頭を調べ、農場・牛群の状態として読む。</p></div>
+  <div class="w"><b>治療の影響を受けない</b><p>2週間以内に抗菌薬治療を受けていない健常牛を選べば、薬の影響を除ける。</p></div>
+  <div class="w"><b>健常牛でも検出できる</b><p>鼻咽頭には、健常牛でも病原体が存在する。</p></div>
+  <div class="w"><b>群として評価できる</b><p>日齢で分けて複数頭から採取し、農場・牛群の状態として読む。</p></div>
  </div>
+ <p class="note-s">標準化した手法で、発症の影響を受けずにX軸を客観的に測れます（発症した牛では、病原体の量そのものが発症の「結果」になってしまいます）。</p>
  <div class="graph-card card">
   <div>
-   <svg viewBox="0 0 560 340" role="img" aria-label="病原体ごとの傾きの模式図。要注意病原体（M. bovis・BCoV）は少しの保有で健康状態を下げる急な傾き。P. multocida などはゆるやかな傾きだが、共感染や負担で急になる可能性がある。">
+   <svg viewBox="0 0 560 340" role="img" aria-label="病原体ごとの傾きの模式図。要注意病原体（M. bovis・BCoV）は少しの保有で健康状態を下げる急な傾き。P. multocida などはゆるやかな傾きだが、共感染やストレスで急になる可能性がある。">
     <rect x="72" y="200" width="468" height="90" fill="#fff3e6"/>
     <line x1="72" y1="200" x2="540" y2="200" stroke="#c0763a" stroke-width="2" stroke-dasharray="7 5"/>
     <text x="536" y="222" text-anchor="end" font-size="13" font-weight="700" fill="#a0602a">発症ライン</text>
@@ -232,7 +284,7 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
     <line x1="72" y1="60" x2="470" y2="250" stroke="#7d8f94" stroke-width="2.5" stroke-dasharray="3 6" stroke-linecap="round"/>
     <line x1="72" y1="60" x2="300" y2="286" stroke="#d08a45" stroke-width="4" stroke-linecap="round"/>
     <text x="536" y="96" text-anchor="end" font-size="13" font-weight="800" fill="#4f6166"><tspan font-style="italic">P. multocida</tspan> など</text>
-    <text x="392" y="176" font-size="12" fill="#4f6166">共感染・負担で急に？</text>
+    <text x="392" y="176" font-size="12" fill="#4f6166">共感染・ストレスで急に？</text>
     <text x="86" y="252" font-size="13" font-weight="800" fill="#9a5a22">要注意病原体</text>
     <text x="86" y="272" font-size="12" fill="#9a5a22"><tspan font-style="italic">M. bovis</tspan>・BCoV</text>
     <line x1="72" y1="30" x2="72" y2="290" stroke="#29454c" stroke-width="2"/>
@@ -243,7 +295,7 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
    </svg>
   </div>
   <div class="gtxt"><div class="eyebrow" style="margin-bottom:6px">Pathogen-specific slope</div><h3>ただし、病原体ごとに傾き（健康状態への影響）が違う</h3>
-   <p>同じように検出されても、少しの保有で健康状態を下げる病原体と、単独では下げにくい病原体があります。傾きの違いは、積み重ねの結果である胸囲充足率の差として表れるはずです。</p>
+   <p>マウスなどの研究では、耐病性の仕組みは病原体ごとに異なると報告されています（Medzhitov et al. 2012 ほか）。同じように検出されても、少しの保有で健康状態を下げる病原体と、単独では下げにくい病原体があるはずで、牛でも傾きの違いは胸囲充足率の差として表れると考えられます。</p>
    <p>健常子牛の鼻咽頭スワブと胸囲充足率を照らし合わせた解析では、<b><i>M. bovis</i> と BCoV の陽性牛で胸囲充足率が低い傾向</b>がみられ、少しの保有で健康状態を下げる<b>要注意病原体</b>の候補と考えています（学会発表段階の暫定的な所見）。</p>
   </div>
  </div>
@@ -252,7 +304,7 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
    <div class="path-item"><b>BCoV <span class="type-label warn">要注意病原体</span> <span class="type-label">群（曝露圧寄り）</span></b><p>陽性率の高い農場ほど胸囲充足率が低い傾向がみられました。一方、同じ農場の中で陽性牛と陰性牛を比べると差ははっきりせず、農場の<b>曝露圧</b>を映す指標と考えています。</p></div>
    <div class="path-item"><b><i>Mycoplasma bovis</i> <span class="type-label warn">要注意病原体</span> <span class="type-label">個体（抵抗性寄り）</span></b><p>農場の違いを考慮しても、陽性牛の胸囲充足率が低い傾向がみられました。病原体を増やさない力、つまり個体の<b>抵抗性</b>を映す指標と考えています。</p></div>
    <div class="path-item"><b>BRSV <span class="type-label warn">要注意病原体</span></b><p>農家向けレポートでは要注意病原体に含めています。健常牛からの検出が少なく、胸囲充足率との関係はまだ検討できていません。</p></div>
-   <div class="path-item"><b><i>P. multocida</i> / <i>M. haemolytica</i> / <i>H. somni</i></b><p>健康で発育のよい牛でも高率に検出され、単独では胸囲充足率との関連ははっきりしません。ただし、他の病原体との共感染や、負担で子牛の力が下がったとき（傾きが急になったとき）に健康状態に影響する可能性があります。</p></div>
+   <div class="path-item"><b><i>P. multocida</i> / <i>M. haemolytica</i> / <i>H. somni</i></b><p>健康で発育のよい牛でも高率に検出され、単独では胸囲充足率との関連ははっきりしません。ただし、他の病原体との共感染や、ストレス要因で子牛の力が下がったとき（傾きが急になったとき）に健康状態に影響する可能性があります。</p></div>
   </div>
   <div class="path-group"><h3>消化器関連PSP候補</h3><p class="subheading">主な検体：健常牛の糞便（拡張的な評価）</p>
    <div class="path-item"><b><i>Eimeria bovis</i> / <i>E. zuernii</i></b><p>健常便や、鏡検でオーシストが確認できない便からもPCRで検出されることがあります。農場環境や他のPSPとの関係に注目しています。</p></div>
@@ -285,7 +337,7 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
     <circle cx="260" cy="300" r="8" fill="#183f49"/>
     <text x="236" y="116" text-anchor="end" font-size="12.5" font-weight="700" fill="#4f6166">補正前</text>
     <text x="536" y="150" text-anchor="end" font-size="13" font-weight="800" fill="#4f6166">② 病原体の傾き</text>
-    <text x="384" y="250" font-size="13" font-weight="800" fill="#9a5a22">③ 補正した傾き</text>
+    <text x="384" y="250" font-size="13" font-weight="800" fill="#9a5a22">③ 補正した線</text>
     <text x="96" y="222" font-size="13" font-weight="800" fill="#29454c">④ 交点から左へ</text>
     <line x1="72" y1="30" x2="72" y2="300" stroke="#29454c" stroke-width="2"/>
     <line x1="72" y1="300" x2="545" y2="300" stroke="#29454c" stroke-width="2"/>
@@ -301,10 +353,10 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
    <ol class="steps4">
     <li><b class="n">1</b><span><strong>X軸の位置を決める</strong>PSP：要注意病原体が何頭中何頭から検出されたか</span></li>
     <li><b class="n">2</b><span><strong>傾きを決める</strong>検出された病原体の種類（要注意病原体：<i>M. bovis</i>・BCoV は傾きが急）</span></li>
-    <li><b class="n">3</b><span><strong>傾きの補正を検討する</strong>発症・治療記録、胸囲充足率（子牛の力の積み重ね）、聞き取り・気象（負担・飼養管理）を考慮。傾きはまだ定量できないので、これらを総合して検討する</span></li>
+    <li><b class="n">3</b><span><strong>傾き・切片の補正を検討する</strong>発症・治療記録、胸囲充足率（土台＋これまでの病気の影響）、聞き取り・気象（ストレス要因・飼養管理）を考慮。土台が薄い農場では切片が低くなる。1つの農場の1点だけでは、傾きが急なのか切片が低いのか区別できないので、これらを総合して検討する</span></li>
     <li><b class="n">4</b><span><strong>健康状態（Y軸）を読む</strong>補正した線との交点から左へ進み、発症リスクを読む</span></li>
    </ol>
-   <p class="note-s" style="margin-top:14px">補正前の線では健康に見える農場でも、胸囲充足率が低く負担が重なっていれば、補正すると発症ラインを下回ることがあります。X軸と傾きを分けて読むと、発症リスクが高い理由が<b>曝露圧なのか、子牛の力なのか</b>が分かり、対策の向きが決まります（X軸が右 → 曝露圧を下げる／傾きが急 → 負担を重ねない・飼養管理を見直す）。</p>
+   <p class="note-s" style="margin-top:14px">補正前の線では健康に見える農場でも、胸囲充足率が低くストレス要因が重なっていれば、補正すると発症ラインを下回ることがあります。X軸と傾きを分けて読むと、発症リスクが高い理由が<b>曝露圧なのか、子牛の力なのか</b>が分かり、対策の向きが決まります（X軸が右 → 曝露圧を下げる／傾きが急 → ストレス要因を重ねない・飼養管理を見直す）。</p>
   </div>
  </div>
  <div class="profile-intro card">
@@ -324,7 +376,7 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
  </tbody></table></div>
  <div class="matrix card"><div class="eyebrow" style="margin-bottom:6px">Concept map</div><h3>PSP検出率 × 胸囲充足率：概念的な解釈（農家さん向けレポートの2×2に対応）</h3>
   <div class="mx"><div class="corner"></div><div class="hd g">胸囲充足率が高い（子牛の状態が良好）</div><div class="hd c">胸囲充足率が低い（子牛に課題）</div>
-   <div class="rh"><span><small>PSP検出率</small>低い</span></div><div class="q q1"><b>曝露が少ない、または増殖が抑えられている</b>抵抗性が働いている可能性</div><div class="q q2"><b>病原体以外の要因を疑う</b>負担で傾きが急になっている（発症Bの型）、栄養・飼養環境、既往感染や他の病原体が影響している可能性</div>
+   <div class="rh"><span><small>PSP検出率</small>低い</span></div><div class="q q1"><b>曝露が少ない、または増殖が抑えられている</b>抵抗性が働いている可能性</div><div class="q q2"><b>病原体以外の要因を疑う</b>ストレス要因で傾きが急になっている（発症Bの型）、栄養・母牛管理など土台（切片）が低い、既往感染や他の病原体が影響している可能性</div>
    <div class="rh"><span><small>PSP検出率</small>高い</span></div><div class="q q3"><b>検出されても健康を維持</b>耐病性を含むレジリエンスが良好な可能性（傾きがゆるい）</div><div class="q q4"><b>検出と発育不良が重なる</b>病原体負荷、宿主の状態、飼養環境を総合的に検討</div>
   </div>
   <p class="note-s">色は子牛の状態（青＝良好、橙＝課題）、濃さは検出率（淡い＝低い、濃い＝高い）を表します。農家向けの農場プロファイルレポートの「この農場の総合的な読み解き」は、この図を「要注意病原体（<i>M. bovis</i>・BCoV・BRSV）の曝露圧 × 子牛の免疫力（育ち・発病・重症化）」に置き換え、同じ向き・同じ色で、状態と次に取れる行動を示したものです。レポートのマスを指しながら、この図で理由を説明できます。</p>
@@ -357,7 +409,7 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
    </article>
    <article class="case-panel card" role="tabpanel" id="panel-b" aria-labelledby="tab-b" tabindex="0" hidden>
     <div class="case-heading"><div><h3><i>M. bovis</i>がほぼ陰性なのに、発症は多い農場</h3><p>BCoV・Eimeriaの検出が多く、胸囲充足率が低い</p></div><span class="case-number">農場 B</span></div>
-    <div class="case-graph"><b>グラフでは</b><i>M. bovis</i> ではX軸が左、BCoV では右寄り。胸囲充足率が低く発症が多いことから傾きが急で、BCoVの曝露圧と負担の両面が考えられる。</div>
+    <div class="case-graph"><b>グラフでは</b><i>M. bovis</i> ではX軸が左、BCoV では右寄り。胸囲充足率が低く発症が多いことから傾きが急で、BCoVの曝露圧とストレス要因の両面が考えられる。</div>
     <div class="case-facts"><div class="fact"><span class="fact-label"><i>M. bovis</i></span><span class="fact-value low">ほぼ陰性</span></div><div class="fact"><span class="fact-label">BCoV / Eimeria</span><span class="fact-value high">高陽性</span></div><div class="fact"><span class="fact-label">胸囲充足率</span><span class="fact-value high">低い</span></div><div class="fact"><span class="fact-label">疾病発症</span><span class="fact-value high">多い</span></div><div class="fact"><span class="fact-label">重症化・死亡</span><span class="fact-value low">少ない</span></div><div class="fact"><span class="fact-label">総合的な印象</span><span class="fact-value mid">発症対策が中心</span></div></div>
     <div class="case-insight"><strong>この農場の読み取り：</strong>子牛の健康維持に課題がありそうでも、<i>M. bovis</i>はほぼ検出されません。<strong><i>M. bovis</i>への曝露が少ない、または増殖が制御されている</strong>可能性があり、この点は農場の強みと考えられます。他の病原体への曝露と、子牛の健康維持能力が改善の焦点です。</div>
     <div class="case-three"><div class="vcard"><small>01 / EXPOSURE</small><b>病原体ごとに差</b><p><i>M. bovis</i>は低い一方、BCoV・Eimeriaは高陽性。</p></div><div class="vcard"><small>02 / RESILIENCE</small><b>健康維持に課題</b><p>胸囲充足率が低く、発症も多い。</p></div><div class="vcard"><small>03 / SEVERITY</small><b>重篤化は少ない</b><p>発症は多いものの、重症化・死亡は低い水準。耐病性のほか、早期治療の効果も考えられる。</p></div></div>
@@ -377,7 +429,7 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
    </article>
    <article class="case-panel card" role="tabpanel" id="panel-d" aria-labelledby="tab-d" tabindex="0" hidden>
     <div class="case-heading"><div><h3>BCoV・<i>M. bovis</i>は低いのに、疾病が多い農場</h3><p>Eimeriaは高陽性で、BRDCと下痢症が日常的に発生</p></div><span class="case-number">農場 D</span></div>
-    <div class="case-graph"><b>グラフでは</b>呼吸器の要注意病原体ではX軸が左。それでも発症が多く胸囲充足率が低いので、傾きが急になっている（発症Bの型）。負担と飼養管理を見直す。</div>
+    <div class="case-graph"><b>グラフでは</b>呼吸器の要注意病原体ではX軸が左。それでも発症が多く胸囲充足率が低いので、傾きが急になっている（発症Bの型）。ストレス要因と飼養管理を見直す。</div>
     <div class="case-facts"><div class="fact"><span class="fact-label">BCoV / <i>M. bovis</i></span><span class="fact-value low">ほぼ陰性</span></div><div class="fact"><span class="fact-label">Eimeria</span><span class="fact-value high">高陽性</span></div><div class="fact"><span class="fact-label">胸囲充足率</span><span class="fact-value high">低い</span></div><div class="fact"><span class="fact-label">BRDC・下痢症</span><span class="fact-value high">多い</span></div><div class="fact"><span class="fact-label">重症化・死亡</span><span class="fact-value low">少ない</span></div><div class="fact"><span class="fact-label">総合的な印象</span><span class="fact-value mid">飼養管理を重点確認</span></div></div>
     <div class="case-insight"><strong>この農場の読み取り：</strong>呼吸器と消化器で検出パターンが異なります。BCoV・<i>M. bovis</i>は低い一方、Eimeriaは高陽性で、胸囲充足率も低い農場です。初乳・栄養・飼養環境など、子牛の健康維持能力に関係する要因を優先して検討します。</div>
     <div class="case-three"><div class="vcard"><small>01 / EXPOSURE</small><b>病原体間で異なる</b><p>BCoV・<i>M. bovis</i>は低いが、Eimeriaは高陽性。</p></div><div class="vcard"><small>02 / RESILIENCE</small><b>健康維持に課題</b><p>胸囲充足率が低く、日常的な発症が多い。</p></div><div class="vcard"><small>03 / SEVERITY</small><b>重篤化は少ない</b><p>発症は多いが、死亡や重症化には比較的至りにくい。早期治療の効果も考えられる。</p></div></div>
@@ -397,7 +449,7 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
  <p class="intro">農場によって実施できる対策は異なります。バイオセキュリティも重要な考え方ですが、それだけを改善の中心にせず、結果から取り組めるポイントを探します。</p>
  <div class="practice-lead"><div><h3>農場の強みは残し、<br>課題のある部分から改善する。</h3><p>病原体への曝露を減らす工夫、子牛のレジリエンスを支える飼養管理、発症した牛を重症化させない日常管理。どれを優先するかは農場の状況に合わせて選びます。</p></div><div class="practice-list">
   <div class="practice-item"><b>1</b><span>初乳・哺乳・栄養の見直しで、子牛の健康状態を底上げ</span></div>
-  <div class="practice-item"><b>2</b><span>換気・温熱環境・敷料・飼育密度を改善し、負担（ストレス）を重ねない</span></div>
+  <div class="practice-item"><b>2</b><span>換気・温熱環境・敷料・飼育密度を改善し、ストレス要因を重ねない</span></div>
   <div class="practice-item"><b>3</b><span>無理なく実施できる清掃・動線・導入時管理で、曝露を減らす</span></div>
  </div></div>
 </section>
@@ -410,7 +462,7 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
   <div class="cyc-goal"><b class="english">GOAL</b><span>子牛の感染症を減らし、農場の生産性を上げる</span></div>
   <div class="cycle">
    <div class="cy on"><span class="k english">Observe</span><h4>農場プロファイルで現状把握</h4><p>PSP・胸囲充足率・発症記録・聞き取り（遠隔アセスメント）。</p><span class="flag">ものさし</span></div>
-   <div class="cy"><span class="k english">Plan</span><h4>X軸と傾きを分けて読み、対策を決める</h4><p>X軸が右 → 曝露圧を下げる／傾きが急 → 負担を重ねない・飼養管理を見直す。</p></div>
+   <div class="cy"><span class="k english">Plan</span><h4>X軸と傾きを分けて読み、対策を決める</h4><p>X軸が右 → 曝露圧を下げる／傾きが急 → ストレス要因を減らす・飼養管理を見直す。</p></div>
    <div class="cy"><span class="k english">Do</span><h4>決めた対策を実行する</h4><p>曝露圧を下げる・子牛の力（レジリエンス）を支える。できる対策から。</p></div>
    <div class="cy on"><span class="k english">Check</span><h4>同じものさしで、前と後を比べる</h4><p>再プロファイル：同じパッケージで前回と比べる。</p><span class="flag">ものさし</span></div>
    <div class="cy"><span class="k english">Act</span><h4>続けるか、変えるか</h4><p>効果のあった対策は継続した農場管理へ。変化がなければ見直す。</p></div>
@@ -420,15 +472,26 @@ a{color:var(--aqua-dark);text-underline-offset:3px}a:hover{color:#0e5454}button{
  <div class="final-message"><h3>曝露とレジリエンスの視点で農場を理解し、その農場に合ったカイゼンを選ぶ。</h3><p>感染症が多い理由は、農場によって異なります。農場プロファイルは、PSP検出と胸囲充足率、疾病発生状況を重ねることで、<b>その農場の強みと課題を考えるための客観的な出発点</b>になります。できる対策から始め、再び評価する。この積み重ねが、感染症の少ない農場づくりにつながります。</p></div>
  <div class="resources"><a class="resource" href="https://app.notion.com/p/1dc0b8956056804a93d4ca047568efd5" target="_blank" rel="noopener noreferrer"><span>OFFICIAL SOP</span><b>BRDC Frontiers・農場プロファイル</b></a><a class="resource" href="https://app.notion.com/p/1dd0b895605680bebbf1eaa121d67b74" target="_blank" rel="noopener noreferrer"><span>SAMPLING SOP</span><b>鼻咽頭スワブ採取・保存・輸送SOP</b></a><a class="resource" href="https://app.notion.com/p/23a0b895605680468dbfed7e4a13a204" target="_blank" rel="noopener noreferrer"><span>MEASUREMENT SOP</span><b>胸囲充足率SOP</b></a></div>
 </section>
+<section class="section" id="tasks">
+ <div class="section-head"><span class="num">08</span><span class="dash"></span><span class="eyebrow">Challenges and next steps</span></div>
+ <h2>課題と今後：より客観的な農場プロファイルへ</h2>
+ <p class="intro">農場プロファイルは研究と実践を並行して進めている段階です。現時点の課題と、今後の方向を示します。</p>
+ <div class="issues">
+  <div class="issue"><small>課題①</small><h4>X軸（PSP）の定量性</h4><ul><li>鼻咽頭スワブは採取量がばらつき、Ct値で量を比べにくい → 内部標準などで補正する方法を検討中</li><li>国内でBCoVの変異株が報告されており、今のプライマー・プローブでは感度が下がることを予備試験で確認 → 変異株に対応できる検査系を検討中</li></ul></div>
+  <div class="issue"><small>課題②</small><h4>傾きと切片の客観性</h4><ul><li>定量できる指標は胸囲充足率のみで、1つの数字に切片と傾きが混ざる</li><li>今は、PSP・胸囲充足率を軸に、聞き取り（発症率・死亡率など）と遠隔アセスメントで傾き・切片を推定し、改善（Do・Act）の項目を検討している</li><li>聞き取りには主観が入る</li></ul></div>
+ </div>
+ <div class="future"><h4>今後：データを積み重ね、より客観的なプロファイルへ</h4><ul><li>PSPを定量化し、X軸をより詳しく推定する</li><li>実施農場と、同じ農場での再プロファイルを増やす</li><li>複数の指標を統計モデルで統合し、切片・傾きに影響する因子を数値化する → 改善（Do・Act）の項目を数値で示せるようにする</li></ul><p>客観的データに裏打ちされた予防診療を、農場に価値を返せる獣医療へ。</p></div>
+</section>
 <section class="section refs" id="refs">
- <div class="section-head"><span class="num">08</span><span class="dash"></span><span class="eyebrow">References</span></div>
+ <div class="section-head"><span class="num">09</span><span class="dash"></span><span class="eyebrow">References</span></div>
  <h2>参考文献・出典</h2>
- <details><summary>文献リストを開く（8件）</summary><ol>
+ <details><summary>文献リストを開く（9件）</summary><ol>
   <li>Bishop SC (2012) A consideration of resistance and tolerance for ruminant nematode infections. <i>Frontiers in Genetics</i> 3. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3522420" target="_blank" rel="noopener">PMC3522420</a><small>Resistance・Tolerance・Resilienceの定義（家畜）</small></li>
   <li>Knap PW, Doeschl-Wilson A (2020) Why breed disease-resilient livestock, and how? <i>Genetics Selection Evolution</i> 52:60. <a href="https://doi.org/10.1186/s12711-020-00580-4" target="_blank" rel="noopener">doi:10.1186/s12711-020-00580-4</a><small>レジリエンス＝ResistanceとToleranceの組み合わせ。Toleranceは病原体負荷に対する生産性の傾き</small></li>
   <li>Doeschl-Wilson AB, et al. (2012) Novel methods for quantifying individual host response to infectious pathogens for genetic analyses. <i>Frontiers in Genetics</i> 3:266. <a href="https://doi.org/10.3389/fgene.2012.00266" target="_blank" rel="noopener">doi:10.3389/fgene.2012.00266</a><small>宿主応答（Resistance・Tolerance）の定量化</small></li>
   <li>Råberg L, Sim D, Read AF (2007) Disentangling genetic variation for resistance and tolerance to infectious diseases in animals. <i>Science</i> 318:812–814. <a href="https://doi.org/10.1126/science.1148526" target="_blank" rel="noopener">doi:10.1126/science.1148526</a><small>ResistanceとToleranceを分けて評価する考え方</small></li>
-  <li>Medzhitov R, Schneider DS, Soares MP (2012) Disease tolerance as a defense strategy. <i>Science</i> 335:936–941. <a href="https://doi.org/10.1126/science.1214935" target="_blank" rel="noopener">doi:10.1126/science.1214935</a><small>Tolerance（健康被害を抑える防御戦略）の総説</small></li>
+  <li>Medzhitov R, Schneider DS, Soares MP (2012) Disease tolerance as a defense strategy. <i>Science</i> 335:936–941. <a href="https://doi.org/10.1126/science.1214935" target="_blank" rel="noopener">doi:10.1126/science.1214935</a><small>Tolerance（健康被害を抑える防御戦略）の総説。耐病性の仕組みが病原体ごとに異なること</small></li>
+  <li>Jamieson AM, Pasman L, Yu S, Gamradt P, Homer RJ, Decker T, Medzhitov R (2013) Role of tissue protection in lethal respiratory viral-bacterial coinfection. <i>Science</i> 340:1230–1234. <a href="https://doi.org/10.1126/science.1233632" target="_blank" rel="noopener">doi:10.1126/science.1233632</a><small>ウイルスと細菌の共感染で耐病性（組織の保護）が損なわれる（マウス）</small></li>
   <li>Sasaki Y, Iki Y, Anan T, Hayashi J, Uematsu M (2022) Economic loss due to treatment of bovine respiratory disease in Japanese Black calves arriving at a backgrounding operation in Miyazaki. <i>Journal of Veterinary Medical Science</i> 84:1328–1334. <a href="https://doi.org/10.1292/jvms.22-0178" target="_blank" rel="noopener">doi:10.1292/jvms.22-0178</a><small>黒毛和種子牛の呼吸器病による治療の経済的損失</small></li>
   <li>Goto Y, Fukunari K, Suzuki T (2023) Multiplex RT-qPCR application in early detection of bovine respiratory disease in healthy calves. <i>Viruses</i> 15:669. <a href="https://doi.org/10.3390/v15030669" target="_blank" rel="noopener">doi:10.3390/v15030669</a><small>健常子牛の鼻咽頭スワブを対象とした12病原体のmultiplex RT-qPCR</small></li>
   <li>BRDC Frontiers・農場プロファイル実施SOP（目次）. <a href="index.html">main902.github.io/farm-profile-sop/</a><small>検体の採り方、胸囲の測り方、結果（SeF生データ・SeFレポート）</small></li>
