@@ -111,7 +111,10 @@ def render(cfg):
         bk = '' if (opts.get('noback') or not back) else f'<a class="pg-back" href="{back[0]}">{back[1]}</a>'
         h2 = f'<h2>{title}</h2>' if title else ''
         cp = f'<p class="pg-cap">{html.escape(cap)}</p>' if cap else ''
-        sections.append(f'<section class="pg-sec" id="{sid}">{tag}{h2}{cp}{figs_html}{bk}</section>')
+        if opts.get('fold'):
+            sections.append(f'<section class="pg-sec pg-foldsec" id="{sid}"><details class="pg-fold"><summary><span class="pg-fs">{title}</span><span class="pg-fh">開く</span></summary>{cp}{figs_html}</details></section>')
+        else:
+            sections.append(f'<section class="pg-sec" id="{sid}">{tag}{h2}{cp}{figs_html}{bk}</section>')
     th = cfg['theme']
     css = f':root{{--th:{th[0]};--th2:{th[1]};--th3:{th[2]}}}\n' + PGCSS + cfg.get('css', '')
     css += '.pg-mob{display:none}\n.pg-band .pg-no{font-size:20px}\n.pg-nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}.pg-nav a{color:#fff;text-decoration:none;font-size:13px;font-weight:700;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:1px 10px}.pg-nav a.on{background:#fff;color:var(--th)}\n'
@@ -213,36 +216,44 @@ KSTEPS=[(1,'申請フォームで申請','申請','申請のしかたへ'),
 (5,'終わりにする（先生が判断）','終わりにする','目安の頭数へ'),
 (6,'冷凍便で発送とアップロード','発送','発送とアップロードへ'),
 (7,'結果レポートが返ってくる','結果','結果の見かたへ')]
-KF={1:[('g4','申請のしかた','Googleアカウントを用意 → 農場のGoogle Map情報 → 申請フォームで申請（方式は「K式」）→ 共有フォルダのアドレスがメールで届く',['g4','o_gmap'])],
-2:[('haichi_k','配置図の修正（記入例）','センターが番号をふった配置図を確認し、表に牛舎の詳細を書きます',None),('fig3a','Zoneとは','牛の段階・収容方法・空間と換気・飼料と哺乳の4つが同じ場所が1つのZone',None),('fig3b','Zoneの登録','分娩60日前からの母牛と、135日齢までの子牛がいる場所を登録',None),('o_kmail','センターへの連絡（実施日・頭数・糞便）','1日でまとめるときは実施日を。採材頭数が増える場合と、糞便の解析を希望する場合はその頭数も',None)],
-3:[('fig4','キットの中身','NPS採取用チューブ24本（色付きキャップ：緑15・橙6・赤3）と白カード5枚。0〜45・46〜90・91〜135日齢を各5頭',None)],
-4:[('o_kvideo','実践ガイド動画','はじめての方は、先に動画で実施のコツを確認。K式とのちがいは下の枠で',None),('fig5','牛1頭ずつ：個体の撮り方','スマホは縦・1頭1本：チューブ → 胸囲（声）→ Zone名（声）→ 耳標 → 顔 → 横 → 後ろ',None),('fig10','NPSの採り方','下・斜め内側へ入れ、咽頭壁で10回まわす。スワブごと立てたまま冷凍庫へ（家庭用冷凍庫でOK）',None),('fig8','Zoneの撮影','時間のあるときに。スマホは横・1Zone 1本・止めずに：カード → Zone全体（消毒槽、水槽・水桶に寄る）→ ＋α',None),('fig9','Zoneカードの例','牛房サイズを書いて、撮るところを番号順に',None),('o_kfarm','従業員動線と温湿度計','Zoneの撮影と同じ日でOK。従業員動線を1本、温湿度計（CO2センサー付き）の表示も映す',None),('fig7','農場の聞き取り','時間のあるときに。紙に手書きして写真、またはPDFに直接入力。どちらでもOK',['fig7','o_sheetlink'])],
-5:[('fig11','なぜ、この頭数なの？','目安の数が集まったら、または期限が来たら終わり。NPS（緑・橙）は目標15頭（各日齢5頭）→ 目安8頭以上 → 最低5頭',None)],
-6:[('fig12','検体の保存と発送','採材したらスワブごと冷凍（家庭用冷凍庫でOK）→ ある程度集まったら保冷袋（アルミ製）へ → 発送表を貼って冷凍便',None),('fig6','共有フォルダとアップロード','アップロードは後日まとめてOK。発送したらセンターにメール。個体の動画は牛の日齢のフォルダへ',None)],
-7:[('g5','プロファイル結果','１か月以内に返送。獣医師向けの「SeF生データ」と、農家さん向けの「SeFレポート」',['g5','o_report']),('g6','Add-on解析で「Act」まで','問題が見えたところだけを深く調べ、対策につなげて、効果まで確かめる',None),('g7','Add-on解析　お悩み別メニュー','SeFレポートの提案を見て、センターへメールでご相談ください',None)]}
+KF={1:[('g4','申請のしかた','Googleアカウントを用意 → 農場のGoogle Map情報 → 申請フォームで申請（方式は「K式」）→ 共有フォルダのアドレスがメールで届く',['g4','o_gmap'],{})],
+2:[('haichi_k','配置図の修正（記入例）','センターが番号をふった配置図を確認し、表に牛舎の詳細を書きます',None,{}),('fig3b','Zoneの登録','分娩60日前からの母牛と、135日齢までの子牛がいる場所を登録',None,{}),('fig3a','解説：Zoneとは','牛の段階・収容方法・空間と換気・飼料と哺乳の4つが同じ場所が1つのZone',None,{'fold':1}),('o_kmail','センターへの連絡','1日でまとめるときは実施日を。採材頭数が増える場合はその頭数も',None,{})],
+3:[('fig4','キットの中身','NPS採取用チューブ24本（緑15・橙6・赤3）と糞便用チューブ5本。0〜45・46〜90・91〜135日齢を各5頭',None,{})],
+4:[('o_kvideo','実践ガイド動画','はじめての方は、先に動画で実施のコツを確認',None,{}),('fig5','牛1頭ずつ：個体の撮り方','スマホは縦・1頭1本：チューブ → 胸囲（声）→ Zone名（声）→ 耳標 → 顔 → 横 → 後ろ',None,{}),('fig10','NPSの採り方','下・斜め内側へ入れ、咽頭壁で10回まわす。スワブごと立てたまま冷凍庫へ（家庭用冷凍庫でOK）',None,{}),('fig8','Zoneの撮影','時間のあるときに。先にCO2センサーを置いてボタンを押す → スマホは横・1Zone 1本・止めずに',None,{}),('fig9','見本：Zoneカードの例','牛房サイズを書いて、撮るところを番号順に',None,{'fold':1}),('fig7','農場の聞き取り','時間のあるときに。紙に手書きして写真、またはPDFに直接入力。どちらでもOK',['fig7','o_sheetlink'],{})],
+5:[('o_kend','終わりにする目安','目安の数が集まったら、または期限が来たら終わり（獣医師が判断）',None,{}),('fig11','解説：なぜ、この頭数なの？','',None,{'fold':1})],
+6:[('fig12','検体の保存と発送','採材したらスワブごと冷凍（家庭用冷凍庫でOK）→ ある程度集まったら保冷袋（アルミ製）へ → 発送表を貼って冷凍便',None,{}),('fig6','共有フォルダとアップロード','アップロードは後日まとめてOK。発送したらセンターにメール。個体の動画は牛の日齢のフォルダへ',None,{})],
+7:[('g5','プロファイル結果','１か月以内に返送。獣医師向けの「SeF生データ」と、農家さん向けの「SeFレポート」',['g5','o_report'],{}),('g6','解説：Add-on解析で「Act」まで','問題が見えたところだけを深く調べ、対策につなげて、効果まで確かめる',None,{'fold':1}),('g7','解説：Add-on解析　お悩み別メニュー','SeFレポートの提案を見て、センターへメールでご相談ください',None,{'fold':1})]}
 items=[sec('s-apply','申請はこちらから','',['o_apply'],noback=True,toc=('申請','📝')),
        sec('s-media','説明動画・説明漫画','はじめての方は、まずこちらで全体をつかんでください',['o_media'],noback=True,toc=('動画・漫画','🎬')),
        sec('s-ways','2つの進め方','診療のついでに少しずつためても、実施日を決めて1日でまとめても、集めるデータと結果は同じです',['g1','o_ways'],noback=True,toc=('進め方','🔀')),
        sec('s-fig2k','K式の流れ','各ステップを押すと、その説明へ移動します',['fig2k'],toc=('流れ','▶'))]
 for n,full,short,_ in KSTEPS:
     items.append(('step',n,full,short))
-    for f,t,c,figs in KF[n]:
-        items.append(sec('s-'+f,t,c,figs or [f]))
+    for f,t,c,figs,o in KF[n]:
+        items.append(sec('s-'+f,t,c,figs or [f],**o))
 items.append(('band','detail','詳細SOP（困ったときに）','詳細SOP','📖'))
 items.append(sec('s-detail','','',['o_kdetail'],notag=True))
 items.append(sec('s-open','','',['o_open'],toc=('オープン化','ⓘ'),notag=True))
 def tf_fig5(body):
     body=body.replace('<div class="bb">\n <div class="pre">','<div class="bb">\n <div class="pgh">🎬 動画を撮る前に</div>\n <div class="pre"><span class="lab">NPSを採る牛</span>',1)
-    body=body.replace(' <div class="pre"><div class="pc" style="border-color:#8a6d00',' <div class="pre p2"><span class="lab">0〜45日齢・胸囲だけの牛</span><div class="pc" style="border-color:#8a6d00',1)
     body=body.replace(' <div class="chain">',' <div class="pgh">📹 動画の中で撮る順番</div>\n <div class="chain">',1)
     return body
 def tf_g4_k(b):
     return b.replace('<div class="bot">このあとは、STEP 2へ ▶</div>', f'<div class="bot"><a class="pg-btn" href="{FORM}" target="_blank" rel="noopener">📝 申請フォームを開く</a><div class="pg-after">このあとは、<a href="#step2">STEP 2 配置図とZone登録 ›</a></div></div>')
+FOLDCSS='''.pg-foldsec{padding-top:10px!important;padding-bottom:10px!important}
+details.pg-fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;color:#3f6b45}
+details.pg-fold>summary::-webkit-details-marker{display:none}
+details.pg-fold>summary::before{content:"▶";font-size:13px;transition:transform .15s}
+details.pg-fold[open]>summary::before{transform:rotate(90deg)}
+.pg-fh{margin-left:auto;font-size:13px;border:1px solid #cfe0cf;border-radius:999px;padding:1px 10px;color:#56795c;background:#f4f8f3}
+details.pg-fold[open] .pg-fh{display:none}
+details.pg-fold[open]>summary{margin-bottom:6px}
+'''
 INDEX=dict(file='index.html',title='農場プロファイル実施SOP（K式）｜BRDC Frontiers',theme=('#3f6b45','#e8f0e7','#cfe0cf'),
  header='<span class="pg-tag">BRDC Frontiers</span><h1>📊 農場プロファイル実施SOP<br><span style="font-size:.62em">診療・農場フロー蓄積型パッケージ（K式）</span></h1><p>期限（約1か月）までに、日々の診療のついでに少しずつ。実施日を決めて1日でまとめてもOK。</p><p class="pg-orig">※「K式」は、臨床獣医師のK先生の方式にヒントを得た呼び名です。2026年12月から、農場プロファイルはK式に一本化しました（横断パッケージの「1日でまとめて」の進め方も、K式の中で選べます）。</p><div class="pg-lead"><a class="pg-cta" href="'+FORM+'" target="_blank" rel="noopener">📝 申請フォームを開く</a><a href="#s-ways">2つの進め方 ▶</a><a href="#s-fig2k">流れ ▶</a><a href="https://youtu.be/no0Gnvm21ps?si=VB3FtnRJIXhM50e8" target="_blank" rel="noopener">▶ 実践ガイド動画</a><a href="#step7">📊 結果の見かた</a><a href="K式_実施ガイド_A4印刷用.pdf">🖨 印刷用PDF（A4）</a><a href="K式_キット同梱ガイド_A4.pdf">🧰 キット同梱ガイド（PDF）</a></div>',
  items=items,back=('#s-fig2k','▲ 流れにもどる'),
  tf={'fig2k':flow_links(KSTEPS,'xfig2k',('<div class="side">時間のあるときに：Zoneの撮影・聞き取りシート</div>','<div class="side">時間のあるときに：<a href="#s-fig8">Zoneの撮影 ›</a>・<a href="#s-fig7">聞き取りシート ›</a></div>')),'g4':tf_g4_k,'g6':tf_g6,'fig5':tf_fig5},
- css=FLOWCSS('xfig2k')+COMMON_G+'#xg6 .lead{display:none}#xg6 .mcyc{display:none}\n#xg1 .h1,#xg1 .lead{display:none}#xg1 .sh{display:block!important}#xg1 .sec{border:2px solid #cfe0cf!important}#xg1 .sh{background:#56795c!important}\n#xg1 + #xo_ways{margin-top:12px}\n.pg-top h1 span{display:inline-block;margin-top:4px}\n',
+ css=FLOWCSS('xfig2k')+COMMON_G+FOLDCSS+'#xg6 .lead{display:none}#xg6 .mcyc{display:none}\n#xg1 .h1,#xg1 .lead{display:none}#xg1 .sh{display:block!important}#xg1 .sec{border:2px solid #cfe0cf!important}#xg1 .sh{background:#56795c!important}\n#xg1 + #xo_ways{margin-top:12px}\n.pg-top h1 span{display:inline-block;margin-top:4px}\n',
  foot='© BRDC Frontiers プロファイルセンター')
 
 def redirect(file, title, anchor, msg):

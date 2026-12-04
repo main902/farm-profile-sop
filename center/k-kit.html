@@ -87,15 +87,15 @@ button.sub{background:#fff;color:var(--k);border:2px solid var(--k)}
 </head>
 <body>
 <div class="screen">
-<header class="top"><h1>K式キット作成SOP（センター用）</h1><p>蓄積型（K式）の採材キット（1農場1コンテナ）を作る手順・番号ラベル印刷・梱包チェックリスト。v0.2（2026-12-04：日齢区分を0〜45／46〜90／91〜135日齢、緑15本に変更）</p></header>
-<nav class="nav"><a href="#s1">1 全体の流れ</a><a href="#s2">2 番号のルール</a><a href="#s3">3 ラベル印刷</a><a href="#s4">4 チューブ準備</a><a href="#s4b">4.5 白カード・Zoneカード</a><a href="#s5">5 梱包チェック</a><a href="#s6">6 発送</a></nav>
+<header class="top"><h1>K式キット作成SOP（センター用）</h1><p>蓄積型（K式）の採材キット（1農場1コンテナ）を作る手順・番号ラベル印刷・梱包チェックリスト。v0.3（2026-12-04：日齢区分を0〜45／46〜90／91〜135日齢・緑15本に、白カード廃止、糞便用チューブ5本を毎回、Zoneカードに換気扇とCO2センサー）</p></header>
+<nav class="nav"><a href="#s1">1 全体の流れ</a><a href="#s2">2 番号のルール</a><a href="#s3">3 ラベル印刷</a><a href="#s4">4 チューブ準備</a><a href="#s4b">4.5 Zoneカード</a><a href="#s5">5 梱包チェック</a><a href="#s6">6 発送</a></nav>
 
 <section class="sec" id="s1"><h2>1. 全体の流れ（1農場あたり）</h2>
 <ol class="steps">
 <li><b>Zone登録が終わった農場</b>に農場コードを割り当て、台帳に記入する（例：<code>K27-001</code>＝2027年度の1農場目）</li>
 <li>このページの「3 ラベル印刷」で、<b>チューブ番号ラベル（24枚）＋コンテナ・保冷袋用ラベル</b>を1シートに印刷</li>
 <li>15 mL遠沈管にラベルを貼り、生理食塩水4 mLを入れる（緑15・橙6・赤3）</li>
-<li>白カード・Zoneカード（耐水紙）と期限札を印刷（「4.5」）。キット同梱ガイド（A4・全10ページ）も印刷：<a href="../K式_キット同梱ガイド_A4.pdf" target="_blank" rel="noopener">📄 キット同梱ガイドPDFを開く</a></li>
+<li>Zoneカード（耐水紙）と期限札を印刷（「4.5」）。キット同梱ガイド（A4・全8ページ）も印刷：<a href="../K式_キット同梱ガイド_A4.pdf" target="_blank" rel="noopener">📄 キット同梱ガイドPDFを開く</a></li>
 <li>「5 梱包チェック」のチェックリストを印刷し、2人で確認しながらコンテナに詰める</li>
 <li>発送し、台帳に発送日と期限日を記入して、獣医師にメール</li>
 </ol>
@@ -109,7 +109,6 @@ button.sub{background:#fff;color:var(--k);border:2px solid var(--k)}
 <tr><td><span class="chip cg">G 緑</span></td><td>発症していない牛</td><td>G01〜G05</td><td>G06〜G10</td><td>G11〜G15</td><td>15</td></tr>
 <tr><td><span class="chip co">O 橙</span></td><td>発症した牛（初診・治療歴なし）</td><td>O01〜O02</td><td>O03〜O04</td><td>O05〜O06</td><td>6</td></tr>
 <tr><td><span class="chip cr">R 赤</span></td><td>発症して治療している牛</td><td colspan="3">日齢の区分なし（R01〜R03）</td><td>3</td></tr>
-<tr><td><span class="chip cw">W 白カード</span></td><td>0〜45日齢・胸囲だけ</td><td colspan="3">W01〜W05（耐水紙に印刷。チューブなし）</td><td>5</td></tr>
 </table>
 <div class="note">キャップの色とラベルの記号（G・O・R）が必ず一致するように貼る。ラベルの左の帯にも色名が入るので、貼ったあとに<b>キャップの色と帯の文字</b>を照合する。</div>
 </section>
@@ -147,11 +146,8 @@ button.sub{background:#fff;color:var(--k);border:2px solid var(--k)}
 </ol>
 </section>
 
-<section class="sec" id="s4b"><h2>4.5 白カード・Zoneカードの印刷</h2>
+<section class="sec" id="s4b"><h2>4.5 Zoneカードの印刷</h2>
 <p>用紙：<b>オキナ プロジェクト耐水用紙 PW3045（A4）</b>。インクジェット（顔料インク推奨）で印刷。ラミネートはしない。印刷したら、最初の1枚で油性マジックの書き味と、水をつけてにじまないかを確認。</p>
-<h3>白カード（W01〜W05）</h3>
-<p class="small">名刺サイズ（91×55 mm）・A4に10枚＝2農場分。農場コードは「3 ラベル印刷」の欄を使います（複数農場可）。切り取り線で切る。</p>
-<div class="btns"><button onclick="printWhite()">🖨 白カードを印刷</button></div>
 <h3>Zoneカード</h3>
 <p class="small">A5サイズ・A4に2枚（真ん中で切る）。Zoneの数だけ作ります。台帳のZone名と同じにする。</p>
 <div class="form">
@@ -168,7 +164,7 @@ Z5 離乳後・群飼い</textarea></div>
 
 <section class="sec" id="s5"><h2>5. 梱包チェックリスト</h2>
 <p>農場コード・農場名を入れて印刷し、詰めた人と確認した人の2人でチェックします（入力欄は「3 ラベル印刷」と共通）。</p>
-<div class="btns"><button onclick="printChecklist()">🖨 チェックリストを印刷</button><a href="../K式_キット同梱ガイド_A4.pdf" target="_blank" rel="noopener" style="display:inline-block;border:2px solid var(--k);color:var(--k);border-radius:999px;padding:6px 16px;font-weight:900;text-decoration:none">📄 キット同梱ガイドPDF（A4・10ページ）を開く</a></div>
+<div class="btns"><button onclick="printChecklist()">🖨 チェックリストを印刷</button><a href="../K式_キット同梱ガイド_A4.pdf" target="_blank" rel="noopener" style="display:inline-block;border:2px solid var(--k);color:var(--k);border-radius:999px;padding:6px 16px;font-weight:900;text-decoration:none">📄 キット同梱ガイドPDF（A4・8ページ）を開く</a></div>
 <div id="clPreview"></div>
 </section>
 
@@ -198,7 +194,7 @@ const ITEMS=[
  ['NPS採取用チューブ 緑（G01〜G15）','15','日齢区分で3袋'],
  ['NPS採取用チューブ 橙（O01〜O06）','6','日齢区分で3袋'],
  ['NPS採取用チューブ 赤（R01〜R03）','3','1袋'],
- ['白カード（W01〜W05・耐水紙）','5','この農場の番号か確認'],
+ ['糞便用チューブ（25 mL遠沈管）','5','毎回入れる'],
  ['スワブ メンティップ 1P3005','30本（1箱）',''],
  ['除菌ウェットティッシュ','1',''],
  ['胸囲用メジャー','1',''],
@@ -211,7 +207,7 @@ const ITEMS=[
  ['保冷剤','2',''],
  ['発送表（冷凍便の着払伝票・宛先と品名記入済み）','1',''],
  ['バインダー＋農場聞き取りシート（A4表裏）','1',''],
- ['キット同梱ガイド（A4・全10ページ）','1','片面・カラー推奨'],
+ ['キット同梱ガイド（A4・全8ページ）','1','片面・カラー推奨'],
 ];
 const v=id=>document.getElementById(id).value;
 function farms(){const c=v('codes').split('\n').map(s=>s.trim()).filter(Boolean);const n=v('names').split('\n').map(s=>s.trim());return c.map((code,i)=>({code,name:n[i]||''}));}
@@ -259,8 +255,9 @@ function zcard(code,name,z){
   <div class="zm">牛房サイズ（代表1〜2か所を測って、マジックで書く）</div>
   <div class="zrow">牛房A　縦<i></i>m　×　横<i></i>m</div>
   <div class="zrow">牛房B　縦<i></i>m　×　横<i></i>m</div>
+  <div class="zm">撮影の前に：CO2センサーをZoneに置き、上のボタンを押す</div>
   <div class="zshot"><div><b><span>1</span>このカード</b>牛房サイズが読めるように</div>
-  <div><b><span>2</span>Zone全体</b>Zoneの中を移動しながら、すべての牛が映るように。途中で<b style="display:inline;font-size:3.9mm">消毒槽、水槽・水桶</b>に寄る</div>
+  <div><b><span>2</span>Zone全体</b>Zoneの中を移動しながら、すべての牛が映るように。途中で<b style="display:inline;font-size:3.9mm">消毒槽、水槽・水桶、換気扇</b>に寄る</div>
   <div><b><span>3</span>＋α（あれば）</b>哺乳牛Zone：哺乳具・流し場<br>ロボットZone：哺乳ロボットのライン<br>別の建物なら、止めずに歩いて移動</div></div></div>`;
 }
 function printZone(){
