@@ -2,7 +2,7 @@
 # 使い方（リポジトリ直下で）: python3 src/mkkitguide.py K式_キット同梱ガイド_A4.pdf
 import os,sys
 from playwright.sync_api import sync_playwright
-HIDE=['s-apply','s-media','s-ways','s-o_kmail','detail','s-detail','s-open','s-g4','step1','s-haichi_k','s-fig3a','s-fig3b','step2','step7','s-g5','s-g6','s-g7']
+HIDE=['s-apply','s-media','s-ways','s-o_kmail','detail','s-detail','s-open','s-g4','step1','s-haichi_k','s-fig3a','s-fig3b','step2','step7','s-g5','s-g6','s-g7','s-o_kresult']
 css='''
 .pg-toc,.pg-back,.pg-nav,.pg-lead,.pg-cta,.pg-btn,.pg-orig,#xfig2k em.go,.pg-foot{display:none!important}
 body{background:#fff!important}
