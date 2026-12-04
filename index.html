@@ -1,10 +1,10 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>農場プロファイル実施SOP｜BRDC Frontiers</title>
+<title>農場プロファイル実施SOP（K式）｜BRDC Frontiers</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#1c2622;--muted:#5d6a64;--line:#c9d3cd;--bg:#ffffff;--soft:#f3f6f4;
 --a:#4f7a95;--a-bg:#e6eef3;--k:#56795c;--k-bg:#e8f0e7;--c:#4a4f4c;--c-bg:#eef1ee;--warn:#b55a4f;--warn-bg:#fbe7e4;--zone:#987f43;--zone-bg:#fbf3d2}
-:root{--th:#cf7c4e;--th2:#fff3ea;--th3:#efd9c8}
+:root{--th:#56795c;--th2:#e8f0e7;--th3:#cfe0cf}
 :root{--page:#f5f7f5}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -58,6 +58,13 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:"Noto Sans JP"
 #xfig5 .pre .lab{flex-basis:100%;font-size:15px;font-weight:900;color:#5d6a64}
 .pg-foot{max-width:1040px;margin:18px auto 40px;padding:0 16px;color:#5d6a64;font-size:13px}
 
+#xfig2k a.stl{display:block;text-decoration:none;color:inherit;border-radius:14px;transition:transform .12s, box-shadow .12s}
+#xfig2k a.stl:hover .st,#xfig2k a.stl:focus .st{box-shadow:0 0 0 3px #f3e2ad;transform:translateY(-1px)}
+#xfig2k .go{display:table;margin-top:5px;font-style:normal;font-size:14px;font-weight:900;color:#fff;background:var(--th);border-radius:999px;padding:1px 12px}
+#xfig2k .st.end .go{background:#b55a4f}
+#xfig2k .st.res .go{background:#1c2622}
+#xfig2k .side a{color:#6a5a2c;font-weight:900;text-decoration:underline}
+
 .pg-top p.pg-orig{font-size:13px;opacity:.85;margin-top:6px}
 
 .pg-fig > .w{width:100%!important;max-width:1000px}
@@ -74,9 +81,9 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:"Noto Sans JP"
 #xg4 .bot{background:none!important}
 .pg-after{margin-top:8px;font-size:15px;font-weight:700;color:#5d6a64}.pg-after a{color:#b4594b;font-weight:900}
 #xg6 .lead{display:none}#xg6 .mcyc{display:none}
-#xg6 + #xg7{margin-top:14px}
-#xg2 a.resl{display:block;text-decoration:none;cursor:pointer}#xg2 a.resl .res{transition:transform .12s,box-shadow .12s;box-shadow:0 3px 0 rgba(0,0,0,.25)}#xg2 a.resl:hover .res{transform:translateY(-2px);box-shadow:0 0 0 3px #f3e2ad,0 3px 0 rgba(0,0,0,.25)}
-#xg1 .h1,#xg1 .lead{display:none}#xg1 .sh{display:block!important}#xg1 .sec{border:2px solid #efd9c8!important}
+#xg1 .h1,#xg1 .lead{display:none}#xg1 .sh{display:block!important}#xg1 .sec{border:2px solid #cfe0cf!important}#xg1 .sh{background:#56795c!important}
+#xg1 + #xo_ways{margin-top:12px}
+.pg-top h1 span{display:inline-block;margin-top:4px}
 .pg-mob{display:none}
 .pg-band .pg-no{font-size:20px}
 .pg-nav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}.pg-nav a{color:#fff;text-decoration:none;font-size:13px;font-weight:700;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:1px 10px}.pg-nav a.on{background:#fff;color:var(--th)}
@@ -160,101 +167,29 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:"Noto Sans JP"
 #xg1 .h1{margin:4px 26px 6px;font-size:34px;font-weight:900;color:#1f2328}
 #xg1 .h1 span{color:#cf7c4e}
 #xg1 .lead{margin:0 26px 4px;font-size:19px;color:#5d6a64;font-weight:700}
-#xg1 .sec{margin-top:6px!important}#xg2{--o:#cf7c4e;--o2:#efb486;--ob:#fff3ea;--a:#b4594b;--k:#4e8a5c;--kb:#eaf5eb;--ab:#fdeee9;--ink:#1f2328;--mut:#5d6a64;--p:#7d67a2}
-#xg2 *{box-sizing:border-box}
-#xg2{margin:0;background:#fff;font-family:"Noto Sans CJK JP",sans-serif;color:var(--ink)}
-#xg2 .w{width:1000px;background:#fff;padding:14px 0 18px}
-#xg2 .top{padding:18px 34px 0;position:relative;height:204px;background:linear-gradient(180deg,#fff 0%,#fff 70%,#fdeee3 100%)}
-#xg2 .cat{font-size:26px;font-weight:900;line-height:1.35}
-#xg2 .cat .two{color:var(--o);font-size:34px}
-#xg2 .ttl{font-size:48px;font-weight:900;color:var(--o);letter-spacing:.01em;margin-top:4px;line-height:1.1}
-#xg2 .sub{display:flex;align-items:center;gap:14px;margin-top:12px}
-#xg2 .sub .b{background:var(--o);color:#fff;font-size:24px;font-weight:900;padding:4px 16px;border-radius:6px}
-#xg2 .sub span{font-size:22px;font-weight:700}
-#xg2 .cows{position:absolute;right:30px;top:12px}
-#xg2 .sec{margin:10px 26px 0;border:2px solid #efd9c8;border-radius:12px;overflow:hidden;background:#fff}
-#xg2 .sh{background:var(--o);color:#fff;font-weight:900;font-size:23px;text-align:center;padding:5px}
-#xg2 .four{display:grid;grid-template-columns:repeat(4,1fr);padding:6px 8px}
-#xg2 .four div{display:flex;align-items:center;justify-content:center;gap:10px;font-size:20px;font-weight:700;border-right:1px dashed #e6c3ab}
-#xg2 .four div:last-child{border:none}
-#xg2 .note{text-align:center;font-size:16px;font-weight:700;padding:0 0 6px}
-#xg2 .flow{padding:12px 16px 14px;position:relative}
-#xg2 .q{border:2px solid;border-radius:10px;padding:8px 14px;font-size:19px;font-weight:700;background:#fff;display:flex;align-items:center;gap:10px}
-#xg2 .qa{border-color:var(--o)}
-#xg2 .qk{border-color:var(--k)}
-#xg2 .lab{font-size:18px;font-weight:900}
-#xg2 .res{border-radius:10px;color:#fff;font-weight:900;font-size:20px;text-align:center;padding:10px 6px;line-height:1.25}
-#xg2 .res small{display:block;font-size:14px;font-weight:700;opacity:.95}
-#xg2 .cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:8px 12px 10px}
-#xg2 .cd{border:2px solid;border-radius:12px;padding:10px 14px 0;display:flex;flex-direction:column}
-#xg2 .cd.a{border-color:#ecd0c5}
-#xg2 .cd.k{border-color:#bcd8bf}
-#xg2 .cd h3{margin:0;font-size:23px;font-weight:900;text-align:center;line-height:1.2}
-#xg2 .cd.a h3{color:var(--a)}
-#xg2 .cd.k h3{color:var(--k)}
-#xg2 .pill{display:block;width:max-content;margin:6px auto 2px;color:#fff;font-weight:900;font-size:16px;padding:1px 14px;border-radius:999px}
-#xg2 .cd.a .pill{background:var(--a)}
-#xg2 .cd.k .pill{background:var(--k)}
-#xg2 .typ{text-align:center;font-weight:900;font-size:18px;margin-bottom:4px}
-#xg2 .cd.a .typ{color:var(--a)}
-#xg2 .cd.k .typ{color:var(--k)}
-#xg2 .it{display:grid;grid-template-columns:30px 1fr;gap:6px;margin-top:4px}
-#xg2 .it h4{margin:0;font-size:17px;font-weight:900}
-#xg2 .cd.a h4{color:var(--a)}
-#xg2 .cd.k h4{color:var(--k)}
-#xg2 .it ul{margin:1px 0 0;padding-left:1.1em;font-size:14.5px;line-height:1.36}
-#xg2 .ft{margin-top:auto;border-top:1px solid #ddd;display:grid;grid-template-columns:repeat(3,1fr);font-size:15px;font-weight:700;padding:7px 0;margin-left:-14px;margin-right:-14px;text-align:center}
-#xg2 .bot{position:absolute;left:0;right:0;bottom:0;height:84px;background:var(--o);display:flex;align-items:center;justify-content:space-between;padding:0 26px;color:#fff}
-#xg2 .bot .l{font-size:26px;font-weight:900;line-height:1.3}
-#xg2 .bot .l span{color:#f3e2ad}
-#xg2 .bot .r{background:#fff;color:var(--o);border-radius:10px;padding:8px 18px;font-size:20px;font-weight:900;text-align:center;line-height:1.35}
-#xg2 .url{background:#1f3a5f;color:#fff;border-radius:6px;padding:2px 14px;font-size:18px;font-weight:900;display:inline-block;margin-bottom:4px}
-#xg2 .cards2{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:12px}
-#xg2 .cx{border:3px solid;border-radius:14px;padding:10px 14px 12px;display:flex;flex-direction:column;align-items:stretch}
-#xg2 .cx.a{border-color:#b4594b}
-#xg2 .cx.k{border-color:#4e8a5c;background:#f7fbf7}
-#xg2 .cxh{text-align:center;font-size:27px;font-weight:900;line-height:1.2}
-#xg2 .a .cxh{color:#b4594b}
-#xg2 .k .cxh{color:#4e8a5c}
-#xg2 .cxs{text-align:center;font-size:17px;font-weight:700;color:#5d6a64;margin-bottom:6px}
-#xg2 .tls{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
-#xg2 .tl{background:#f6f6f4;border-radius:10px;padding:8px 4px;text-align:center}
-#xg2 .ti{font-size:34px;line-height:1.1}
-#xg2 .tt{font-size:16px;line-height:1.35;margin-top:4px}
-#xg2 .tt b{font-size:19px}
-#xg2 .fx{margin-top:10px;border-radius:10px;text-align:center;font-weight:900;padding:10px 6px;font-size:19px}
-#xg2 .fx.a{background:#fdeee9;color:#b4594b}
-#xg2 .fx.k{background:#4e8a5c;color:#fff;font-size:23px;line-height:1.35;box-shadow:0 0 0 3px #f3e2ad inset}
-#xg2 .h1{margin:4px 26px 6px;font-size:34px;font-weight:900;color:#1f2328}
-#xg2 .h1 span{color:#cf7c4e}
-#xg2 .lead{margin:0 26px 4px;font-size:19px;color:#5d6a64;font-weight:700}
-#xg2 .sec{margin-top:6px!important}#xo_choose .w{width:1000px}
-#xo_choose .q{border:2px solid #cf7c4e;border-radius:12px;padding:8px 12px;font-size:16px;font-weight:900;background:#fff}
-#xo_choose .q.k{border-color:#4e8a5c}
-#xo_choose .br{display:grid;grid-template-columns:auto 1fr;gap:6px 8px;align-items:center;margin:6px 0 10px 10px}
-#xo_choose .br i{font-style:normal;font-weight:900;font-size:14px;white-space:nowrap}
-#xo_choose .r{display:block;border-radius:10px;color:#fff;font-weight:900;font-size:15px;padding:6px 10px;text-decoration:none}
-#xo_choose .r small{display:block;font-size:12px;font-weight:700;opacity:.95}
-#xo_choose .sub{margin:4px 0 10px 10px;border-left:3px solid #efd9c8;padding-left:10px}
-#xo_choose .nt{font-size:13px;color:#5d6a64;margin-top:6px}#xo_routes *{box-sizing:border-box}
-#xo_routes{margin:0;background:#fff;font-family:"Noto Sans CJK JP",sans-serif;color:#1f2328}
-#xo_routes .w{width:1000px;padding:6px 0 10px}
-#xo_routes .rt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-#xo_routes .ill{max-width:100%;height:auto}
-#xo_routes .rt a{text-decoration:none;color:inherit;display:block;transition:transform .12s}
-#xo_routes .rt a:hover{transform:translateY(-2px)}
-#xo_routes .c{border:4px solid var(--c);border-radius:20px;overflow:hidden;background:var(--bg);min-height:578px;display:flex;flex-direction:column}
-#xo_routes .h{background:var(--c);color:#fff;text-align:center;padding:12px 8px 10px}
-#xo_routes .h .t{font-size:34px;font-weight:900;line-height:1.15}
-#xo_routes .h .s{font-size:18px;font-weight:700;opacity:.95;margin-top:2px}
-#xo_routes .ill{display:block;margin:10px auto 0}
-#xo_routes .pts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:6px 16px 0}
-#xo_routes .p{background:#fff;border-radius:12px;text-align:center;padding:8px 2px;font-size:16px;font-weight:700;line-height:1.35;border:2px solid var(--l)}
-#xo_routes .p b{font-size:21px;color:var(--c)}
-#xo_routes .go{margin:auto 16px 16px;position:relative;top:14px;margin-bottom:30px;background:var(--c);color:#fff;border-radius:999px;text-align:center;font-size:24px;font-weight:900;padding:10px;box-shadow:0 4px 0 var(--d)}
-#xo_routes .fx{margin:12px 16px 0;border-radius:12px;text-align:center;font-weight:900;padding:10px 6px;font-size:22px;line-height:1.35}
-#xo_routes .yt{margin:8px 16px 0;text-align:center;font-weight:900;font-size:20px;color:#fff;background:#b55a4f;border-radius:12px;padding:8px}
-#xo_routes .yt{background:none!important;color:#b55a4f!important;border:2px dashed #e6c0bb;font-size:17px!important}#xg4 *{box-sizing:border-box}
+#xg1 .sec{margin-top:6px!important}#xo_ways .w{width:1000px;padding:6px 0 10px}
+#xo_ways .wy{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#xo_ways .wc{border:3px solid var(--c);border-radius:16px;background:var(--b);padding:12px 16px}
+#xo_ways .wc h3{margin:0 0 4px;font-size:23px;font-weight:900;color:var(--c)}
+#xo_ways .wc .s{font-size:16px;font-weight:700;color:#5d6a64;margin-bottom:8px}
+#xo_ways .wc ul{margin:0;padding-left:1.2em;font-size:17px;line-height:1.65}
+#xo_ways .wc .fit{margin-top:8px;font-size:15.5px;font-weight:700;background:#fff;border-radius:10px;padding:6px 10px}
+#xo_ways .same{margin-top:12px;border:2px dashed #56795c;border-radius:12px;padding:8px 14px;font-size:17px;font-weight:700;line-height:1.6;background:#fff}
+#xo_ways .same b{color:#56795c}#xfig2k *{box-sizing:border-box}
+#xfig2k{margin:0;background:#fff;color:var(--ink);font-family:"Noto Sans CJK JP","IPAPGothic",sans-serif;font-size:22px;line-height:1.5}
+#xfig2k .w{width:1000px;padding:28px 28px 32px}
+#xfig2k h1{font-size:36px;margin:0 0 4px;font-weight:900}
+#xfig2k .sub{color:var(--muted);font-size:20px;margin-bottom:18px}
+#xfig2k .tag{display:inline-block;color:#fff;border-radius:999px;padding:0 14px;font-weight:700;font-size:19px;line-height:1.7}#xfig2k .st{display:grid;grid-template-columns:52px 1fr;gap:12px;align-items:center;border:2px solid var(--k);background:var(--k-bg);border-radius:14px;padding:9px 16px}
+#xfig2k .st .n{width:44px;height:44px;border-radius:50%;background:var(--k);color:#fff;font-size:22px;font-weight:900;text-align:center;line-height:44px}
+#xfig2k .st b{font-size:23px;display:block;line-height:1.3}
+#xfig2k .st small{font-size:17px;color:var(--muted)}
+#xfig2k .st.end{border-color:var(--warn);background:var(--warn-bg)}
+#xfig2k .st.end .n{background:var(--warn)}
+#xfig2k .st.res{border-color:var(--ink);background:#f3f4f3}
+#xfig2k .st.res .n{background:var(--ink)}
+#xfig2k .dn{text-align:center;color:var(--k);font-size:22px;line-height:1;margin:5px 0}
+#xfig2k .side{margin:6px 0 0 64px;border:2px dashed var(--zone);border-radius:12px;padding:6px 12px;font-size:18px;background:#fffdf5;color:#6a5a2c;font-weight:700}#xg4 *{box-sizing:border-box}
 #xg4{margin:0;background:#fff;font-family:"Noto Sans CJK JP",sans-serif;color:#1f2328}
 #xg4 .w{width:1000px;background:#fff;padding:14px 0 18px}
 #xg4 .sec{margin:0 26px;border:2px solid #efd9c8;border-radius:12px;overflow:hidden}
@@ -277,7 +212,452 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:"Noto Sans JP"
 #xo_gmap .g{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:0 12px 12px}
 #xo_gmap .g div{background:#fff;border:1px solid #e9cbb6;border-radius:10px;padding:8px 10px;font-size:15px;font-weight:700;line-height:1.5}
 #xo_gmap .g b{display:block;color:#b4594b}
-#xo_gmap .g code{font-family:inherit;font-weight:400;color:#3a4540;word-break:break-all}#xg5 *{box-sizing:border-box}
+#xo_gmap .g code{font-family:inherit;font-weight:400;color:#3a4540;word-break:break-all}#xhaichi_k .w{width:1000px;padding:6px 0 10px}
+#xhaichi_k .how{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0 0 12px}
+#xhaichi_k .how div{border:2px solid var(--th3);background:var(--th2);border-radius:12px;padding:8px 12px;font-size:17px;font-weight:700;line-height:1.45}
+#xhaichi_k .how b{display:block;color:var(--th);font-size:19px;font-weight:900}
+#xhaichi_k .ex{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:14px;align-items:start}
+#xhaichi_k .ph{margin:0}
+#xhaichi_k .ph img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid #cfd8d2}
+#xhaichi_k .ph figcaption{font-size:14px;color:#5d6a64;margin-top:4px}
+#xhaichi_k table{width:100%;border-collapse:collapse;font-size:17px}
+#xhaichi_k th,#xhaichi_k td{border:1px solid #cfd8d2;padding:7px 10px;text-align:left}
+#xhaichi_k th{background:var(--th);color:#fff;font-weight:900}
+#xhaichi_k td:first-child{width:56px;text-align:center;font-weight:900}
+#xhaichi_k td:first-child span{display:inline-block;width:28px;height:28px;line-height:28px;border-radius:6px;background:#fff;border:2px solid #b55a4f;color:#b55a4f}
+#xhaichi_k .note{margin-top:10px;font-size:15px;color:#5d6a64;font-weight:700}
+#xhaichi_k .go{margin-top:10px;border:2px dashed #987f43;background:#fffcf0;border-radius:12px;padding:8px 12px;font-size:16px;font-weight:900;color:#6a5a2c}#xfig3a *{box-sizing:border-box}
+#xfig3a{margin:0;background:#fff;color:var(--ink);font-family:"Noto Sans CJK JP","IPAPGothic",sans-serif;font-size:22px;line-height:1.5}
+#xfig3a .w{width:1000px;padding:28px 28px 32px}
+#xfig3a h1{font-size:36px;margin:0 0 4px;font-weight:900}
+#xfig3a .sub{color:var(--muted);font-size:20px;margin-bottom:18px}
+#xfig3a .tag{display:inline-block;color:#fff;border-radius:999px;padding:0 14px;font-weight:700;font-size:19px;line-height:1.7}#xfig3a .def{background:var(--zone-bg);border:2px solid var(--zone);border-radius:16px;padding:14px 18px;margin-bottom:16px}
+#xfig3a .def b{font-size:28px;color:#6a5a2c;font-weight:900;line-height:1.35;display:block}
+#xfig3a .def span{font-size:20px;color:#6a5a2c}
+#xfig3a .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+#xfig3a .cd{display:grid;grid-template-columns:78px 1fr;gap:10px;border:2px solid var(--line);border-radius:14px;padding:10px 14px;align-items:center}
+#xfig3a .cd .t{font-size:25px;font-weight:900}
+#xfig3a .cd .t i{font-style:normal;display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;border-radius:50%;background:var(--zone);color:#fff;font-size:20px;margin-right:8px;vertical-align:2px}
+#xfig3a .cd .e{font-size:19px;color:var(--muted);line-height:1.45;margin-top:2px}
+#xfig3a .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#xfig3a .rl{border-radius:16px;border:2px solid;padding:12px 14px}
+#xfig3a .rl.n{border-color:var(--warn);background:#fffafa}
+#xfig3a .rl.y{border-color:var(--k);background:#fafcfa}
+#xfig3a .rl h2{margin:0 0 6px;font-size:24px;font-weight:900;line-height:1.3}
+#xfig3a .rl.n h2{color:var(--warn)}
+#xfig3a .rl.y h2{color:var(--k)}
+#xfig3a .rl small{display:block;font-size:19px;color:var(--muted);margin-top:4px;text-align:center}
+#xfig3a .reg{margin-top:16px;background:var(--c-bg);border-radius:14px;padding:12px 16px;font-size:21px;font-weight:700}
+#xfig3a .reg span{display:inline-block;background:#fff;border:2px solid var(--c);border-radius:999px;padding:0 14px;margin:2px 4px 2px 0}
+#xfig3a .target{background:var(--ink);border-radius:18px;padding:14px 16px 16px;margin-bottom:10px}
+#xfig3a .th{color:#fff;font-size:30px;font-weight:900;margin:0 4px 10px}
+#xfig3a .tg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#xfig3a .tc{background:#fff;border-radius:14px;padding:12px 16px}
+#xfig3a .tk{display:inline-block;color:#fff;font-weight:900;font-size:21px;border-radius:999px;padding:0 16px;margin-bottom:4px}
+#xfig3a .tc b{display:block;font-size:26px;line-height:1.35;font-weight:900}
+#xfig3a .tc small{display:block;font-size:19px;color:var(--muted);margin-top:4px}
+#xfig3a .between{text-align:center;font-size:21px;font-weight:700;color:var(--muted);margin:2px 0 12px}#xfig3b *{box-sizing:border-box}
+#xfig3b{margin:0;background:#fff;color:var(--ink);font-family:"Noto Sans CJK JP","IPAPGothic",sans-serif;font-size:22px;line-height:1.5}
+#xfig3b .w{width:1000px;padding:28px 28px 32px}
+#xfig3b h1{font-size:36px;margin:0 0 4px;font-weight:900}
+#xfig3b .sub{color:var(--muted);font-size:20px;margin-bottom:18px}
+#xfig3b .tag{display:inline-block;color:#fff;border-radius:999px;padding:0 14px;font-weight:700;font-size:19px;line-height:1.7}#xfig3b .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-bottom:22px}
+#xfig3b .fs{min-height:135px;border-radius:14px;border:2px solid var(--c);background:var(--c-bg);padding:10px 12px;position:relative;font-size:21px;font-weight:700;line-height:1.35}
+#xfig3b .fs .n{position:absolute;left:-12px;top:-14px;width:32px;height:32px;border-radius:50%;background:var(--c);color:#fff;text-align:center;line-height:32px;font-size:18px}
+#xfig3b .fs small{display:block;font-weight:400;font-size:17px;color:var(--muted);margin-top:2px}
+#xfig3b .fs:not(:last-child)::after{content:"▶";position:absolute;right:-24px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:20px}
+#xfig3b .panel{border:2px solid var(--line);border-radius:16px;padding:14px 16px}
+#xfig3b .panel h2{margin:0 0 8px;font-size:26px;font-weight:900}
+#xfig3b .lg{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:8px;font-size:19px}
+#xfig3b .lg span{display:inline-flex;align-items:center;gap:6px}
+#xfig3b .lg i{width:20px;height:20px;border-radius:5px;display:inline-block;border:2px solid}
+#xfig3b .zx{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;background:#f3f6f4;border-radius:12px;padding:12px}
+#xfig3b .bd{background:#fff;border:3px solid #4f7a95;border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+#xfig3b .bd.split,#xfig3b .bd.grp{grid-column:span 2}
+#xfig3b .bd .bn{font-size:17px;font-weight:700;color:#5d6a64}
+#xfig3b .bd .bn small{font-size:14px;margin-left:6px}
+#xfig3b .bd .bu{font-size:20px;font-weight:900;line-height:1.3}
+#xfig3b .zt{display:inline-block;align-self:flex-start;margin-top:4px;background:#4f7a95;color:#fff;font-weight:900;font-size:19px;border-radius:999px;padding:1px 14px}
+#xfig3b .zt.off{background:#e3e7e5;color:#5d6a64;font-size:15px}
+#xfig3b .bd.no{border:2px dashed #9aa8a1;background:#fafbfa}
+#xfig3b .bd.no .bu{color:#5d6a64;font-weight:700}
+#xfig3b .bd.z1{background:#e6eef3}
+#xfig3b .bd.split{border-color:#5d6a64}
+#xfig3b .bd.grp{border-color:#6a6475}
+#xfig3b .halves{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+#xfig3b .hf{border-radius:10px;padding:8px 10px;border:3px solid}
+#xfig3b .hz3{background:#fbf3d2;border-color:#987f43}
+#xfig3b .hz3 .zt{background:#987f43}
+#xfig3b .hz4{background:#e8f0e7;border-color:#56795c}
+#xfig3b .hz4 .zt{background:#56795c}
+#xfig3b .hz5{background:#e8ecf4;border-color:#6a6475}
+#xfig3b .hz5 .zt{background:#4a4560}
+#xfig3b .hz6{background:#f3f4f8;border:2px solid #9a95a6}
+#xfig3b .hz6 .zt{background:#4a4560}
+#xfig3b .shot{margin-top:6px;font-size:14px;font-weight:900;color:#5d6a64}
+#xfig3b .shot.on{color:#4f7a95}
+#xfig3b .zleg{display:flex;gap:18px;flex-wrap:wrap;font-size:16px;color:#5d6a64;margin:8px 0 6px}
+#xfig3b .zleg i{display:inline-block;width:16px;height:16px;border-radius:4px;vertical-align:-2px;margin-right:6px}
+#xfig3b .zleg .c1{background:#4f7a95}
+#xfig3b .zleg .c0{border:2px dashed #9aa8a1;background:#fafbfa}#xo_kmail .w{width:1000px;padding:6px 0 10px}
+#xo_kmail .mail{border:2px solid #4f7a95;border-radius:14px;overflow:hidden}
+#xo_kmail .mh{background:#4f7a95;color:#fff;font-weight:900;font-size:20px;padding:6px 14px}
+#xo_kmail .mb{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;padding:12px}
+#xo_kmail .mb div{background:#e6eef3;border-radius:10px;padding:10px 12px;font-size:17px;font-weight:900;line-height:1.4}
+#xo_kmail .mb small{display:block;font-size:14px;font-weight:700;color:#5d6a64}
+#xo_kmail .add{margin-top:12px;border:2px solid #987f43;border-radius:14px;background:#fbf3d2;padding:8px 14px}
+#xo_kmail .add b.t{display:block;font-size:18px;color:#6a5a2c;margin-bottom:2px}
+#xo_kmail .add ul{margin:0;padding-left:1.2em;font-size:16px;line-height:1.65}
+#xo_kmail .nt{margin:10px 0 0;font-size:16px;font-weight:700;color:#b55a4f}#xfig4 *{box-sizing:border-box}
+#xfig4{margin:0;background:#fff;color:var(--ink);font-family:"Noto Sans CJK JP","IPAPGothic",sans-serif;font-size:22px;line-height:1.5}
+#xfig4 .w{width:1000px;padding:28px 28px 32px}
+#xfig4 h1{font-size:36px;margin:0 0 4px;font-weight:900}
+#xfig4 .sub{color:var(--muted);font-size:20px;margin-bottom:18px}
+#xfig4 .tag{display:inline-block;color:#fff;border-radius:999px;padding:0 14px;font-weight:700;font-size:19px;line-height:1.7}#xfig4 h2{font-size:26px;margin:18px 0 8px;font-weight:900}
+#xfig4 .tubes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+#xfig4 .tc{border:2px solid;border-radius:16px;padding:12px 14px;display:grid;grid-template-columns:62px 1fr;gap:10px;align-items:center}
+#xfig4 .tc.b{border-color:#5b9a76;background:#eef8f1}
+#xfig4 .tc.o{border-color:#d39c66;background:#fdf2e6}
+#xfig4 .tc.r{border-color:#b55a4f;background:#fdeceb}
+#xfig4 .tc .n{font-size:34px;font-weight:900;line-height:1.1}
+#xfig4 .tc .n small{font-size:20px}
+#xfig4 .tc.b .n{color:#5b9a76}
+#xfig4 .tc.o .n{color:#b5651d}
+#xfig4 .tc.r .n{color:#b55a4f}
+#xfig4 .tc .d{font-size:20px;font-weight:700;line-height:1.35;margin-top:2px}
+#xfig4 .tc .d small{display:block;font-size:17px;font-weight:400;color:var(--muted)}
+#xfig4 .items{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+#xfig4 .it{border:2px solid var(--line);border-radius:14px;padding:10px 6px 10px;text-align:center}
+#xfig4 .it b{display:block;font-size:20px;line-height:1.3;margin-top:4px}
+#xfig4 .it small{display:block;font-size:16px;color:var(--muted);line-height:1.3}
+#xfig4 .note{margin-top:14px;border:2px dashed var(--c);border-radius:12px;padding:10px 14px;font-size:20px;font-weight:700}
+#xfig4 .tot{font-size:21px;color:var(--muted)}
+#xfig4 .goal{margin-top:12px;border:2px solid var(--ink);border-radius:14px;padding:10px 16px}
+#xfig4 .gt{font-size:22px;font-weight:900}
+#xfig4 .gr{display:flex;gap:22px;flex-wrap:wrap;font-size:21px;margin:4px 0}
+#xfig4 .gr b{font-size:27px}
+#xfig4 .gn{font-size:20px;line-height:1.55;color:#333}
+#xfig4 .cont{margin-top:14px;display:grid;grid-template-columns:100px 1fr;gap:12px;align-items:center;border:2px solid var(--k);background:var(--k-bg);border-radius:14px;padding:10px 16px}
+#xfig4 .cont b{font-size:24px;display:block}
+#xfig4 .cont small{font-size:19px;color:var(--muted)}
+#xfig4 .tt{width:100%;border-collapse:separate;border-spacing:0 6px;font-size:20px}
+#xfig4 .tt th{font-size:17px;color:var(--muted);text-align:center;font-weight:700;padding:2px 6px}
+#xfig4 .tt td{padding:8px 10px;text-align:center;font-size:26px;font-weight:900;background:#f6f8f6}
+#xfig4 .tt td:first-child{border-radius:10px 0 0 10px;text-align:left;font-size:24px;white-space:nowrap}
+#xfig4 .tt td:last-child{border-radius:0 10px 10px 0;color:var(--muted)}
+#xfig4 .tt td:nth-child(2){text-align:left;font-size:20px;font-weight:700}
+#xfig4 .tt td small{display:block;font-size:16px;font-weight:400;color:var(--muted)}
+#xfig4 .tt .g td{background:#eef8f1}
+#xfig4 .tt .o td{background:#fdf2e6}
+#xfig4 .tt .r td{background:#fdeceb}
+#xfig4 .tt .wh td{background:#f3f6f4}
+#xfig4 .tt td.hl{outline:3px solid #1c2622;outline-offset:-3px}
+#xfig4 .tt th.hl{color:#1c2622}
+#xfig4 .tt td.nb{font-size:18px;font-weight:700;color:#b55a4f}
+#xfig4 .sw{display:inline-block;width:18px;height:30px;border-radius:4px 4px 9px 9px;vertical-align:middle;margin-right:8px}
+#xfig4 .tt .w td{background:#f3f4f3}
+#xfig4 .card{display:inline-block;width:26px;height:20px;border:2px solid #5d6a64;border-radius:3px;font-size:13px;text-align:center;line-height:16px;vertical-align:middle;margin-right:6px;background:#fff;color:#5d6a64}
+#xfig4 .grp{border:2px solid var(--gc);border-radius:14px;margin-bottom:12px;overflow:hidden}
+#xfig4 .grp .gh{background:var(--gc);color:#fff;font-weight:900;font-size:21px;padding:4px 14px}
+#xfig4 .grp .gi{display:grid;gap:8px;padding:8px}
+#xfig4 .grp .it{border:none;background:#f6f8f6}
+#xfig4 .two{display:grid;grid-template-columns:3fr 2fr;gap:12px}
+#xfig4 .rules{margin-top:10px;border:2px solid var(--ink);border-radius:12px;padding:8px 14px;font-size:20px;line-height:1.6}
+#xfig4 .tt th{white-space:nowrap}#xo_kvideo .w{width:1000px;padding:6px 0 10px}
+#xo_kvideo .yt{display:grid;grid-template-columns:300px 1fr;gap:16px;align-items:center;text-decoration:none;color:inherit;border:3px solid #b55a4f;border-radius:16px;padding:10px;background:#fff5f4}
+#xo_kvideo .yt .th{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:16/9;background:#222}
+#xo_kvideo .yt img{width:100%;height:100%;object-fit:cover;display:block}
+#xo_kvideo .yt .pl{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+#xo_kvideo .yt .pl span{width:64px;height:44px;border-radius:12px;background:#b55a4f;color:#fff;font-size:24px;display:flex;align-items:center;justify-content:center}
+#xo_kvideo .yt b{display:block;font-size:20px;font-weight:900;color:#b55a4f}
+#xo_kvideo .yt p{margin:4px 0 0;font-size:16px;font-weight:700}
+#xo_kvideo .dif{margin-top:10px;border:2px solid #56795c;border-radius:12px;background:#e8f0e7;padding:8px 14px;font-size:16px;line-height:1.65}
+#xo_kvideo .dif b.t{color:#56795c}
+#xo_kvideo .dif ul{margin:2px 0 0;padding-left:1.2em}#xfig5 *{box-sizing:border-box}
+#xfig5{margin:0;background:#fff;color:var(--ink);font-family:"Noto Sans CJK JP","IPAPGothic",sans-serif;font-size:22px;line-height:1.5}
+#xfig5 .w{width:1000px;padding:28px 28px 32px}
+#xfig5 h1{font-size:36px;margin:0 0 4px;font-weight:900}
+#xfig5 .sub{color:var(--muted);font-size:20px;margin-bottom:18px}
+#xfig5 .tag{display:inline-block;color:#fff;border-radius:999px;padding:0 14px;font-weight:700;font-size:19px;line-height:1.7}#xfig5 .hd{display:flex;align-items:center;justify-content:space-between;gap:16px}
+#xfig5 .blk{border-radius:18px;border:2px solid;margin-top:16px;overflow:hidden}
+#xfig5 .blk .bh{color:#fff;padding:10px 18px;font-size:27px;font-weight:900}
+#xfig5 .blk .bb{padding:14px 16px 16px}
+#xfig5 .k{border-color:var(--k)}
+#xfig5 .k .bh{background:var(--k)}
+#xfig5 .a{border-color:var(--a)}
+#xfig5 .a .bh{background:var(--a)}
+#xfig5 .pre{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+#xfig5 .pc{background:var(--c-bg);border:2px solid var(--c);border-radius:12px;padding:6px 14px;font-size:21px;font-weight:700}
+#xfig5 .pc.go{background:var(--ink);color:#fff;border-color:var(--ink)}
+#xfig5 .ar{font-size:22px;color:var(--muted)}
+#xfig5 .chain{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+#xfig5 .cut{position:relative;border-radius:12px;padding:8px 10px 10px;border:2px solid;min-height:104px}
+#xfig5 .cut.v{border-color:var(--a);background:var(--a-bg)}
+#xfig5 .cut.s{border-color:var(--k);background:var(--k-bg)}
+#xfig5 .cut .t{display:inline-block;color:#fff;font-size:17px;font-weight:900;border-radius:999px;padding:0 10px;margin-bottom:2px}
+#xfig5 .cut.v .t{background:var(--a)}
+#xfig5 .cut.s .t{background:var(--k)}
+#xfig5 .cut b{display:block;font-size:21px;line-height:1.3}
+#xfig5 .cut small{display:block;font-size:17px;color:var(--muted);line-height:1.3}
+#xfig5 .cut:not(:nth-child(4n)):not(:last-child)::after{content:"▶";position:absolute;right:-19px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:17px}
+#xfig5 .cut.split{background:linear-gradient(135deg,#e8f0e7 0 50%,#e6eef3 50% 100%);border-color:#7f8f86;padding:0}
+#xfig5 .cut.split .p1{position:absolute;left:10px;top:8px}
+#xfig5 .cut.split .p2{position:absolute;right:10px;bottom:8px;text-align:right;width:62%}
+#xfig5 .cut.split .p2 b{font-size:18px}
+#xfig5 .up{margin-top:12px;font-size:21px;font-weight:700;background:var(--c-bg);border-radius:10px;padding:8px 14px}
+#xfig5 .vnote{margin-top:12px;border:2px solid var(--a);background:var(--a-bg);border-radius:12px;padding:8px 14px;font-size:20px}
+#xfig5 .vnote .t{display:inline-block;color:#fff;background:var(--a);font-size:17px;font-weight:900;border-radius:999px;padding:0 10px;margin-right:8px}
+#xfig5 .leg{display:flex;gap:16px;font-size:19px;margin-top:6px;color:var(--muted)}
+#xfig5 .leg span{display:inline-flex;gap:6px;align-items:center}
+#xfig5 .leg i{display:inline-block;color:#fff;font-style:normal;font-weight:900;border-radius:999px;padding:0 10px;font-size:16px}
+#xfig5 .lt{font-size:18px;font-weight:400;color:var(--muted);margin-left:12px}
+#xfig5 .fold{margin-top:16px;border:2px solid var(--ink);border-radius:16px;padding:12px 16px}
+#xfig5 .fh{font-size:23px;font-weight:900}
+#xfig5 .fs{display:flex;gap:10px;margin:8px 0}
+#xfig5 .fs span{flex:1;text-align:center;border:2px solid var(--ink);border-radius:10px;padding:6px;font-size:22px;font-weight:900;background:#fff}
+#xfig5 .fs span.m{background:var(--ink);color:#fff}
+#xfig5 .fn{font-size:18px;color:var(--muted)}
+#xfig5 .wnote{margin-top:10px;display:grid;grid-template-columns:52px 1fr;gap:10px;align-items:center;border:2px dashed #5d6a64;border-radius:12px;padding:8px 14px;background:#fafbfa}
+#xfig5 .wnote b{font-size:21px;display:block}
+#xfig5 .wnote small{font-size:18px;color:var(--muted)}
+#xfig5 .wc{width:46px;height:36px;border:3px solid #5d6a64;border-radius:5px;background:#fff;font-weight:900;font-size:20px;text-align:center;line-height:30px;color:#5d6a64}
+#xfig5 .cut{min-height:150px;display:flex;flex-direction:column;align-items:center;text-align:center;padding:8px 8px 10px}
+#xfig5 .cut .top{align-self:flex-start;display:flex;gap:6px;align-items:center}
+#xfig5 .cut .top b{font-size:21px}
+#xfig5 .cut svg{margin:6px 0 2px}
+#xfig5 .cut small{font-size:15px!important}
+#xfig5 .cut.split{background:linear-gradient(135deg,#e8f0e7 0 55%,#e6eef3 55% 100%);border-color:#7f8f86;padding:8px 8px 10px}
+#xfig5 .t.sm{font-size:14px!important;padding:0 7px!important;margin-right:4px}
+#xfig5 .pc{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:19px!important}
+#xfig5 .cut.split{display:grid!important;grid-template-rows:auto auto;gap:0;padding:0!important;overflow:hidden}
+#xfig5 .cut.split .ea{padding:8px 10px 6px;background:#e8f0e7}
+#xfig5 .cut.split .ea svg{display:block;margin:2px auto 0}
+#xfig5 .cut.split .ea small{display:block;text-align:center}
+#xfig5 .cut.split .eb{padding:6px 10px 10px;background:#e6eef3;border-top:2px dashed #7f9fb6;text-align:right}
+#xfig5 .cut.split .eb .if{font-size:14px;font-weight:900;color:#4f7a95;margin-bottom:2px}
+#xfig5 .cut.split .eb .top{justify-content:flex-end}
+#xfig5 .cut.split .eb .top b{font-size:16px!important;color:#4f7a95}
+#xfig5 .bub{display:inline-block;margin-top:4px;background:#fff;border:2px solid #4f7a95;border-radius:8px;padding:1px 5px;font-size:12px;white-space:nowrap;letter-spacing:-.02em;font-weight:900;color:#4f7a95}#xfig10 *{box-sizing:border-box}
+#xfig10{margin:0;background:#fff;color:var(--ink);font-family:"Noto Sans CJK JP","IPAPGothic",sans-serif;font-size:22px;line-height:1.5}
+#xfig10 .w{width:1000px;padding:28px 28px 32px}
+#xfig10 h1{font-size:36px;margin:0 0 4px;font-weight:900}
+#xfig10 .sub{color:var(--muted);font-size:20px;margin-bottom:18px}
+#xfig10 .tag{display:inline-block;color:#fff;border-radius:999px;padding:0 14px;font-weight:700;font-size:19px;line-height:1.7}#xfig10 .head{border:2px solid var(--line);border-radius:16px;padding:8px 10px;background:#fafbfa}
+#xfig10 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+#xfig10 .sp{border:2px solid var(--k);border-radius:14px;padding:10px 12px;background:#fff;position:relative}
+#xfig10 .sp .n{position:absolute;left:-10px;top:-12px;width:36px;height:36px;border-radius:50%;background:var(--k);color:#fff;font-weight:900;font-size:20px;text-align:center;line-height:36px}
+#xfig10 .sp svg{display:block;margin:2px auto 4px}
+#xfig10 .sp b{display:block;font-size:22px;line-height:1.3;text-align:center}
+#xfig10 .sp small{display:block;font-size:17px;color:var(--muted);line-height:1.4;text-align:center;margin-top:2px}
+#xfig10 .sp small em{font-style:normal;color:#b55a4f;font-weight:700}
+#xfig10 .after{margin-top:14px;display:grid;grid-template-columns:1fr;gap:12px}
+#xfig10 .af{border-radius:12px;padding:10px 14px;font-size:20px;line-height:1.45}
+#xfig10 .af b{font-size:21px}
+#xfig10 .af.k{border:2px solid var(--k);background:var(--k-bg)}
+#xfig10 .af.a{border:2px solid var(--a);background:var(--a-bg)}
+#xfig10 .after1{margin-top:14px;border:2px solid var(--k);background:var(--k-bg);border-radius:12px;padding:10px 16px;font-size:21px}#xfig8 *{box-sizing:border-box}
+#xfig8{margin:0;background:#fff;color:var(--ink);font-family:"Noto Sans CJK JP","IPAPGothic",sans-serif;font-size:22px;line-height:1.5}
+#xfig8 .w{width:1000px;padding:28px 28px 32px}
+#xfig8 h1{font-size:36px;margin:0 0 4px;font-weight:900}
+#xfig8 .sub{color:var(--muted);font-size:20px;margin-bottom:18px}
+#xfig8 .tag{display:inline-block;color:#fff;border-radius:999px;padding:0 14px;font-weight:700;font-size:19px;line-height:1.7}#xfig8 .hd{display:flex;align-items:center;justify-content:space-between;gap:16px}
+#xfig8 .grp{border-radius:18px;border:2px solid;margin-bottom:16px;overflow:hidden}
+#xfig8 .grp .gh{color:#fff;padding:8px 18px;font-size:24px;font-weight:900}
+#xfig8 .grp .gh small{font-weight:400;font-size:19px;margin-left:10px}
+#xfig8 .grp .gb{padding:12px 16px 12px}
+#xfig8 .prep{border-color:#7f8f86}
+#xfig8 .prep .gh{background:#7f8f86}
+#xfig8 .shoot{border-color:var(--zone)}
+#xfig8 .shoot .gh{background:var(--zone)}
+#xfig8 .st{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:center;border:2px solid #7f8f86;background:#f3f6f4;border-radius:14px;padding:10px 16px;margin-bottom:10px}
+#xfig8 .st .n{width:50px;height:50px;border-radius:50%;background:#7f8f86;color:#fff;font-size:27px;font-weight:900;text-align:center;line-height:50px}
+#xfig8 .st b{font-size:25px;display:block;line-height:1.3}
+#xfig8 .st small{font-size:19px;color:var(--muted)}
+#xfig8 .ex{border:2px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:12px;background:#fff}
+#xfig8 .ex .et{font-size:21px;font-weight:900;margin-bottom:8px}
+#xfig8 .ex .et span{display:inline-block;color:#fff;background:var(--zone);border-radius:999px;padding:0 12px;font-size:18px;margin-right:8px}
+#xfig8 .tl{display:flex;align-items:stretch;gap:0}
+#xfig8 .rec,#xfig8 .stop{flex:none;width:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:15px;font-weight:900}
+#xfig8 .rec i{width:24px;height:24px;border-radius:50%;background:#b55a4f;display:block;margin-bottom:2px}
+#xfig8 .stop i{width:22px;height:22px;background:#1c2622;display:block;margin-bottom:2px}
+#xfig8 .sg{border-radius:10px;padding:6px 10px;font-size:19px;font-weight:900;line-height:1.3;display:flex;flex-direction:column;justify-content:center;border:2px solid}
+#xfig8 .sg small{font-size:15px;font-weight:400;color:var(--muted)}
+#xfig8 .sg.c{background:var(--zone-bg);border-color:var(--zone);flex:0 0 120px}
+#xfig8 .sg.z{background:#fffdf5;border-color:var(--zone);flex:1 1 auto}
+#xfig8 .sg.z em{font-style:normal;color:#b55a4f;font-size:16px}
+#xfig8 .sg.a{background:#fff;border-color:var(--zone);border-style:dashed;flex:0 0 205px;font-size:18px}
+#xfig8 .sg.walk{background:repeating-linear-gradient(90deg,#fff 0 10px,#f3f6f4 10px 20px);border-color:#9aa8a1;border-style:dashed;flex:0 0 100px;color:#5d6a64;font-size:16px;text-align:center}
+#xfig8 .ar{flex:none;width:20px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:16px}
+#xfig8 .note{border:2px solid var(--c);background:var(--c-bg);border-radius:12px;padding:10px 14px;font-size:21px;font-weight:700}
+#xfig8 .note small{display:block;font-size:18px;font-weight:400;color:var(--muted)}#xfig9 *{box-sizing:border-box}
+#xfig9{margin:0;background:#fff;color:var(--ink);font-family:"Noto Sans CJK JP","IPAPGothic",sans-serif;font-size:22px;line-height:1.5}
+#xfig9 .w{width:1000px;padding:28px 28px 32px}
+#xfig9 h1{font-size:36px;margin:0 0 4px;font-weight:900}
+#xfig9 .sub{color:var(--muted);font-size:20px;margin-bottom:18px}
+#xfig9 .tag{display:inline-block;color:#fff;border-radius:999px;padding:0 14px;font-weight:700;font-size:19px;line-height:1.7}#xfig9 .w{width:1000px}
+#xfig9 .card{border:5px solid var(--zone);border-radius:22px;overflow:hidden;background:#fff}
+#xfig9 .top{background:var(--zone);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 26px}
+#xfig9 .top .zn{font-size:54px;font-weight:900;line-height:1.1}
+#xfig9 .top .rt{text-align:right;font-size:21px;line-height:1.45}
+#xfig9 .top .rt b{font-size:24px}
+#xfig9 .sz{padding:12px 26px;background:var(--zone-bg);border-bottom:3px solid var(--zone)}
+#xfig9 .sz .h{font-size:23px;font-weight:900;color:#6a5a2c}
+#xfig9 .sz .h small{font-weight:400;font-size:18px;margin-left:8px}
+#xfig9 .pen{display:flex;align-items:baseline;gap:8px;font-size:26px;font-weight:700;margin-top:8px}
+#xfig9 .pen .ln{display:inline-block;width:92px;border-bottom:3px solid #1c2622;height:28px}
+#xfig9 .pen .l{font-size:22px;font-weight:900;color:#6a5a2c;width:78px}
+#xfig9 .pts{padding:14px 26px 6px}
+#xfig9 .pts .h{font-size:23px;font-weight:900;margin-bottom:8px}
+#xfig9 .pt{display:grid;grid-template-columns:44px 64px 1fr;gap:12px;align-items:center;border:2px solid var(--line);border-radius:14px;padding:8px 14px;margin-bottom:10px}
+#xfig9 .pt .no{width:44px;height:44px;border-radius:50%;background:var(--ink);color:#fff;font-size:26px;font-weight:900;text-align:center;line-height:44px}
+#xfig9 .pt b{font-size:27px;display:block;line-height:1.25}
+#xfig9 .pt small{display:block;font-size:19px;color:var(--muted);line-height:1.35}
+#xfig9 .pt.big{border-color:var(--zone);background:#fffdf5}
+#xfig9 .yo{display:inline-block;font-size:17px;font-weight:900;color:#fff;background:#b55a4f;border-radius:999px;padding:0 12px;margin-right:6px;vertical-align:3px}
+#xfig9 .ft{margin:6px 26px 16px;background:var(--a-bg);border:2px solid var(--a);border-radius:12px;padding:8px 14px;font-size:21px;font-weight:700;color:var(--a)}
+#xfig9 .yrow{display:flex;gap:8px;align-items:center;margin-top:6px;flex-wrap:wrap}
+#xfig9 .yo{display:inline-block;font-size:18px;font-weight:900;color:#fff;background:#b55a4f;border-radius:999px;padding:0 12px}
+#xfig9 .yi{display:inline-block;font-size:22px;font-weight:900;border:2.5px solid #b55a4f;color:#b55a4f;border-radius:10px;padding:0 12px;background:#fff}
+#xfig9 .plus{border:2.5px dashed var(--zone);border-radius:14px;padding:8px 14px 10px;margin:4px 0 16px}
+#xfig9 .ph{font-size:22px;font-weight:900;color:#6a5a2c;margin-bottom:6px}
+#xfig9 .pg{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#xfig9 .pp{display:grid;grid-template-columns:52px 1fr;gap:8px;align-items:center}
+#xfig9 .pp b{font-size:23px;display:block;line-height:1.25}
+#xfig9 .cd{display:inline-block;margin-top:2px;font-size:16px;font-weight:900;color:#fff;background:#987f43;border-radius:999px;padding:0 10px}
+#xfig9 .pb{font-size:23px!important;margin-top:2px}
+#xfig9 .pg{display:grid;grid-template-columns:1.3fr 1fr;gap:14px;margin-top:6px}#xo_kfarm .w{width:1000px;padding:6px 0 10px}
+#xo_kfarm .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#xo_kfarm .c{border:2px solid var(--c);border-radius:14px;overflow:hidden}
+#xo_kfarm .c h3{margin:0;background:var(--c);color:#fff;font-size:19px;font-weight:900;padding:6px 12px}
+#xo_kfarm .c .b{padding:10px 12px;font-size:16px;line-height:1.6}
+#xo_kfarm .c ul{margin:4px 0 0;padding-left:1.2em}
+#xo_kfarm .c small{color:#5d6a64;font-weight:700}#xfig7 *{box-sizing:border-box}
+#xfig7{margin:0;background:#fff;color:var(--ink);font-family:"Noto Sans CJK JP","IPAPGothic",sans-serif;font-size:22px;line-height:1.5}
+#xfig7 .w{width:1000px;padding:28px 28px 32px}
+#xfig7 h1{font-size:36px;margin:0 0 4px;font-weight:900}
+#xfig7 .sub{color:var(--muted);font-size:20px;margin-bottom:18px}
+#xfig7 .tag{display:inline-block;color:#fff;border-radius:999px;padding:0 14px;font-weight:700;font-size:19px;line-height:1.7}#xfig7 .two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:6px}
+#xfig7 .way{border:2px solid var(--c);border-radius:16px;overflow:hidden}
+#xfig7 .way .wh{background:var(--c);color:#fff;font-size:24px;font-weight:900;padding:8px 16px}
+#xfig7 .way .wb{padding:12px 16px;font-size:21px;line-height:1.6}
+#xfig7 .way .wb b{font-size:22px}
+#xfig7 .st{display:flex;gap:10px;align-items:flex-start;margin:4px 0}
+#xfig7 .st i{font-style:normal;flex:none;width:32px;height:32px;border-radius:50%;background:var(--c);color:#fff;text-align:center;line-height:32px;font-weight:900;font-size:18px;margin-top:2px}
+#xfig7 .dn{text-align:center;color:var(--muted);font-size:26px;line-height:1;margin:12px 0}
+#xfig7 .up{border:2px solid var(--ink);border-radius:14px;padding:12px 16px;font-size:24px;font-weight:900}
+#xfig7 .up small{display:block;font-size:19px;font-weight:400;color:var(--muted)}#xo_sheetlink .w{width:1000px;padding:4px 0 6px;text-align:center}
+#xo_sheetlink a.dl{display:inline-block;background:#987f43;color:#fff;text-decoration:none;font-weight:900;border-radius:999px;padding:8px 22px;font-size:18px;box-shadow:0 3px 0 #6a5a2c}#xfig11 *{box-sizing:border-box}
+#xfig11{margin:0;background:#fff;color:var(--ink);font-family:"Noto Sans CJK JP","IPAPGothic",sans-serif;font-size:22px;line-height:1.5}
+#xfig11 .w{width:1000px;padding:28px 28px 32px}
+#xfig11 h1{font-size:36px;margin:0 0 4px;font-weight:900}
+#xfig11 .sub{color:var(--muted);font-size:20px;margin-bottom:18px}
+#xfig11 .tag{display:inline-block;color:#fff;border-radius:999px;padding:0 14px;font-weight:700;font-size:19px;line-height:1.7}#xfig11 .bar{display:grid;grid-template-columns:1fr 1.6fr 1.15fr;gap:8px;margin-top:6px}
+#xfig11 .seg{border-radius:14px;overflow:hidden;border:2px solid;display:flex;flex-direction:column}
+#xfig11 .seg .h{color:#fff;padding:7px 12px;font-size:22px;font-weight:900}
+#xfig11 .seg .h small{display:block;font-size:15px;font-weight:400;opacity:.95}
+#xfig11 .seg .b{padding:8px 12px;font-size:17px;line-height:1.5;flex:1;display:flex;flex-direction:column}
+#xfig11 .seg .b b.q{display:block;font-size:20px;margin-bottom:4px;line-height:1.35}
+#xfig11 .tg{margin-top:auto;padding-top:8px}
+#xfig11 .tgt{border-radius:10px;padding:6px 10px;color:#fff;font-weight:900;font-size:19px;line-height:1.3}
+#xfig11 .tgt small{display:block;font-size:14px;font-weight:700;opacity:.95}
+#xfig11 .s1{border-color:#987f43}
+#xfig11 .s1 .h,#xfig11 .s1 .tgt{background:#987f43}
+#xfig11 .s2{border-color:#5b9a76}
+#xfig11 .s2 .h,#xfig11 .s2 .tgt{background:#5b9a76}
+#xfig11 .s3{border-color:#4f7a95}
+#xfig11 .s3 .h,#xfig11 .s3 .tgt{background:#4f7a95}
+#xfig11 .note{margin-top:6px;font-size:14px;line-height:1.4;color:#4f7a95;background:#e6eef3;border-radius:8px;padding:5px 8px;font-weight:700}
+#xfig11 .goal{margin-top:12px;border:3px solid var(--ink);border-radius:14px;padding:10px 14px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:center}
+#xfig11 .goal .gl{font-size:20px;font-weight:900}
+#xfig11 .steps{display:flex;align-items:stretch;gap:6px}
+#xfig11 .st{flex:1;border-radius:10px;padding:6px 8px;text-align:center;font-size:15px;line-height:1.35;display:flex;flex-direction:column;justify-content:center}
+#xfig11 .st b{display:block;font-size:24px}
+#xfig11 .st.a{background:#1c2622;color:#fff}
+#xfig11 .st.b{background:#e6eef3}
+#xfig11 .st.c{background:#fbf3d2}
+#xfig11 .st.d{background:#f3f4f3;border:2px dashed #9aa8a1;flex:1.5}
+#xfig11 .st.d b{font-size:16px}
+#xfig11 .arw{display:flex;align-items:center;color:var(--muted);font-size:18px}
+#xfig11 .eq{margin-top:12px;display:grid;grid-template-columns:1fr 34px 1fr 34px 1fr;align-items:stretch}
+#xfig11 .ei{border-radius:14px;border:2px solid;padding:8px 12px;font-size:15px;line-height:1.45}
+#xfig11 .ei b{display:block;font-size:18px}
+#xfig11 .op{display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:900;color:var(--muted)}
+#xfig11 .e1{border-color:#5b9a76;background:#eef8f1}
+#xfig11 .e2{border-color:#987f43;background:#fbf3d2}
+#xfig11 .e3{border-color:var(--ink);background:var(--ink);color:#fff}
+#xfig11 .exh{font-size:24px;font-weight:900;margin:16px 0 6px}
+#xfig11 .ex{border:2px solid var(--line);border-radius:14px;padding:6px 10px}
+#xfig11 .exr{display:grid;grid-template-columns:150px 0.9fr 1.5fr 0.9fr 290px;gap:8px;align-items:stretch;padding:7px 0;border-top:1px dashed var(--line)}
+#xfig11 .exr.head{border-top:none;font-size:15px;font-weight:700;color:var(--muted);text-align:center;padding:2px 0}
+#xfig11 .pl{display:flex;flex-direction:column;justify-content:center}
+#xfig11 .pl b{font-size:19px;line-height:1.3}
+#xfig11 .pl small{font-size:14px;color:var(--muted);line-height:1.35}
+#xfig11 .pk{display:inline-block;width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;text-align:center;line-height:28px;font-weight:900;margin-bottom:2px}
+#xfig11 .ec{background:#f6f8f6;border-radius:10px;padding:6px 8px;text-align:center;display:flex;flex-direction:column;justify-content:center}
+#xfig11 .ec .ic{display:flex;flex-wrap:wrap;gap:3px;justify-content:center;align-items:flex-end;min-height:30px}
+#xfig11 .ec .cp{font-size:14px;font-weight:700;margin-top:3px;line-height:1.3}
+#xfig11 .redc{margin-top:5px;display:flex;align-items:center;justify-content:center;gap:3px;font-size:13px;font-weight:700;color:#b55a4f;border-top:1px dashed #e7b4ae;padding-top:4px}
+#xfig11 .rs{font-size:15px;line-height:1.45;align-self:center;border-left:4px solid #5b9a76;padding-left:10px}
+#xfig11 .rs.mid{border-left-color:#d39c66}
+#xfig11 .rs b{font-size:18px}
+#xfig11 .act{margin-top:3px;font-weight:900;font-size:16px;color:#1c2622}
+#xfig11 .lg2{display:flex;gap:4px;align-items:center;justify-content:flex-end;font-size:14px;color:var(--muted);margin-top:4px}
+#xfig11 .ch2{margin-top:auto;padding-top:8px;display:flex;flex-direction:column;align-items:stretch}
+#xfig11 .ch2 .c1{border-radius:8px;padding:5px 9px;font-size:15px;line-height:1.4;background:#f3f6f4;border:1.5px solid #c9d3cd;text-align:center}
+#xfig11 .ch2 .a2{text-align:center;font-size:13px;line-height:1.1;color:var(--muted);margin:2px 0}
+#xfig11 .ch2 .c2{border-radius:10px;padding:6px 10px;color:#fff;text-align:center;line-height:1.3}
+#xfig11 .ch2 .c2 b{font-size:19px;display:block}
+#xfig11 .ch2 .c2 small{font-size:13.5px;font-weight:700;opacity:.95;display:block}
+#xfig11 .s1 .c2{background:#987f43}
+#xfig11 .s2 .c2{background:#5b9a76}
+#xfig11 .s3 .c2{background:#4f7a95}
+#xfig11 .ln{display:flex;align-items:center;gap:6px;flex-wrap:nowrap;white-space:nowrap;margin:1px 0}
+#xfig11 .ln b{font-size:16px!important}
+#xfig11 .bok,#xfig11 .bmid{display:inline-block;font-size:13px;font-weight:900;color:#fff;border-radius:999px;padding:0 9px;line-height:1.7}
+#xfig11 .bok{background:#5b9a76}
+#xfig11 .bmid{background:#d39c66}#xfig12 *{box-sizing:border-box}
+#xfig12{margin:0;background:#fff;color:var(--ink);font-family:"Noto Sans CJK JP","IPAPGothic",sans-serif;font-size:22px;line-height:1.5}
+#xfig12 .w{width:1000px;padding:28px 28px 32px}
+#xfig12 h1{font-size:36px;margin:0 0 4px;font-weight:900}
+#xfig12 .sub{color:var(--muted);font-size:20px;margin-bottom:18px}
+#xfig12 .tag{display:inline-block;color:#fff;border-radius:999px;padding:0 14px;font-weight:700;font-size:19px;line-height:1.7}#xfig12 .flow{display:grid;grid-template-columns:1fr 40px 1fr 40px 1fr;align-items:stretch;margin-top:6px}
+#xfig12 .arw{display:flex;align-items:center;justify-content:center;font-size:28px;color:var(--muted)}
+#xfig12 .sp{border:2px solid var(--a);border-radius:14px;padding:12px 12px 12px;background:#fff;position:relative;text-align:center}
+#xfig12 .sp .n{position:absolute;left:-10px;top:-12px;width:38px;height:38px;border-radius:50%;background:var(--a);color:#fff;font-weight:900;font-size:21px;line-height:38px}
+#xfig12 .sp .when{display:inline-block;font-size:16px;font-weight:700;color:var(--a);background:var(--a-bg);border-radius:999px;padding:0 12px;margin-bottom:4px}
+#xfig12 .sp svg{display:block;margin:4px auto 6px}
+#xfig12 .sp b{display:block;font-size:23px;line-height:1.3}
+#xfig12 .sp small{display:block;font-size:17px;color:var(--muted);line-height:1.45;margin-top:4px}
+#xfig12 .sp small em{font-style:normal;color:var(--a);font-weight:900}
+#xfig12 .ok{display:inline-block;margin-top:6px;font-size:17px;font-weight:900;color:#fff;background:var(--k);border-radius:999px;padding:1px 12px}
+#xfig12 .mail{margin-top:14px;display:flex;align-items:center;gap:12px;border:2px solid var(--k);background:var(--k-bg);border-radius:12px;padding:10px 16px;font-size:20px;line-height:1.45}
+#xfig12 .mail b{font-size:21px}#xfig6 *{box-sizing:border-box}
+#xfig6{margin:0;background:#fff;color:var(--ink);font-family:"Noto Sans CJK JP","IPAPGothic",sans-serif;font-size:22px;line-height:1.5}
+#xfig6 .w{width:1000px;padding:28px 28px 32px}
+#xfig6 h1{font-size:36px;margin:0 0 4px;font-weight:900}
+#xfig6 .sub{color:var(--muted);font-size:20px;margin-bottom:18px}
+#xfig6 .tag{display:inline-block;color:#fff;border-radius:999px;padding:0 14px;font-weight:700;font-size:19px;line-height:1.7}#xfig6 .root{display:inline-flex;align-items:center;gap:12px;background:var(--ink);color:#fff;border-radius:14px;padding:10px 22px;font-size:28px;font-weight:900;margin-bottom:6px}
+#xfig6 .tree{margin-left:34px;border-left:3px solid var(--muted);padding-left:0}
+#xfig6 .r{position:relative;display:grid;grid-template-columns:62px 1fr auto;gap:12px;align-items:center;margin:0 0 10px 28px;border:2px solid;border-radius:14px;padding:10px 16px;background:#fff}
+#xfig6 .r::before{content:"";position:absolute;left:-31px;top:50%;width:29px;height:3px;background:var(--muted)}
+#xfig6 .r .no{font-size:34px;font-weight:900}
+#xfig6 .r .nm{font-size:25px;font-weight:900;line-height:1.25}
+#xfig6 .r .ds{font-size:19px;color:var(--muted);line-height:1.35}
+#xfig6 .r .tg{font-size:17px;font-weight:700;border-radius:999px;padding:2px 12px;white-space:nowrap;color:#fff}
+#xfig6 .cen{border-color:#7f8f86}
+#xfig6 .cen .no{color:#5d6a64}
+#xfig6 .cen .tg{background:#7f8f86}
+#xfig6 .me{border-color:var(--k)}
+#xfig6 .me .no{color:var(--k)}
+#xfig6 .me .tg{background:var(--k)}
+#xfig6 .z{border-color:var(--zone)}
+#xfig6 .z .no{color:var(--zone)}
+#xfig6 .z .tg{background:var(--zone)}
+#xfig6 .a{border-color:var(--a)}
+#xfig6 .a .no{color:var(--a)}
+#xfig6 .a .tg{background:var(--a)}
+#xfig6 .sub3{display:flex;gap:8px;margin-top:6px}
+#xfig6 .sub3 span{border:2px solid var(--k);border-radius:8px;padding:1px 10px;font-size:18px;font-weight:700;color:var(--k);background:var(--k-bg)}#xg5 *{box-sizing:border-box}
 #xg5{margin:0;background:#fff;font-family:"Noto Sans CJK JP",sans-serif;color:#1f2328}
 #xg5 .w{width:1000px;background:#fff;padding:14px 0 18px}
 #xg5 .sec{margin:0 26px;border:2px solid #efd9c8;border-radius:12px;overflow:hidden}
@@ -329,7 +709,13 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:"Noto Sans JP"
 #xg7 .mail{border:2px dashed #cf7c4e;border-radius:12px;background:#fff3ea;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px;gap:6px}
 #xg7 .mail .h{font-size:20px;font-weight:900;color:#b4594b}
 #xg7 .mail .s{font-size:15px;font-weight:700;line-height:1.5}
-#xg7 .mail .s b{color:#b4594b}#xo_open .w{width:1000px;padding:4px 0 6px}
+#xg7 .mail .s b{color:#b4594b}#xo_kdetail .w{width:1000px;padding:4px 0 6px}
+#xo_kdetail details{border:2px solid #cfd8d2;border-radius:12px;background:#fafcfa;margin-bottom:8px}
+#xo_kdetail summary{cursor:pointer;font-weight:900;font-size:17px;padding:8px 14px}
+#xo_kdetail .b{padding:0 16px 12px;font-size:15px;line-height:1.7}
+#xo_kdetail .b ul,#xo_kdetail .b ol{margin:4px 0;padding-left:1.4em}
+#xo_kdetail .b li{margin:2px 0}
+#xo_kdetail .r{color:#b55a4f;font-weight:900}#xo_open .w{width:1000px;padding:4px 0 6px}
 #xo_open details{border:2px solid #cfd8d2;border-radius:12px;background:#fafcfa}
 #xo_open summary{cursor:pointer;font-weight:900;font-size:17px;padding:8px 14px}
 #xo_open .b{padding:0 16px 12px;font-size:15.5px;line-height:1.75}
@@ -376,45 +762,34 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:"Noto Sans JP"
 #xg1 .four div{font-size:15px!important;border-right:none!important;justify-content:flex-start!important;gap:6px!important}
 #xg1 .four svg{width:30px;height:30px}
 #xg1 .sh{font-size:16px!important}
-#xg1 .note{font-size:13px!important}#xg2 .w{width:100%!important;padding:18px 16px 22px!important}
-#xg2 *{max-width:100%}
-#xg2 svg{height:auto}
-#xg2 [style*="grid-template-columns"],#xg2 .chain,#xg2 .grid,#xg2 .cols,#xg2 .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
-#xg2 [style*="display:flex"],#xg2 .pre,#xg2 .hd,#xg2 .fs,#xg2 .leg{flex-wrap:wrap!important}
-#xg2 h1{font-size:30px!important;line-height:1.25}
-#xg2 .chain{counter-reset:c}
-#xg2 .chain .cut{counter-increment:c}
-#xg2 .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
-#xg2 .chain .cut{padding-right:32px!important}#xo_choose .w{width:100%!important;padding:18px 16px 22px!important}
-#xo_choose *{max-width:100%}
-#xo_choose svg{height:auto}
-#xo_choose [style*="grid-template-columns"],#xo_choose .chain,#xo_choose .grid,#xo_choose .cols,#xo_choose .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
-#xo_choose [style*="display:flex"],#xo_choose .pre,#xo_choose .hd,#xo_choose .fs,#xo_choose .leg{flex-wrap:wrap!important}
-#xo_choose h1{font-size:30px!important;line-height:1.25}
-#xo_choose .chain{counter-reset:c}
-#xo_choose .chain .cut{counter-increment:c}
-#xo_choose .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
-#xo_choose .chain .cut{padding-right:32px!important}#xo_routes .w{width:100%!important;padding:18px 16px 22px!important}
-#xo_routes *{max-width:100%}
-#xo_routes svg{height:auto}
-#xo_routes [style*="grid-template-columns"],#xo_routes .chain,#xo_routes .grid,#xo_routes .cols,#xo_routes .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
-#xo_routes [style*="display:flex"],#xo_routes .pre,#xo_routes .hd,#xo_routes .fs,#xo_routes .leg{flex-wrap:wrap!important}
-#xo_routes h1{font-size:30px!important;line-height:1.25}
-#xo_routes .chain{counter-reset:c}
-#xo_routes .chain .cut{counter-increment:c}
-#xo_routes .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
-#xo_routes .chain .cut{padding-right:32px!important}
-#xo_routes .rt{grid-template-columns:1fr!important;gap:12px!important}
-#xo_routes .c{min-height:0!important}
-#xo_routes .ill{width:70%;height:auto}
-#xo_routes .h .t{font-size:26px!important}
-#xo_routes .p{font-size:13px!important}
-#xo_routes .p b{font-size:17px!important}
-#xo_routes .fx{font-size:17px!important}
-#xo_routes .yt{font-size:15px!important}
-#xo_routes .go{font-size:19px!important;top:0!important;margin-bottom:16px!important;margin-top:12px!important}
-#xo_routes .pts{grid-template-columns:repeat(3,minmax(0,1fr))!important}
-#xo_routes .h .t{font-size:22px!important}#xg4 .w{width:100%!important;padding:18px 16px 22px!important}
+#xg1 .note{font-size:13px!important}#xo_ways .w{width:100%!important;padding:18px 16px 22px!important}
+#xo_ways *{max-width:100%}
+#xo_ways svg{height:auto}
+#xo_ways [style*="grid-template-columns"],#xo_ways .chain,#xo_ways .grid,#xo_ways .cols,#xo_ways .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xo_ways [style*="display:flex"],#xo_ways .pre,#xo_ways .hd,#xo_ways .fs,#xo_ways .leg{flex-wrap:wrap!important}
+#xo_ways h1{font-size:30px!important;line-height:1.25}
+#xo_ways .chain{counter-reset:c}
+#xo_ways .chain .cut{counter-increment:c}
+#xo_ways .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xo_ways .chain .cut{padding-right:32px!important}
+#xo_ways .wy{grid-template-columns:1fr!important}
+#xo_ways .wc h3{font-size:20px!important}
+#xo_ways .wc ul{font-size:15px!important}
+#xo_ways .same{font-size:15px!important}#xfig2k .w{width:100%!important;padding:18px 16px 22px!important}
+#xfig2k *{max-width:100%}
+#xfig2k svg{height:auto}
+#xfig2k [style*="grid-template-columns"],#xfig2k .chain,#xfig2k .grid,#xfig2k .cols,#xfig2k .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xfig2k [style*="display:flex"],#xfig2k .pre,#xfig2k .hd,#xfig2k .fs,#xfig2k .leg{flex-wrap:wrap!important}
+#xfig2k h1{font-size:30px!important;line-height:1.25}
+#xfig2k .chain{counter-reset:c}
+#xfig2k .chain .cut{counter-increment:c}
+#xfig2k .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xfig2k .chain .cut{padding-right:32px!important}
+#xfig2k .st{grid-template-columns:40px minmax(0,1fr)!important;padding:8px 10px!important;gap:8px!important}
+#xfig2k .st .n{width:34px!important;height:34px!important;line-height:34px!important;font-size:18px!important}
+#xfig2k .st b{font-size:18px!important}
+#xfig2k .st small{font-size:14px!important;display:block;line-height:1.4}
+#xfig2k .side{margin-left:20px!important;font-size:15px!important}#xg4 .w{width:100%!important;padding:18px 16px 22px!important}
 #xg4 *{max-width:100%}
 #xg4 svg{height:auto}
 #xg4 [style*="grid-template-columns"],#xg4 .chain,#xg4 .grid,#xg4 .cols,#xg4 .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
@@ -446,7 +821,334 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:"Noto Sans JP"
 #xo_gmap .chain .cut{padding-right:32px!important}
 #xo_gmap .g{grid-template-columns:1fr!important}
 #xo_gmap .g div{font-size:14px!important}
-#xo_gmap summary{font-size:15px!important}#xg5 .w{width:100%!important;padding:18px 16px 22px!important}
+#xo_gmap summary{font-size:15px!important}#xhaichi_k .w{width:100%!important;padding:18px 16px 22px!important}
+#xhaichi_k *{max-width:100%}
+#xhaichi_k svg{height:auto}
+#xhaichi_k [style*="grid-template-columns"],#xhaichi_k .chain,#xhaichi_k .grid,#xhaichi_k .cols,#xhaichi_k .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xhaichi_k [style*="display:flex"],#xhaichi_k .pre,#xhaichi_k .hd,#xhaichi_k .fs,#xhaichi_k .leg{flex-wrap:wrap!important}
+#xhaichi_k h1{font-size:30px!important;line-height:1.25}
+#xhaichi_k .chain{counter-reset:c}
+#xhaichi_k .chain .cut{counter-increment:c}
+#xhaichi_k .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xhaichi_k .chain .cut{padding-right:32px!important}
+#xhaichi_k .how,#xhaichi_k .ex{grid-template-columns:1fr!important}
+#xhaichi_k .how div{font-size:15px!important}
+#xhaichi_k .how b{font-size:17px!important}
+#xhaichi_k table{font-size:15px!important}
+#xhaichi_k .go{font-size:14px!important}#xfig3a .w{width:100%!important;padding:18px 16px 22px!important}
+#xfig3a *{max-width:100%}
+#xfig3a svg{height:auto}
+#xfig3a [style*="grid-template-columns"],#xfig3a .chain,#xfig3a .grid,#xfig3a .cols,#xfig3a .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xfig3a [style*="display:flex"],#xfig3a .pre,#xfig3a .hd,#xfig3a .fs,#xfig3a .leg{flex-wrap:wrap!important}
+#xfig3a h1{font-size:30px!important;line-height:1.25}
+#xfig3a .chain{counter-reset:c}
+#xfig3a .chain .cut{counter-increment:c}
+#xfig3a .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xfig3a .chain .cut{padding-right:32px!important}
+#xfig3a .grid{grid-template-columns:1fr!important}
+#xfig3a .th{font-size:21px!important}
+#xfig3a .tg{grid-template-columns:1fr!important}
+#xfig3a .tc b{font-size:19px!important}
+#xfig3a .tc b br{display:none}
+#xfig3a .tc small{font-size:14px!important}
+#xfig3a .tk{font-size:15px!important}
+#xfig3a .between{font-size:15px!important}
+#xfig3a .def b{font-size:19px!important}
+#xfig3a .def span{font-size:14px!important}
+#xfig3a .cd{grid-template-columns:48px minmax(0,1fr)!important;padding:8px 10px!important}
+#xfig3a .cd svg{width:44px;height:auto}
+#xfig3a .cd .t{font-size:18px!important}
+#xfig3a .cd .t i{width:26px!important;height:26px!important;line-height:26px!important;font-size:15px!important}
+#xfig3a .cd .e{font-size:14px!important}
+#xfig3a .two{grid-template-columns:1fr!important}
+#xfig3a .rl h2{font-size:18px!important}
+#xfig3a .rl h2 br{display:none}
+#xfig3a .rl small{font-size:14px!important}
+#xfig3a .rl svg{max-width:240px;display:block;margin:0 auto}#xfig3b .w{width:100%!important;padding:18px 16px 22px!important}
+#xfig3b *{max-width:100%}
+#xfig3b svg{height:auto}
+#xfig3b [style*="grid-template-columns"],#xfig3b .chain,#xfig3b .grid,#xfig3b .cols,#xfig3b .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xfig3b [style*="display:flex"],#xfig3b .pre,#xfig3b .hd,#xfig3b .fs,#xfig3b .leg{flex-wrap:wrap!important}
+#xfig3b h1{font-size:30px!important;line-height:1.25}
+#xfig3b .chain{counter-reset:c}
+#xfig3b .chain .cut{counter-increment:c}
+#xfig3b .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xfig3b .chain .cut{padding-right:32px!important}
+#xfig3b .flow{grid-template-columns:1fr 1fr!important;row-gap:22px}
+#xfig3b .fs::after{display:none!important}
+#xfig3b .fs{font-size:16px!important;min-height:0!important;padding:14px 10px 10px!important}
+#xfig3b .fs br{display:none}
+#xfig3b .fs small{font-size:13px!important}
+#xfig3b .panel h2{font-size:19px!important}
+#xfig3b .panel{padding:10px!important}
+#xfig3b .panel > p,#xfig3b .panel > div:last-child{font-size:15px!important}
+#xfig3b .zx{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important;padding:8px!important}
+#xfig3b .bd{padding:8px!important}
+#xfig3b .bd .bn{font-size:14px!important}
+#xfig3b .bd .bn small{display:block;margin-left:0!important;font-size:12.5px!important}
+#xfig3b .bd .bu{font-size:16px!important}
+#xfig3b .zt{font-size:15px!important;padding:1px 10px!important}
+#xfig3b .zt.off{font-size:12.5px!important}
+#xfig3b .halves{gap:6px!important}
+#xfig3b .hf{padding:6px!important}
+#xfig3b .zleg{font-size:13px!important}
+#xfig3b .hf .bu{font-size:14px!important;word-break:keep-all;overflow-wrap:anywhere}
+#xfig3b .shot{font-size:12.5px!important}#xo_kmail .w{width:100%!important;padding:18px 16px 22px!important}
+#xo_kmail *{max-width:100%}
+#xo_kmail svg{height:auto}
+#xo_kmail [style*="grid-template-columns"],#xo_kmail .chain,#xo_kmail .grid,#xo_kmail .cols,#xo_kmail .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xo_kmail [style*="display:flex"],#xo_kmail .pre,#xo_kmail .hd,#xo_kmail .fs,#xo_kmail .leg{flex-wrap:wrap!important}
+#xo_kmail h1{font-size:30px!important;line-height:1.25}
+#xo_kmail .chain{counter-reset:c}
+#xo_kmail .chain .cut{counter-increment:c}
+#xo_kmail .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xo_kmail .chain .cut{padding-right:32px!important}
+#xo_kmail .mb{grid-template-columns:1fr!important}
+#xo_kmail .mb div{font-size:15px!important}
+#xo_kmail .add ul{font-size:14.5px!important}#xfig4 .w{width:100%!important;padding:18px 16px 22px!important}
+#xfig4 *{max-width:100%}
+#xfig4 svg{height:auto}
+#xfig4 [style*="grid-template-columns"],#xfig4 .chain,#xfig4 .grid,#xfig4 .cols,#xfig4 .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xfig4 [style*="display:flex"],#xfig4 .pre,#xfig4 .hd,#xfig4 .fs,#xfig4 .leg{flex-wrap:wrap!important}
+#xfig4 h1{font-size:30px!important;line-height:1.25}
+#xfig4 .chain{counter-reset:c}
+#xfig4 .chain .cut{counter-increment:c}
+#xfig4 .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xfig4 .chain .cut{padding-right:32px!important}
+#xfig4 .two{grid-template-columns:1fr!important}
+#xfig4 .gi[style*="repeat(3"]{grid-template-columns:repeat(3,1fr)!important}
+#xfig4 h2{font-size:17px!important;line-height:1.4}
+#xfig4 .tt th{font-size:11px!important;padding:2px 2px!important}
+#xfig4 .tt td{font-size:18px!important;padding:6px 4px!important}
+#xfig4 .tt td:first-child{font-size:15px!important}
+#xfig4 .tt td:nth-child(2){font-size:12.5px!important;line-height:1.35}
+#xfig4 .tt td small{display:none!important}
+#xfig4 .tt td.nb{font-size:12px!important}
+#xfig4 .sw{width:12px!important;height:20px!important;margin-right:4px!important}
+#xfig4 .card{width:20px!important;height:16px!important;font-size:10px!important;line-height:12px!important}
+#xfig4 .it b{font-size:15px!important}
+#xfig4 .it small{font-size:12px!important}
+#xfig4 .it svg{width:48px;height:auto}
+#xfig4 .rules{font-size:14px!important}
+#xfig4 .cont b{font-size:17px!important}
+#xfig4 .cont small{font-size:13px!important}
+#xfig4 .cont{grid-template-columns:60px 1fr!important}
+#xfig4 h2 svg{display:none}
+#xfig4 h2{display:block!important}
+#xfig4 h2 .tot{display:block;font-size:14px!important;font-weight:700}
+#xfig4 .it small br{display:none}
+#xfig4 .gi[style*="repeat(5"]{grid-template-columns:repeat(3,1fr)!important}#xo_kvideo .w{width:100%!important;padding:18px 16px 22px!important}
+#xo_kvideo *{max-width:100%}
+#xo_kvideo svg{height:auto}
+#xo_kvideo [style*="grid-template-columns"],#xo_kvideo .chain,#xo_kvideo .grid,#xo_kvideo .cols,#xo_kvideo .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xo_kvideo [style*="display:flex"],#xo_kvideo .pre,#xo_kvideo .hd,#xo_kvideo .fs,#xo_kvideo .leg{flex-wrap:wrap!important}
+#xo_kvideo h1{font-size:30px!important;line-height:1.25}
+#xo_kvideo .chain{counter-reset:c}
+#xo_kvideo .chain .cut{counter-increment:c}
+#xo_kvideo .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xo_kvideo .chain .cut{padding-right:32px!important}
+#xo_kvideo .yt{grid-template-columns:1fr!important}
+#xo_kvideo .yt b{font-size:17px!important}
+#xo_kvideo .yt p{font-size:14px!important}
+#xo_kvideo .dif{font-size:14.5px!important}#xfig5 .w{width:100%!important;padding:18px 16px 22px!important}
+#xfig5 *{max-width:100%}
+#xfig5 svg{height:auto}
+#xfig5 [style*="grid-template-columns"],#xfig5 .chain,#xfig5 .grid,#xfig5 .cols,#xfig5 .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xfig5 [style*="display:flex"],#xfig5 .pre,#xfig5 .hd,#xfig5 .fs,#xfig5 .leg{flex-wrap:wrap!important}
+#xfig5 h1{font-size:30px!important;line-height:1.25}
+#xfig5 .chain{counter-reset:c}
+#xfig5 .chain .cut{counter-increment:c}
+#xfig5 .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xfig5 .chain .cut{padding-right:32px!important}
+#xfig5 .chain{grid-template-columns:1fr!important;gap:10px!important}
+#xfig5 .cut{min-height:0!important}
+#xfig5 .cut .top b{font-size:17px!important}
+#xfig5 .cut.split .p2{position:static!important;width:auto!important;text-align:center!important}
+#xfig5 .cut .top b{font-size:15px!important}
+#xfig5 .cut small{font-size:12.5px!important}
+#xfig5 .cut svg{max-width:100%;height:auto}
+#xfig5 .pc{font-size:15px!important;padding:4px 10px!important}
+#xfig5 .fs span{font-size:15px!important;padding:4px!important}
+#xfig5 .fh{font-size:17px!important}
+#xfig5 .vnote{font-size:15px!important}
+#xfig5 .leg{font-size:15px!important}
+#xfig5 .pre{flex-direction:column!important;align-items:stretch!important;gap:2px!important}
+#xfig5 .pre .lab{text-align:center}
+#xfig5 .pre .pc{justify-content:center}
+#xfig5 .pre .ar{font-size:0!important;text-align:center;line-height:1}
+#xfig5 .pre .ar::after{content:"▼";font-size:16px;color:#5d6a64}
+#xfig5 .chain .cut.split{padding-right:0!important}
+#xfig5 .cut.split .ea{padding-right:40px!important}
+#xfig5 .bub{font-size:14px!important}#xfig10 .w{width:100%!important;padding:18px 16px 22px!important}
+#xfig10 *{max-width:100%}
+#xfig10 svg{height:auto}
+#xfig10 [style*="grid-template-columns"],#xfig10 .chain,#xfig10 .grid,#xfig10 .cols,#xfig10 .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xfig10 [style*="display:flex"],#xfig10 .pre,#xfig10 .hd,#xfig10 .fs,#xfig10 .leg{flex-wrap:wrap!important}
+#xfig10 h1{font-size:30px!important;line-height:1.25}
+#xfig10 .chain{counter-reset:c}
+#xfig10 .chain .cut{counter-increment:c}
+#xfig10 .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xfig10 .chain .cut{padding-right:32px!important}
+#xfig10 .after{grid-template-columns:1fr!important}
+#xfig10 .af{font-size:16px!important}
+#xfig10 .sp b{font-size:17px!important}
+#xfig10 .sp small{font-size:13.5px!important}
+#xfig10 .sp small br{display:none}#xfig8 .w{width:100%!important;padding:18px 16px 22px!important}
+#xfig8 *{max-width:100%}
+#xfig8 svg{height:auto}
+#xfig8 [style*="grid-template-columns"],#xfig8 .chain,#xfig8 .grid,#xfig8 .cols,#xfig8 .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xfig8 [style*="display:flex"],#xfig8 .pre,#xfig8 .hd,#xfig8 .fs,#xfig8 .leg{flex-wrap:wrap!important}
+#xfig8 h1{font-size:30px!important;line-height:1.25}
+#xfig8 .chain{counter-reset:c}
+#xfig8 .chain .cut{counter-increment:c}
+#xfig8 .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xfig8 .chain .cut{padding-right:32px!important}
+#xfig8 .tl{flex-direction:column!important;flex-wrap:nowrap!important;gap:4px}
+#xfig8 .rec,#xfig8 .stop{width:auto;flex-direction:row;gap:6px;justify-content:flex-start}
+#xfig8 .rec i,#xfig8 .stop i{margin:0}
+#xfig8 .sg{flex:none!important;width:100%}
+#xfig8 .sg br{display:none}
+#xfig8 .ar{width:auto;transform:rotate(90deg);height:18px}
+#xfig8 .st{grid-template-columns:56px 1fr!important}
+#xfig8 .st b{font-size:18px!important}
+#xfig8 .st small{font-size:13.5px!important}
+#xfig8 .st .n{width:38px!important;height:38px!important;line-height:38px!important;font-size:20px!important}
+#xfig8 .st{grid-template-columns:44px minmax(0,1fr)!important;padding:8px 10px!important}
+#xfig8 .grp .gh{font-size:19px!important}
+#xfig8 .grp .gh small{font-size:13px!important}
+#xfig8 .ex .et{font-size:16px!important}#xfig9 .w{width:100%!important;padding:18px 16px 22px!important}
+#xfig9 *{max-width:100%}
+#xfig9 svg{height:auto}
+#xfig9 [style*="grid-template-columns"],#xfig9 .chain,#xfig9 .grid,#xfig9 .cols,#xfig9 .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xfig9 [style*="display:flex"],#xfig9 .pre,#xfig9 .hd,#xfig9 .fs,#xfig9 .leg{flex-wrap:wrap!important}
+#xfig9 h1{font-size:30px!important;line-height:1.25}
+#xfig9 .chain{counter-reset:c}
+#xfig9 .chain .cut{counter-increment:c}
+#xfig9 .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xfig9 .chain .cut{padding-right:32px!important}
+#xfig9 .top{flex-direction:column;align-items:flex-start;gap:6px}
+#xfig9 .top .rt{text-align:left}
+#xfig9 .top .rt b:first-child{display:block}
+#xfig9 .pen{flex-wrap:nowrap!important;font-size:22px;gap:4px}
+#xfig9 .pen .ln{width:60px}
+#xfig9 .pen .l{width:64px;font-size:19px}
+#xfig9 .pt{grid-template-columns:40px 1fr!important}
+#xfig9 .pt>svg{display:none}
+#xfig9 .pg{grid-template-columns:1fr!important}
+#xfig9 .top .zn{font-size:36px!important}
+#xfig9 .top .rt{font-size:15px!important}
+#xfig9 .top .rt b{font-size:17px!important}
+#xfig9 .sz{padding:10px 14px!important}
+#xfig9 .sz .h{font-size:17px!important}
+#xfig9 .sz .h small{font-size:13px!important;display:block;margin:0!important}
+#xfig9 .pen{font-size:17px!important;gap:3px!important;white-space:nowrap}
+#xfig9 .pen .l{width:52px!important;font-size:15px!important}
+#xfig9 .pen .ln{width:46px!important;height:20px!important}
+#xfig9 .pts{padding:10px 14px 4px!important}
+#xfig9 .pts .h{font-size:17px!important}
+#xfig9 .pt b{font-size:19px!important}
+#xfig9 .pt small{font-size:14px!important}
+#xfig9 .pt .no{width:34px!important;height:34px!important;line-height:34px!important;font-size:19px!important}
+#xfig9 .pb{font-size:17px!important}
+#xfig9 .yi{font-size:16px!important}
+#xfig9 .yo{font-size:14px!important}#xo_kfarm .w{width:100%!important;padding:18px 16px 22px!important}
+#xo_kfarm *{max-width:100%}
+#xo_kfarm svg{height:auto}
+#xo_kfarm [style*="grid-template-columns"],#xo_kfarm .chain,#xo_kfarm .grid,#xo_kfarm .cols,#xo_kfarm .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xo_kfarm [style*="display:flex"],#xo_kfarm .pre,#xo_kfarm .hd,#xo_kfarm .fs,#xo_kfarm .leg{flex-wrap:wrap!important}
+#xo_kfarm h1{font-size:30px!important;line-height:1.25}
+#xo_kfarm .chain{counter-reset:c}
+#xo_kfarm .chain .cut{counter-increment:c}
+#xo_kfarm .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xo_kfarm .chain .cut{padding-right:32px!important}
+#xo_kfarm .two{grid-template-columns:1fr!important}
+#xo_kfarm .c .b{font-size:14.5px!important}#xfig7 .w{width:100%!important;padding:18px 16px 22px!important}
+#xfig7 *{max-width:100%}
+#xfig7 svg{height:auto}
+#xfig7 [style*="grid-template-columns"],#xfig7 .chain,#xfig7 .grid,#xfig7 .cols,#xfig7 .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xfig7 [style*="display:flex"],#xfig7 .pre,#xfig7 .hd,#xfig7 .fs,#xfig7 .leg{flex-wrap:wrap!important}
+#xfig7 h1{font-size:30px!important;line-height:1.25}
+#xfig7 .chain{counter-reset:c}
+#xfig7 .chain .cut{counter-increment:c}
+#xfig7 .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xfig7 .chain .cut{padding-right:32px!important}
+#xfig7 .two{grid-template-columns:1fr!important}
+#xfig7 .w > div:first-child > svg{display:none}
+#xfig7 .way .wb{font-size:17px!important}
+#xfig7 .up{font-size:19px!important}
+#xfig7 .up small{font-size:15px!important}#xo_sheetlink .w{width:100%!important;padding:18px 16px 22px!important}
+#xo_sheetlink *{max-width:100%}
+#xo_sheetlink svg{height:auto}
+#xo_sheetlink [style*="grid-template-columns"],#xo_sheetlink .chain,#xo_sheetlink .grid,#xo_sheetlink .cols,#xo_sheetlink .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xo_sheetlink [style*="display:flex"],#xo_sheetlink .pre,#xo_sheetlink .hd,#xo_sheetlink .fs,#xo_sheetlink .leg{flex-wrap:wrap!important}
+#xo_sheetlink h1{font-size:30px!important;line-height:1.25}
+#xo_sheetlink .chain{counter-reset:c}
+#xo_sheetlink .chain .cut{counter-increment:c}
+#xo_sheetlink .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xo_sheetlink .chain .cut{padding-right:32px!important}
+#xo_sheetlink a.dl{font-size:16px!important;padding:8px 16px!important}#xfig11 .w{width:100%!important;padding:18px 16px 22px!important}
+#xfig11 *{max-width:100%}
+#xfig11 svg{height:auto}
+#xfig11 [style*="grid-template-columns"],#xfig11 .chain,#xfig11 .grid,#xfig11 .cols,#xfig11 .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xfig11 [style*="display:flex"],#xfig11 .pre,#xfig11 .hd,#xfig11 .fs,#xfig11 .leg{flex-wrap:wrap!important}
+#xfig11 h1{font-size:30px!important;line-height:1.25}
+#xfig11 .chain{counter-reset:c}
+#xfig11 .chain .cut{counter-increment:c}
+#xfig11 .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xfig11 .chain .cut{padding-right:32px!important}
+#xfig11 .bar{grid-template-columns:1fr!important}
+#xfig11 .seg .b{font-size:16px}
+#xfig11 .goal{grid-template-columns:1fr!important}
+#xfig11 .steps{flex-direction:column}
+#xfig11 .arw{justify-content:center;transform:rotate(90deg)}
+#xfig11 .st{padding:8px}
+#xfig11 .st br{display:none}
+#xfig11 .eq{grid-template-columns:1fr!important}
+#xfig11 .op{height:34px}
+#xfig11 .exr{grid-template-columns:repeat(3,1fr)!important}
+#xfig11 .exr .pl,#xfig11 .exr .rs{grid-column:1/-1}
+#xfig11 .exr .pl{flex-direction:row;align-items:center;gap:8px;flex-wrap:wrap}
+#xfig11 .exr .pl .pk{margin:0}
+#xfig11 .exr.head>div:first-child,#xfig11 .exr.head>div:last-child{display:none}
+#xfig11 .rs{margin-top:4px}
+#xfig11 .lg2{flex-wrap:wrap;justify-content:flex-start}#xfig12 .w{width:100%!important;padding:18px 16px 22px!important}
+#xfig12 *{max-width:100%}
+#xfig12 svg{height:auto}
+#xfig12 [style*="grid-template-columns"],#xfig12 .chain,#xfig12 .grid,#xfig12 .cols,#xfig12 .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xfig12 [style*="display:flex"],#xfig12 .pre,#xfig12 .hd,#xfig12 .fs,#xfig12 .leg{flex-wrap:wrap!important}
+#xfig12 h1{font-size:30px!important;line-height:1.25}
+#xfig12 .chain{counter-reset:c}
+#xfig12 .chain .cut{counter-increment:c}
+#xfig12 .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xfig12 .chain .cut{padding-right:32px!important}
+#xfig12 .flow{grid-template-columns:1fr!important;gap:0}
+#xfig12 .arw{transform:rotate(90deg);height:30px;font-size:22px!important}
+#xfig12 .sp b{font-size:18px!important}
+#xfig12 .sp small{font-size:14px!important}
+#xfig12 .sp small br{display:none}
+#xfig12 .sp svg{width:120px;height:77px}
+#xfig12 .mail{font-size:15px!important}
+#xfig12 .mail b{font-size:16px!important}
+#xfig12 .sp b br{display:none}#xfig6 .w{width:100%!important;padding:18px 16px 22px!important}
+#xfig6 *{max-width:100%}
+#xfig6 svg{height:auto}
+#xfig6 [style*="grid-template-columns"],#xfig6 .chain,#xfig6 .grid,#xfig6 .cols,#xfig6 .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xfig6 [style*="display:flex"],#xfig6 .pre,#xfig6 .hd,#xfig6 .fs,#xfig6 .leg{flex-wrap:wrap!important}
+#xfig6 h1{font-size:30px!important;line-height:1.25}
+#xfig6 .chain{counter-reset:c}
+#xfig6 .chain .cut{counter-increment:c}
+#xfig6 .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xfig6 .chain .cut{padding-right:32px!important}
+#xfig6 .tree{margin-left:14px!important}
+#xfig6 .r{grid-template-columns:34px minmax(0,1fr)!important;margin-left:16px!important;padding:8px 10px!important;gap:8px!important}
+#xfig6 .r::before{left:-19px!important;width:17px!important}
+#xfig6 .r .no{font-size:24px!important}
+#xfig6 .r .nm{font-size:19px!important}
+#xfig6 .r .ds{font-size:14px!important}
+#xfig6 .r .tg{grid-column:2;justify-self:start;font-size:13px!important;padding:1px 10px!important}
+#xfig6 .sub3{flex-wrap:wrap}
+#xfig6 .sub3 span{font-size:14px!important;padding:1px 8px!important}
+#xfig6 .root{font-size:22px!important;padding:8px 16px!important}#xg5 .w{width:100%!important;padding:18px 16px 22px!important}
 #xg5 *{max-width:100%}
 #xg5 svg{height:auto}
 #xg5 [style*="grid-template-columns"],#xg5 .chain,#xg5 .grid,#xg5 .cols,#xg5 .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
@@ -503,7 +1205,18 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:"Noto Sans JP"
 #xg7 .grid{grid-template-columns:1fr!important;padding:8px 0!important;gap:10px!important}
 #xg7 .q b br{display:none}
 #xg7 .q{display:flex;flex-direction:column}
-#xg7 .a{font-size:16px!important}#xo_open .w{width:100%!important;padding:18px 16px 22px!important}
+#xg7 .a{font-size:16px!important}#xo_kdetail .w{width:100%!important;padding:18px 16px 22px!important}
+#xo_kdetail *{max-width:100%}
+#xo_kdetail svg{height:auto}
+#xo_kdetail [style*="grid-template-columns"],#xo_kdetail .chain,#xo_kdetail .grid,#xo_kdetail .cols,#xo_kdetail .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+#xo_kdetail [style*="display:flex"],#xo_kdetail .pre,#xo_kdetail .hd,#xo_kdetail .fs,#xo_kdetail .leg{flex-wrap:wrap!important}
+#xo_kdetail h1{font-size:30px!important;line-height:1.25}
+#xo_kdetail .chain{counter-reset:c}
+#xo_kdetail .chain .cut{counter-increment:c}
+#xo_kdetail .chain .cut::after{content:counter(c)!important;display:block!important;position:absolute;right:8px!important;top:6px!important;left:auto!important;transform:none!important;width:26px;height:26px;border-radius:50%;background:#1c2622;color:#fff!important;font-size:16px!important;font-weight:900;line-height:26px;text-align:center}
+#xo_kdetail .chain .cut{padding-right:32px!important}
+#xo_kdetail .b{font-size:14px!important}
+#xo_kdetail summary{font-size:15px!important}#xo_open .w{width:100%!important;padding:18px 16px 22px!important}
 #xo_open *{max-width:100%}
 #xo_open svg{height:auto}
 #xo_open [style*="grid-template-columns"],#xo_open .chain,#xo_open .grid,#xo_open .cols,#xo_open .row{grid-template-columns:repeat(2,minmax(0,1fr))!important}
@@ -523,64 +1236,46 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:"Noto Sans JP"
 }
 
 </style></head><body>
-<header class="pg-top"><div class="pg-in"><nav class="pg-nav"><a href="index.html" class=on>目次</a><a href="odan.html">横断パッケージ</a><a href="k-shiki.html">蓄積型（K式）</a><a href="psp.html">農場プロファイルの読み方</a></nav><span class="pg-tag">BRDC Frontiers</span><h1>📊 農場プロファイル実施SOP</h1><p>2つのルートから選べます。評価する「ものさし」は同じです。</p><div class="pg-lead"><a class="pg-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdV2-E2YteqzdCNkF99YDuRffNlWEpdek1MivJMex-iblThvQ/viewform?usp=dialog" target="_blank" rel="noopener">📝 申請フォームを開く</a><a href="odan.html">🟥 横断パッケージ</a><a href="k-shiki.html">🟩 蓄積型（K式）</a></div></div></header>
-<nav class="pg-toc"><div class="pg-wrap"><a href="#s-apply"><span>📝</span>申請</a><a href="#s-media"><span>🎬</span>動画・漫画</a><a href="#s-route"><span>🔀</span>えらぶ</a><a href="#s-sop"><span>📋</span>実施SOP</a><a href="#s-howto"><span>❓</span>申請のしかた</a><a href="#s-result"><span>📊</span>結果</a><a href="#s-addon"><span>🔬</span>Add-on</a><a href="#s-open"><span>ⓘ</span>オープン化</a></div></nav>
+<header class="pg-top"><div class="pg-in"><nav class="pg-nav"><a href="index.html" class=on>実施SOP（K式）</a><a href="psp.html">農場プロファイルの読み方</a></nav><span class="pg-tag">BRDC Frontiers</span><h1>📊 農場プロファイル実施SOP<br><span style="font-size:.62em">診療・農場フロー蓄積型パッケージ（K式）</span></h1><p>期限（約1か月）までに、日々の診療のついでに少しずつ。実施日を決めて1日でまとめてもOK。</p><p class="pg-orig">※「K式」は、臨床獣医師のK先生の方式にヒントを得た呼び名です。2026年12月から、農場プロファイルはK式に一本化しました（横断パッケージの「1日でまとめて」の進め方も、K式の中で選べます）。</p><div class="pg-lead"><a class="pg-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdV2-E2YteqzdCNkF99YDuRffNlWEpdek1MivJMex-iblThvQ/viewform?usp=dialog" target="_blank" rel="noopener">📝 申請フォームを開く</a><a href="#s-ways">2つの進め方 ▶</a><a href="#s-fig2k">流れ ▶</a><a href="https://youtu.be/no0Gnvm21ps?si=VB3FtnRJIXhM50e8" target="_blank" rel="noopener">▶ 実践ガイド動画</a><a href="#step7">📊 結果の見かた</a><a href="K式_実施ガイド_A4印刷用.pdf">🖨 印刷用PDF（A4）</a><a href="K式_キット同梱ガイド_A4.pdf">🧰 キット同梱ガイド（PDF）</a></div></div></header>
+<nav class="pg-toc"><div class="pg-wrap"><a href="#s-apply"><span>📝</span>申請</a><a href="#s-media"><span>🎬</span>動画・漫画</a><a href="#s-ways"><span>🔀</span>進め方</a><a href="#s-fig2k"><span>▶</span>流れ</a><a href="#step1"><span>1</span>申請</a><a href="#step2"><span>2</span>Zone登録</a><a href="#step3"><span>3</span>キット</a><a href="#step4"><span>4</span>採材・撮影</a><a href="#step5"><span>5</span>終わりにする</a><a href="#step6"><span>6</span>発送</a><a href="#step7"><span>7</span>結果</a><a href="#detail"><span>📖</span>詳細SOP</a><a href="#s-open"><span>ⓘ</span>オープン化</a></div></nav>
 <section class="pg-sec" id="s-apply"><h2>申請はこちらから</h2><div class="pg-fig" id="xo_apply"><div class="w"><div class="ap">
-<div class="pre">先に下の<b>「実施方法をえらぶ」</b>で、横断パッケージ／蓄積型（K式）のどちらにするか決めてから申請してください</div>
+<div class="pre">農場プロファイルは<b>K式</b>で実施します。少しずつためても、実施日を決めて1日でまとめてもOK（<a href="#s-ways">2つの進め方</a>）</div>
 <a class="pg-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdV2-E2YteqzdCNkF99YDuRffNlWEpdek1MivJMex-iblThvQ/viewform?usp=dialog" target="_blank" rel="noopener">📝 申請フォームを開く</a>
 </div></div></div></section><section class="pg-sec" id="s-media"><h2>説明動画・説明漫画</h2><p class="pg-cap">はじめての方は、まずこちらで全体をつかんでください</p><div class="pg-fig" id="xo_media"><div class="w"><div class="md">
 <a href="https://www.notion.so/3f40b89560568088acbbee4978316247" target="_blank" rel="noopener" style="--c:#b55a4f;--b:#fff5f4"><span class="i">🎬</span><span><b>説明動画（YouTube） ›</b><small>農場プロファイルの全体像を動画で</small></span></a>
 <a href="https://www.notion.so/3f40b89560568023b745f3cdfbc95b29" target="_blank" rel="noopener" style="--c:#4f7a95;--b:#eef4f8"><span class="i">📖</span><span><b>説明漫画 ›</b><small>流れを漫画でざっくりつかめます</small></span></a>
-</div></div></div><a class="pg-back" href="#s-apply">▲ 上にもどる</a></section><section class="pg-sec" id="s-route"><h2>実施方法をえらぶ</h2><p class="pg-cap">決めた日にまとめて実施する横断パッケージと、診療・農場フローの中で少しずつためていく蓄積型（K式）、どちらも集めるデータは同じです</p><div class="pg-fig" id="xg1"><div class="w"><div class="h1">農場プロファイル　<span>2つのルート</span></div><div class="lead">方法は選べて、評価する「ものさし」は同じです。</div><div class="sec"><div class="sh">共通して取得する４つの基本データ</div>
+</div></div></div></section><section class="pg-sec" id="s-ways"><h2>2つの進め方</h2><p class="pg-cap">診療のついでに少しずつためても、実施日を決めて1日でまとめても、集めるデータと結果は同じです</p><div class="pg-fig" id="xg1"><div class="w"><div class="h1">農場プロファイル　<span>2つのルート</span></div><div class="lead">方法は選べて、評価する「ものさし」は同じです。</div><div class="sec"><div class="sh">集める４つの基本データ</div>
  <div class="four">
   <div><svg width="38" height="44" viewBox="0 0 38 44"><rect x="3" y="6" width="32" height="36" rx="4" fill="#fff" stroke="#1f3a5f" stroke-width="3"/><rect x="12" y="2" width="14" height="8" rx="2" fill="#1f3a5f"/><path d="M10 20l3 3 5-6M10 32l3 3 5-6M22 21h8M22 33h8" stroke="#1f3a5f" stroke-width="2.5" fill="none"/></svg>聞き取りシート</div>
   <div><svg width="30" height="46" viewBox="0 0 30 46"><rect x="2" y="2" width="26" height="42" rx="5" fill="#1f2328"/><rect x="5" y="7" width="20" height="30" fill="#2f6fd6"/><path d="M12 17l7 5-7 5z" fill="#fff"/></svg>スマホ動画</div>
   <div><svg width="40" height="46" viewBox="0 0 40 46"><path d="M28 4l8 8L12 40q-4 4-8 0t0-8z" fill="#fff" stroke="#1f3a5f" stroke-width="3"/><path d="M6 36l8-8" stroke="#2f6fd6" stroke-width="5"/></svg>鼻咽頭スワブ</div>
   <div><svg width="46" height="40" viewBox="0 0 46 40"><circle cx="18" cy="20" r="15" fill="#fff" stroke="#1f3a5f" stroke-width="3"/><circle cx="18" cy="20" r="5" fill="#1f3a5f"/><path d="M30 28h14v8H24" fill="#1f3a5f"/></svg>胸囲測定</div>
  </div>
- <div class="note">どちらのパッケージでも、評価の基本項目は共通です。</div>
+ <div class="note">このほか、農場の位置から気象（寒暖差）のデータを使います。</div>
 </div>
 
-</div></div><div class="pg-fig pg-desk" id="xg2"><div class="w"><div class="sec"><div class="sh">どちらのパッケージを選ぶか</div>
- <div class="flow">
-  <svg viewBox="0 0 948 340" style="display:block;width:100%;height:auto">
-   <foreignObject x="210" y="2" width="530" height="48"><div class="q qa" xmlns="http://www.w3.org/1999/xhtml">🐮 採材する日を決めて、農場全体をまとめて評価しますか？</div></foreignObject>
-   <path d="M330 52v40" stroke="#b4594b" stroke-width="4"/><path d="M322 86l8 12 8-12z" fill="#b4594b"/>
-   <text x="342" y="80" font-size="19" font-weight="900" fill="#b4594b">はい</text>
-   <path d="M640 52v40" stroke="#4e8a5c" stroke-width="4"/><path d="M632 86l8 12 8-12z" fill="#4e8a5c"/>
-   <text x="652" y="80" font-size="19" font-weight="900" fill="#4e8a5c">いいえ</text>
-   <foreignObject x="150" y="100" width="360" height="84"><div class="q qa" xmlns="http://www.w3.org/1999/xhtml">👥 15頭程度（各日齢5頭）を<br>その日に確保できますか？</div></foreignObject>
-   <foreignObject x="520" y="100" width="400" height="84"><div class="q qk" xmlns="http://www.w3.org/1999/xhtml">🏠 診療時や離乳・移動時に<br>少しずつ採材できますか？</div></foreignObject>
-   <path d="M230 186v54" stroke="#b4594b" stroke-width="4"/><path d="M222 234l8 12 8-12z" fill="#b4594b"/><text x="242" y="220" font-size="18" font-weight="900" fill="#b4594b">はい</text>
-   <path d="M420 186q0 30 110 56" stroke="#4e8a5c" stroke-width="4" fill="none"/><path d="M518 236l16 10-4-14z" fill="#4e8a5c"/><text x="452" y="206" font-size="17" font-weight="900" fill="#4e8a5c">いいえ</text>
-   <path d="M626 186v54" stroke="#4e8a5c" stroke-width="4"/><path d="M618 234l8 12 8-12z" fill="#4e8a5c"/><text x="638" y="220" font-size="18" font-weight="900" fill="#4e8a5c">はい</text>
-   <path d="M856 186v54" stroke="#7d67a2" stroke-width="4"/><path d="M848 234l8 12 8-12z" fill="#7d67a2"/><text x="868" y="220" font-size="18" font-weight="900" fill="#7d67a2">難しい</text>
-   <foreignObject x="110" y="248" width="260" height="90"><a class="resl" href="odan.html" xmlns="http://www.w3.org/1999/xhtml"><div class="res" style="background:#b4594b" xmlns="http://www.w3.org/1999/xhtml">横断パッケージ ›<small>決めた日にまとめて把握</small></div></a></foreignObject>
-   <foreignObject x="476" y="248" width="290" height="90"><a class="resl" href="k-shiki.html" xmlns="http://www.w3.org/1999/xhtml"><div class="res" style="background:#4e8a5c" xmlns="http://www.w3.org/1999/xhtml">診療・農場フロー<br>蓄積型（K式） ›<small>日々の診療で少しずつ蓄積</small></div></a></foreignObject>
-   <foreignObject x="778" y="248" width="156" height="90"><div class="res" style="background:#7d67a2" xmlns="http://www.w3.org/1999/xhtml"><span style="font-size:18px">Frontiersへ<br>相談</span></div></foreignObject>
-  </svg>
-  <div style="font-size:15px;color:var(--mut);text-align:center;margin-top:4px">※ 蓄積型（K式）は、期限までに少しずつ集めても、1日でまとめて実施してもOK。15頭そろわない農場は蓄積型で</div>
- </div>
+</div></div><div class="pg-fig" id="xo_ways"><div class="w">
+<div class="wy">
+<div class="wc" style="--c:#56795c;--b:#e8f0e7"><h3>🩺 少しずつ（蓄積）</h3><div class="s">期限（約1か月）までに、診療や離乳・移動のついでに</div>
+<ul><li>専用の実施日はいらない</li><li>コンテナを農場の隅に置かせてもらい、採れるときに開ける</li><li>採ったチューブは、スワブごと冷凍庫へ（家庭用でOK）</li></ul>
+<div class="fit">向いている農場：その日に15頭（各日齢5頭）がそろわない、子牛が少ない、診療の訪問が多い</div></div>
+<div class="wc" style="--c:#4f7a95;--b:#e6eef3"><h3>📅 1日でまとめて（横断）</h3><div class="s">実施日を決めて、農場全体を一度に</div>
+<ul><li>実施日をセンターにメール（1週間以上先に）。キットは実施3日前までに届く</li><li>当日、各日齢5頭（計15頭）を続けて採材・撮影。複数日に分けてもOK</li><li>帰ったら、スワブごと冷凍庫へ</li></ul>
+<div class="fit">向いている農場：その日に15頭（各日齢5頭）をそろえられる、短期間で全体を見たい</div></div>
 </div>
-
-</div></div><div class="pg-fig pg-mob" id="xo_choose"><div class="w">
-<div class="q">🐮 採材する日を決めて、農場全体をまとめて評価しますか？</div>
-<div class="sub"><i style="font-style:normal;font-weight:900;color:#b4594b">はい ▼</i>
-<div class="q">👥 15頭程度（各日齢5頭）をその日に確保できますか？</div>
-<div class="br"><i style="color:#b4594b">はい →</i><a class="r" href="odan.html" style="background:#b4594b">横断パッケージ<small>決めた日にまとめて把握</small></a><i style="color:#4e8a5c">いいえ →</i><a class="r" href="k-shiki.html" style="background:#4e8a5c">診療・農場フロー<br>蓄積型（K式）<small>日々の診療で少しずつ蓄積</small></a></div></div>
-<div class="sub" style="border-color:#bcd8bf"><i style="font-style:normal;font-weight:900;color:#4e8a5c">いいえ ▼</i>
-<div class="q k">🏠 診療時や離乳・移動時に、少しずつ採材できますか？</div>
-<div class="br"><i style="color:#4e8a5c">はい →</i><a class="r" href="k-shiki.html" style="background:#4e8a5c">診療・農場フロー<br>蓄積型（K式）<small>日々の診療で少しずつ蓄積</small></a><i style="color:#7d67a2">難しい →</i><span class="r" style="background:#7d67a2">Frontiersへ相談</span></div></div>
-<div class="nt">※ 蓄積型（K式）は、期限までに少しずつ集めても、1日でまとめて実施してもOK。15頭そろわない農場は蓄積型で</div>
-</div></div><a class="pg-back" href="#s-apply">▲ 上にもどる</a></section><section class="pg-sec" id="s-sop"><h2>各ルートの実施SOP</h2><p class="pg-cap">カードを押すと、それぞれの実施SOPページへ移動します</p><div class="pg-fig" id="xo_routes"><div class="w"><div class="rt"><a href="odan.html"><div class="c" style="--c:#b4594b;--bg:#fdf3ef;--l:#ecd0c5;--d:#8f2412">
-<div class="h"><div class="t">横断パッケージ</div><div class="s">決めた日に、まとめて実施<br><span style="font-size:.85em">（複数日に分けてもOK）</span></div></div>
-<svg class="ill" viewBox="0 0 520 170" width="520"><rect x="30" y="18" width="150" height="140" rx="14" fill="#fff" stroke="#b4594b" stroke-width="6"/><rect x="30" y="18" width="150" height="40" rx="14" fill="#b4594b"/><rect x="30" y="44" width="150" height="14" fill="#b4594b"/><circle cx="70" cy="18" r="6" fill="#fff"/><circle cx="140" cy="18" r="6" fill="#fff"/><text x="105" y="128" text-anchor="middle" font-size="40" font-weight="900" fill="#b4594b">実施日</text><path d="M196 88h28" stroke="#b4594b" stroke-width="6"/><path d="M220 76l16 12-16 12z" fill="#b4594b"/><g transform="translate(250,30) scale(1.25)" fill="#b4594b"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><g transform="translate(296,30) scale(1.25)" fill="#b4594b"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><g transform="translate(342,30) scale(1.25)" fill="#b4594b"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><g transform="translate(388,30) scale(1.25)" fill="#b4594b"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><g transform="translate(434,30) scale(1.25)" fill="#b4594b"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><g transform="translate(250,70) scale(1.25)" fill="#e09c86"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><g transform="translate(296,70) scale(1.25)" fill="#e09c86"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><g transform="translate(342,70) scale(1.25)" fill="#e09c86"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><g transform="translate(388,70) scale(1.25)" fill="#e09c86"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><g transform="translate(434,70) scale(1.25)" fill="#e09c86"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><g transform="translate(250,110) scale(1.25)" fill="#b4594b"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><g transform="translate(296,110) scale(1.25)" fill="#b4594b"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><g transform="translate(342,110) scale(1.25)" fill="#b4594b"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><g transform="translate(388,110) scale(1.25)" fill="#b4594b"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><g transform="translate(434,110) scale(1.25)" fill="#b4594b"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g></svg>
-<div class="pts"><div class="p">⏰<br>採材日を<br><b>決めて</b></div><div class="p">🐄<br><b>15頭</b><br>各日齢5頭</div><div class="p">📝<br>採材シート<br>に<b>記録</b></div></div>
-<div class="fx" style="background:#fdeee9;color:#b4594b;border:2px solid #ecd0c5">短期間で農場全体を把握できる</div><div class="yt">▶ YouTubeの実践ガイド動画あり</div><div class="go">実施SOPを見る ▶</div></div></a><a href="k-shiki.html"><div class="c" style="--c:#4e8a5c;--bg:#f2f9f2;--l:#bcd8bf;--d:#1d5426">
-<div class="h"><div class="t">診療・農場フロー<br>蓄積型（K式）</div><div class="s">期限までに、少しずつ集める</div></div>
-<svg class="ill" viewBox="0 0 520 170" width="520"><rect x="14" y="20" width="492" height="90" rx="12" fill="#fff" stroke="#4e8a5c" stroke-width="6"/><rect x="14" y="20" width="492" height="28" rx="12" fill="#4e8a5c"/><rect x="14" y="36" width="492" height="12" fill="#4e8a5c"/><text x="260" y="41" text-anchor="middle" font-size="17" font-weight="900" fill="#fff">期限（約1か月）までに</text><rect x="24" y="58" width="40" height="40" rx="6" fill="#eaf5eb"/><rect x="72" y="58" width="40" height="40" rx="6" fill="#eaf5eb"/><g transform="translate(76,64) scale(1.1)" fill="#4e8a5c"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><rect x="120" y="58" width="40" height="40" rx="6" fill="#eaf5eb"/><rect x="168" y="58" width="40" height="40" rx="6" fill="#eaf5eb"/><g transform="translate(172,64) scale(1.1)" fill="#4e8a5c"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><rect x="216" y="58" width="40" height="40" rx="6" fill="#eaf5eb"/><g transform="translate(220,64) scale(1.1)" fill="#4e8a5c"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><rect x="264" y="58" width="40" height="40" rx="6" fill="#eaf5eb"/><rect x="312" y="58" width="40" height="40" rx="6" fill="#eaf5eb"/><rect x="360" y="58" width="40" height="40" rx="6" fill="#eaf5eb"/><g transform="translate(364,64) scale(1.1)" fill="#4e8a5c"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><rect x="408" y="58" width="40" height="40" rx="6" fill="#eaf5eb"/><rect x="456" y="58" width="40" height="40" rx="6" fill="#eaf5eb"/><g transform="translate(460,64) scale(1.1)" fill="#4e8a5c"><rect x="0" y="6" width="22" height="11" rx="4"/><rect x="19" y="1" width="10" height="9" rx="3"/><rect x="2" y="15" width="3" height="8"/><rect x="16" y="15" width="3" height="8"/></g><text x="260" y="148" text-anchor="middle" font-size="24" font-weight="900" fill="#4e8a5c">（1日でまとめてもOK）</text></svg>
-<div class="pts"><div class="p">🔄<br>専用日<br><b>不要</b></div><div class="p">📱<br>記録は<br><b>ほぼスマホ</b></div><div class="p">🩺<br><b>診療の</b><br>ついでに</div></div>
-<div class="fx" style="background:#4e8a5c;color:#fff;box-shadow:0 0 0 3px #f3e2ad inset">1回の負担が小さく、<br>ムリなくはじめられる</div><div class="go">実施SOPを見る ▶</div></div></a></div></div></div><a class="pg-back" href="#s-apply">▲ 上にもどる</a></section><section class="pg-sec" id="s-howto"><h2>申請のしかた（共通）</h2><p class="pg-cap">Googleアカウント → Google Map情報 → 申請フォーム（実施方法を選ぶ）→ センターからメール</p><div class="pg-fig" id="xg4"><div class="w"><div class="sec"><div class="sh">申請のしかた（共通）</div>
+<div class="same"><b>どちらでも同じ</b>：キット（番号入りのチューブ）、採る牛の条件と頭数（0〜45・46〜90・91〜135日齢を各5頭）、撮り方、発送、結果レポート。途中で進め方を切り替えてもOKです。</div>
+</div></div></section><section class="pg-sec" id="s-fig2k"><h2>K式の流れ</h2><p class="pg-cap">各ステップを押すと、その説明へ移動します</p><div class="pg-fig" id="xfig2k"><div class="w">
+<h1>診療・農場フロー蓄積型（K式）の流れ<span style="display:inline-block;vertical-align:8px;margin-left:12px;font-size:20px;font-weight:900;color:#fff;background:#56795c;border-radius:999px;padding:0 14px;line-height:1.7">診療・農場フロー蓄積型（K式）</span></h1>
+<div class="sub">期限（約1か月）までに少しずつ。実施日を決めて1日でまとめてもOK</div>
+<a class="stl" href="#step1"><div class="st"><div class="n">1</div><div><b>申請フォームで申請</b><small>方式は「K式」。農場のGoogle Map情報を送る</small><em class="go">申請のしかたへ ›</em></div></div></a><div class="dn">▼</div>
+<a class="stl" href="#step2"><div class="st"><div class="n">2</div><div><b>配置図を修正して、Zoneを登録</b><small>センターとはメールでやりとり。1日でまとめるときは実施日も連絡</small><em class="go">配置図とZoneの説明へ ›</em></div></div></a><div class="dn">▼</div>
+<a class="stl" href="#step3"><div class="st"><div class="n">3</div><div><b>キット（コンテナ）が届く</b><small>農場の隅に置かせてもらう。「◯月◯日まで」の期限札つき。1日でまとめるときは実施3日前までに届く</small><em class="go">キットの中身へ ›</em></div></div></a><div class="dn">▼</div>
+<a class="stl" href="#step4"><div class="st"><div class="n">4</div><div><b>期限までに、取れるときに採材・撮影</b><small>0〜45・46〜90・91〜135日齢を各5頭。1日でまとめてもOK。スワブごと立てたまま冷凍庫へ（家庭用でOK）</small><em class="go">採材と撮影へ ›</em></div></div></a>
+<div class="side">時間のあるときに：<a href="#s-fig8">Zoneの撮影 ›</a>・<a href="#s-fig7">聞き取りシート ›</a></div><div class="dn">▼</div>
+<a class="stl" href="#step5"><div class="st end"><div class="n">5</div><div><b>終わりにする（先生が判断）</b><small>目安の数が集まったら、または期限が来たら</small><em class="go">目安の頭数へ ›</em></div></div></a><div class="dn">▼</div>
+<a class="stl" href="#step6"><div class="st"><div class="n">6</div><div><b>アップロードを済ませて、冷凍便で発送</b><small>ある程度集まったら、保冷袋に入れて発送表を貼り冷凍便で。発送したらセンターにメール</small><em class="go">発送とアップロードへ ›</em></div></div></a><div class="dn">▼</div>
+<a class="stl" href="#step7"><div class="st res"><div class="n">7</div><div><b>結果レポートが返ってくる</b><small>「5. センターフィードバック」フォルダに入ります</small><em class="go">結果の見かたへ ›</em></div></div></a>
+</div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><div class="pg-step" id="step1"><span class="pg-no">1</span><div><small>STEP 1</small><b>申請フォームで申請</b></div></div><section class="pg-sec" id="s-g4"><h2>申請のしかた</h2><p class="pg-cap">Googleアカウントを用意 → 農場のGoogle Map情報 → 申請フォームで申請（方式は「K式」）→ 共有フォルダのアドレスがメールで届く</p><div class="pg-fig" id="xg4"><div class="w"><div class="sec"><div class="sh">申請のしかた</div>
 <div class="steps">
  <div class="st"><div class="n">1</div><div class="ic"><svg width="84" height="84" viewBox="0 0 84 84"><circle cx="42" cy="42" r="38" fill="#fff" stroke="#cf7c4e" stroke-width="4"/><circle cx="42" cy="33" r="13" fill="#cf7c4e"/><path d="M18 68c4-14 14-20 24-20s20 6 24 20" fill="#cf7c4e"/></svg></div>
   <div class="t">Googleアカウント<br>を用意</div><div class="s">個人のものでOK</div><div class="opt" style="margin-top:8px;font-size:15px;line-height:1.45">📁 センター側の<br>共有フォルダを使うので<br>ご自身のDriveは<br><b style="color:#b4594b">圧迫しません</b></div></div>
@@ -590,18 +1285,322 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:"Noto Sans JP"
   <div class="opt">🔗 共有リンク</div><div class="opt">＋ Plus Code</div><div class="opt">🧭 緯度・経度</div></div>
  <div class="ar"><svg width="30" height="40"><path d="M4 8l20 12-20 12z" fill="#efb486"/></svg></div>
  <div class="st"><div class="n">3</div><div class="ic"><svg width="80" height="88" viewBox="0 0 80 88"><rect x="8" y="4" width="64" height="80" rx="8" fill="#fff" stroke="#cf7c4e" stroke-width="4"/><rect x="18" y="18" width="44" height="6" rx="3" fill="#efd9c8"/><rect x="18" y="32" width="44" height="6" rx="3" fill="#efd9c8"/><circle cx="24" cy="54" r="6" fill="#b4594b"/><rect x="34" y="51" width="28" height="6" rx="3" fill="#b4594b"/><circle cx="24" cy="70" r="6" fill="none" stroke="#4e8a5c" stroke-width="3"/><circle cx="24" cy="70" r="3" fill="#4e8a5c"/><rect x="34" y="67" width="28" height="6" rx="3" fill="#4e8a5c"/></svg></div>
-  <div class="t">申請フォーム<br>から申請</div><div class="s">実施方法を選ぶ</div>
-  <div class="ch"><span style="background:#b4594b">横断パッケージ</span><span style="background:#4e8a5c">蓄積型（K式）</span></div></div>
+  <div class="t">申請フォーム<br>から申請</div><div class="s">方式は「K式」</div>
+  <div class="ch"><span style="background:#4e8a5c">K式</span></div></div>
  <div class="ar"><svg width="30" height="40"><path d="M4 8l20 12-20 12z" fill="#efb486"/></svg></div>
  <div class="st"><div class="n">4</div><div class="ic"><svg width="90" height="80" viewBox="0 0 90 80"><rect x="4" y="14" width="70" height="50" rx="6" fill="#fff" stroke="#cf7c4e" stroke-width="4"/><path d="M6 18l33 24 33-24" fill="none" stroke="#cf7c4e" stroke-width="4"/><circle cx="72" cy="58" r="16" fill="#4f7a95"/><path d="M63 55h8l3-4h7v14H63z" fill="#fff"/></svg></div>
   <div class="t">センターから<br>メールが届く</div><div class="s">共有フォルダの<br>アドレス</div></div>
 </div>
-<div class="bot"><a class="pg-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdV2-E2YteqzdCNkF99YDuRffNlWEpdek1MivJMex-iblThvQ/viewform?usp=dialog" target="_blank" rel="noopener">📝 申請フォームを開く</a><div class="pg-after">このあとは、選んだルートのSOPへ：<a href="odan.html">横断パッケージ ›</a>　<a href="k-shiki.html">蓄積型（K式） ›</a></div></div>
+<div class="bot"><a class="pg-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdV2-E2YteqzdCNkF99YDuRffNlWEpdek1MivJMex-iblThvQ/viewform?usp=dialog" target="_blank" rel="noopener">📝 申請フォームを開く</a><div class="pg-after">このあとは、<a href="#step2">STEP 2 配置図とZone登録 ›</a></div></div>
 </div></div></div><div class="pg-fig" id="xo_gmap"><div class="w"><details><summary>Google Map情報の例（どれか1つでOK）</summary><div class="g">
 <div><b>🔗 共有リンク</b>「共有」で表示されるリンクのコピー<br><code>例：https://maps.app.goo.gl/YRZjwykURuxgmoTQA</code></div>
 <div><b>＋ Plus Code</b>Plus Codeのコピー<br><code>例：C872+8V 泉佐野市、大阪府</code></div>
 <div><b>🧭 緯度・経度</b>緯度・経度の情報<br><code>例：34°24'47.7"N 135°18'09.5"E または 34.413250, 135.302639</code></div>
-</div></details></div></div><a class="pg-back" href="#s-apply">▲ 上にもどる</a></section><section class="pg-sec" id="s-result"><h2>プロファイル結果（１か月以内に返送）</h2><p class="pg-cap">獣医師向けの「SeF生データ」（Excel）と、農家さん向けの「SeFレポート」</p><div class="pg-fig" id="xg5"><div class="w"><div class="sec"><div class="sh">プロファイル結果</div>
+</div></details></div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><div class="pg-step" id="step2"><span class="pg-no">2</span><div><small>STEP 2</small><b>配置図を修正して、Zoneを登録</b></div></div><section class="pg-sec" id="s-haichi_k"><h2>配置図の修正（記入例）</h2><p class="pg-cap">センターが番号をふった配置図を確認し、表に牛舎の詳細を書きます</p><div class="pg-fig" id="xhaichi_k"><div class="w">
+<div class="how"><div><b>番号をチェック</b>「農場名　農場配置ファイル」で、牛舎と思われる建物に番号がふってあります。番号がおかしいときは修正</div><div><b>表に牛舎詳細を記入</b>それぞれの番号に、どんな牛を飼っているか（牛の段階・飼い方）を書く</div></div>
+<div class="ex"><figure class="ph"><img src="img/haichi_k.png" alt="農場配置ファイルの記入例（サンプル画像。実際は衛星写真）"><figcaption>農場配置ファイルの記入例（実際は衛星写真）</figcaption></figure>
+<div><table><tr><th>番号</th><th>牛舎詳細</th></tr>
+<tr><td><span>①</span></td><td>搾乳牛舎</td></tr>
+<tr><td><span>②</span></td><td>分娩房</td></tr>
+<tr><td><span>③</span></td><td>母牛舎（分娩房に移動する前）</td></tr>
+<tr><td><span>④</span></td><td>哺乳牛舎（ハッチ・哺乳ロボット）</td></tr>
+<tr><td><span>⑤</span></td><td>育成牛舎（離乳後・群飼い）</td></tr>
+<tr><td><span>⑥</span></td><td>育成牛舎（離乳後・群飼い）</td></tr>
+<tr><td><span>⑦</span></td><td>育成牛舎（135日齢より上）</td></tr>
+</table>
+<div class="note">センターとはメールでやりとり</div></div></div>
+<div class="go">▼ この配置図をもとに、次の「Zoneとは」「Zoneの登録」でZoneを決めます</div>
+</div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><section class="pg-sec" id="s-fig3a"><span class="pg-tagst">STEP 2</span><h2>Zoneとは</h2><p class="pg-cap">牛の段階・収容方法・空間と換気・飼料と哺乳の4つが同じ場所が1つのZone</p><div class="pg-fig" id="xfig3a"><div class="w">
+<h1>Zoneとは<span style="display:inline-block;vertical-align:8px;margin-left:12px;font-size:20px;font-weight:900;color:#fff;background:#56795c;border-radius:999px;padding:0 14px;line-height:1.7">K式</span></h1>
+<div class="sub">Zoneは「建物」ではなく、飼養条件が同じ牛のいる「場所」です</div>
+<div class="target"><div class="th">★ Zoneを登録する場所</div>
+ <div class="tg">
+  <div class="tc"><span class="tk" style="background:#4f7a95">母牛</span><b>分娩60日前からの母牛が<br>いる場所</b><small>分娩房、分娩前の牛舎など</small></div>
+  <div class="tc"><span class="tk" style="background:#987f43">子牛</span><b>135日齢までの子牛が<br>いる場所</b><small>ハッチ、ロボット、群飼いなど</small></div>
+ </div></div>
+<div class="between">この2つの場所を、次のルールでZoneに分けて登録します　▼</div>
+<div class="def"><b>次の4つが、すべて同じ場所 ＝ 1つのZone</b><span>1つでも違えば、別のZoneにします</span></div>
+<div class="grid">
+ <div class="cd"><svg width="70" height="64" viewBox="0 0 70 64"><g fill="#987f43"><rect x="6" y="38" width="14" height="20" rx="2" opacity=".45"/><rect x="26" y="26" width="14" height="32" rx="2" opacity=".7"/><rect x="46" y="10" width="14" height="48" rx="2"/></g></svg>
+  <div><div class="t"><i>1</i>牛の段階（ステージ）</div><div class="e">母牛（分娩60日前〜）<br>哺乳（離乳前）　／　離乳後</div></div></div>
+ <div class="cd"><svg width="70" height="64" viewBox="0 0 70 64"><rect x="4" y="30" width="22" height="26" rx="3" fill="#fff" stroke="#987f43" stroke-width="3"/><circle cx="15" cy="43" r="5" fill="#987f43"/><rect x="32" y="20" width="36" height="36" rx="3" fill="#fff" stroke="#987f43" stroke-width="3"/><g fill="#987f43"><circle cx="42" cy="32" r="4"/><circle cx="58" cy="32" r="4"/><circle cx="42" cy="46" r="4"/><circle cx="58" cy="46" r="4"/></g></svg>
+  <div><div class="t"><i>2</i>収容方法</div><div class="e">個別（ハッチ・個別ペン）<br>群飼い　／　自動哺乳（ロボット）</div></div></div>
+ <div class="cd"><svg width="70" height="64" viewBox="0 0 70 64"><path d="M6 56V28L35 8l29 20v28z" fill="#fff" stroke="#987f43" stroke-width="3" stroke-linejoin="round"/><path d="M18 42q6-7 12 0t12 0t12 0" fill="none" stroke="#987f43" stroke-width="3"/></svg>
+  <div><div class="t"><i>3</i>空間・換気</div><div class="e">屋外／屋内<br>壁やカーテンで仕切られた区画<br>換気の方法</div></div></div>
+ <div class="cd"><svg width="70" height="64" viewBox="0 0 70 64"><path d="M14 20h42l-6 38H20z" fill="#fff" stroke="#987f43" stroke-width="3" stroke-linejoin="round"/><path d="M20 20q15-18 30 0" fill="none" stroke="#987f43" stroke-width="3"/><path d="M24 34h22" stroke="#987f43" stroke-width="3" opacity=".5"/></svg>
+  <div><div class="t"><i>4</i>飼料・哺乳</div><div class="e">哺乳の方法・ミルクの種類<br>スターター、離乳後の飼料</div></div></div>
+</div>
+
+<div class="two">
+ <div class="rl n"><h2>1つでも違う<br>→ 別のZone（同じ建物でも）</h2>
+  <svg viewBox="0 0 440 124" width="100%"><rect x="60" y="14" width="320" height="82" rx="8" fill="#fff" stroke="#5d6a64" stroke-width="3"/>
+   <rect x="64" y="18" width="150" height="74" rx="5" fill="#fbf3d2"/><rect x="226" y="18" width="150" height="74" rx="5" fill="#e8f0e7"/>
+   <line x1="220" y1="10" x2="220" y2="100" stroke="#b55a4f" stroke-width="3" stroke-dasharray="7 5"/>
+   <text x="139" y="50" text-anchor="middle" font-size="22" font-weight="700" fill="#6a5a2c">ハッチ</text><text x="139" y="78" text-anchor="middle" font-size="19" fill="#6a5a2c">Zone A</text>
+   <text x="301" y="50" text-anchor="middle" font-size="22" font-weight="700" fill="#56795c">ロボット</text><text x="301" y="78" text-anchor="middle" font-size="19" fill="#56795c">Zone B</text>
+   <text x="220" y="118" text-anchor="middle" font-size="17" fill="#5d6a64">1つの建物</text></svg>
+  <small>同じ建物内にハッチとロボット → 2 Zone</small></div>
+ <div class="rl y"><h2>4つとも同じ<br>→ 1つのZone<span style="display:inline-block">（牛舎が違っても）</span></h2>
+  <svg viewBox="0 0 440 150" width="100%"><rect x="20" y="14" width="170" height="86" rx="8" fill="#e6eef3" stroke="#4f7a95" stroke-width="4"/><rect x="250" y="14" width="170" height="86" rx="8" fill="#f6f8f6" stroke="#9aa8a1" stroke-width="2.5" stroke-dasharray="7 5"/>
+   <text x="105" y="40" text-anchor="middle" font-size="19" font-weight="700" fill="#4f7a95">牛舎5（代表）</text><text x="105" y="62" text-anchor="middle" font-size="16" fill="#4f7a95">離乳後・群飼い</text>
+   <rect x="38" y="70" width="134" height="24" rx="12" fill="#4f7a95"/><text x="105" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">📹 ここだけ撮影</text>
+   <text x="335" y="40" text-anchor="middle" font-size="19" font-weight="700" fill="#5d6a64">牛舎6</text><text x="335" y="62" text-anchor="middle" font-size="16" fill="#5d6a64">離乳後・群飼い</text>
+   <text x="335" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#5d6a64">撮影しなくてOK</text>
+   <path d="M105 104v9h230v-9" fill="none" stroke="#56795c" stroke-width="3"/><text x="220" y="140" text-anchor="middle" font-size="20" font-weight="700" fill="#56795c">同じZone（1つ）</text></svg>
+  <small>同じ条件の牛舎がいくつあっても、Zoneカードを貼って撮影するのは<b>代表の1牛舎だけ</b>でOK</small></div>
+</div>
+
+
+</div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><section class="pg-sec" id="s-fig3b"><span class="pg-tagst">STEP 2</span><h2>Zoneの登録</h2><p class="pg-cap">分娩60日前からの母牛と、135日齢までの子牛がいる場所を登録</p><div class="pg-fig" id="xfig3b"><div class="w">
+<h1>Zoneの登録の流れ<span style="display:inline-block;vertical-align:8px;margin-left:12px;font-size:20px;font-weight:900;color:#fff;background:#56795c;border-radius:999px;padding:0 14px;line-height:1.7">K式</span></h1>
+<div class="sub">配置図の修正とZone登録は、獣医師が行います</div>
+<div class="flow">
+ <div class="fs"><div class="n">1</div>センターが<br>牛舎を選ぶ<small>Google Mapから</small></div>
+ <div class="fs"><div class="n">2</div>獣医師が<br>番号を修正</div>
+ <div class="fs"><div class="n">3</div>獣医師が<br>Zoneを登録<small>母牛：分娩60日前〜<br>子牛：135日齢まで</small></div>
+ <div class="fs"><div class="n">4</div>Zoneカードが<br>届く<small>キットに同封</small></div>
+</div>
+<div class="panel">
+ <h2>例：こんな農場なら　5 Zone</h2>
+ <div class="zx">
+  <div class="bd no"><div class="bn">牛舎番号1</div><div class="bu">搾乳牛</div><div class="zt off">Zoneにしない</div></div>
+  <div class="bd z1"><div class="bn">牛舎番号2</div><div class="bu">分娩房</div><div class="zt">Zone 1</div></div>
+  <div class="bd z1"><div class="bn">牛舎番号3</div><div class="bu">分娩前の母牛</div><div class="zt">Zone 2</div></div>
+  <div class="bd no"><div class="bn">牛舎番号7</div><div class="bu">育成牛（135日齢より上）</div><div class="zt off">Zoneにしない</div></div>
+  <div class="bd split"><div class="bn">牛舎番号4 <small>同じ牛舎でも、条件がちがえば2つのZone</small></div>
+   <div class="halves"><div class="hf hz3"><div class="bn">牛舎番号4</div><div class="bu">ハッチ</div><div class="zt">Zone 3</div></div><div class="hf hz4"><div class="bn">牛舎番号4</div><div class="bu">ロボット</div><div class="zt">Zone 4</div></div></div></div>
+  <div class="bd grp"><div class="bn">牛舎番号5・6 <small>どちらも離乳後・群飼い → 同じ Zone 5</small></div>
+   <div class="halves"><div class="hf hz5"><div class="bn">牛舎番号5<span style="display:inline-block">（代表）</span></div><div class="bu">離乳後・群飼い</div><div class="zt">Zone 5</div><div class="shot on">📹 ここで撮影</div></div><div class="hf hz6"><div class="bn">牛舎番号6</div><div class="bu">離乳後・群飼い</div><div class="zt">Zone 5</div><div class="shot">撮影しなくてOK</div></div></div></div>
+ </div>
+ <div class="zleg"><span><i class="c1"></i>Zoneにする</span><span><i class="c0"></i>灰色 ＝ Zoneにしない</span></div>
+ <div style="font-size:19px;color:var(--muted)">Zone名は短く（例：Z1分娩房、Z3ハッチ）。個体の動画ではZone名を声で、Zoneの動画では最初にZoneカードを写す</div>
+</div>
+</div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><section class="pg-sec" id="s-o_kmail"><span class="pg-tagst">STEP 2</span><h2>センターへの連絡（実施日・頭数・糞便）</h2><p class="pg-cap">1日でまとめるときは実施日を。採材頭数が増える場合と、糞便の解析を希望する場合はその頭数も</p><div class="pg-fig" id="xo_kmail"><div class="w">
+<div class="mail"><div class="mh">✉ Zone登録のメールで、あわせて連絡すること</div><div class="mb">
+<div>📅 1日でまとめるときは、実施日<small>キット発送があるので、1週間以上先に。複数日に分けるときは、その日程。少しずつのときは、始めたい時期</small></div>
+<div>🐄 採材頭数が増える場合は、その頭数<small>下の「追加で採る牛」を確認してから</small></div>
+<div>💩 糞便の病原体解析を希望する場合は、その頭数<small>糞便用チューブを別に送ります</small></div>
+</div></div>
+<div class="add"><b class="t">追加で採る牛（獣医師の判断で）</b><ul>
+<li>大型農場で、牛舎ごとに病気の傾向の違いを感じている場合は、牛舎ごとに追加</li>
+<li>スモール導入などで、導入後〜45日齢が0〜45日齢の区分に収まらない場合は、別に採材</li>
+<li>抗菌薬で治療中の牛で原因病原体を調べたい場合（Multiplex RT-qPCR）は、<b>赤のチューブ</b>で追加（頭数に数えない）</li></ul></div>
+<p class="nt">※ 採材頭数が増える場合は、キットが送られてくる前に連絡してください</p>
+</div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><div class="pg-step" id="step3"><span class="pg-no">3</span><div><small>STEP 3</small><b>キット（コンテナ）が届く</b></div></div><section class="pg-sec" id="s-fig4"><h2>キットの中身</h2><p class="pg-cap">NPS採取用チューブ24本（色付きキャップ：緑15・橙6・赤3）と白カード5枚。0〜45・46〜90・91〜135日齢を各5頭</p><div class="pg-fig" id="xfig4"><div class="w">
+<h1>キットの中身<span style="display:inline-block;vertical-align:8px;margin-left:12px;font-size:20px;font-weight:900;color:#fff;background:#56795c;border-radius:999px;padding:0 14px;line-height:1.7">K式</span></h1>
+<div class="sub">1農場に1コンテナ。チューブには番号があらかじめ書いてあります</div>
+<h2><svg width="22" height="34" viewBox="0 0 22 34" style="vertical-align:-8px;margin:0 4px"><rect x="5" y="1" width="12" height="5" rx="1" fill="#5b9a76"/><path d="M4 6h14v19q0 7-7 7t-7-7z" fill="#fff" stroke="#5b9a76" stroke-width="2"/></svg>NPS採取用チューブ24本　<svg width="40" height="28" viewBox="0 0 40 28" style="vertical-align:-6px;margin:0 4px"><rect x="2" y="2" width="36" height="24" rx="3" fill="#fff" stroke="#5d6a64" stroke-width="2.5"/><text x="20" y="19" text-anchor="middle" font-size="11" font-weight="900" fill="#5d6a64">W03</text></svg>白カード5枚 <span class="tot">（色と日齢で分けています）</span></h2>
+<table class="tt">
+<tr><th></th><th>どんな牛</th><th>0〜45日齢</th><th>46〜90日齢</th><th>91〜135日齢</th><th>計</th></tr>
+<tr class="g"><td><span class="sw" style="background:#5b9a76"></span><b>緑</b></td><td>発症していない牛<small>採材前14日以内に抗菌薬なし</small></td><td>5</td><td>5</td><td>5</td><td>15</td></tr>
+<tr class="o"><td><span class="sw" style="background:#d39c66"></span><b>橙</b></td><td>発症した牛<small>初診で治療歴なし。緑の牛が5頭に届かない日齢で使う</small></td><td>2</td><td>2</td><td>2</td><td>6</td></tr>
+<tr class="r"><td><span class="sw" style="background:#b55a4f"></span><b>赤</b></td><td>発症して治療している牛<small>原因さがし（追加の採材）</small></td><td colspan="3" class="nb">日齢の区分なし</td><td>3</td></tr>
+<tr class="w"><td><span class="card">W</span><b>白カード</b></td><td>胸囲だけ測る牛<small>0〜45日齢で、NPSの牛が5頭に届かないときに胸囲を補う。撮影したら破棄</small></td><td>5</td><td colspan="2" class="nb" style="color:#5d6a64">—</td><td>5</td></tr>
+</table>
+<div class="rules"><div>・その日齢の牛がいなければ、使わなくてOK</div><div>・<b>白カードは、撮影したら破棄</b>（使ったカードがまざらないように）</div></div>
+
+<h2>そのほかの入っているもの</h2>
+<div class="grp" style="--gc:#56795c"><div class="gh">採材用</div><div class="gi" style="grid-template-columns:repeat(3,1fr)"><div class="it"><svg width="70" height="64" viewBox="0 0 70 64"><path d="M10 54L58 8" stroke="#987f43" stroke-width="5" stroke-linecap="round"/><ellipse cx="60" cy="7" rx="7" ry="5" transform="rotate(-45 60 7)" fill="#d9c27a" stroke="#987f43" stroke-width="2"/></svg><b>スワブ</b><small>30本（1箱）<br>失敗しても足りるよう多め</small></div><div class="it"><svg width="70" height="64" viewBox="0 0 70 64"><circle cx="26" cy="32" r="18" fill="#fbf3d2" stroke="#d39c66" stroke-width="3.5"/><circle cx="26" cy="32" r="5" fill="#d39c66"/><path d="M40 42h24v8H38" fill="#d39c66"/></svg><b>胸囲用メジャー</b></div><div class="it"><svg width="70" height="64" viewBox="0 0 70 64"><rect x="10" y="18" width="50" height="34" rx="8" fill="#e8f0e7" stroke="#56795c" stroke-width="3.5"/><path d="M26 18q9-10 18 0" fill="#fff" stroke="#56795c" stroke-width="3"/></svg><b>除菌ウェット<br>ティッシュ</b></div></div></div><div class="grp" style="--gc:#987f43"><div class="gh">環境評価用</div><div class="gi" style="grid-template-columns:repeat(5,1fr)"><div class="it"><svg width="70" height="64" viewBox="0 0 70 64"><rect x="10" y="12" width="50" height="40" rx="5" fill="#fbf3d2" stroke="#987f43" stroke-width="3.5"/><text x="35" y="42" text-anchor="middle" font-size="22" font-weight="900" fill="#6a5a2c">Z1</text></svg><b>Zoneカード</b><small>Zone名・牛房サイズ<br>撮影ポイントつき</small></div><div class="it"><svg width="70" height="64" viewBox="0 0 70 64"><circle cx="35" cy="32" r="22" fill="#fff" stroke="#987f43" stroke-width="5"/><circle cx="35" cy="32" r="9" fill="#fff" stroke="#987f43" stroke-width="3"/></svg><b>養生テープ</b><small>Zoneカードを<br>柱などに貼る</small></div><div class="it"><svg width="70" height="64" viewBox="0 0 70 64"><rect x="26" y="6" width="18" height="38" rx="4" fill="#fff" stroke="#1c2622" stroke-width="3.5"/><path d="M26 44l9 14 9-14z" fill="#1c2622"/></svg><b>油性マジック</b><small>牛房サイズを<br>カードに書く</small></div><div class="it"><svg width="70" height="64" viewBox="0 0 70 64"><rect x="10" y="14" width="38" height="38" rx="8" fill="#fbf3d2" stroke="#987f43" stroke-width="3.5"/><circle cx="29" cy="33" r="7" fill="#987f43"/><path d="M48 44h18v8H44" fill="#987f43"/><path d="M52 44v4M57 44v4M62 44v4" stroke="#fff" stroke-width="1.5"/></svg><b>牛房サイズ測定用<br>メジャー</b></div><div class="it"><svg width="70" height="64" viewBox="0 0 70 64"><rect x="12" y="8" width="46" height="50" rx="7" fill="#e6eef3" stroke="#4f7a95" stroke-width="3.5"/><rect x="19" y="15" width="32" height="20" rx="3" fill="#fff" stroke="#4f7a95" stroke-width="2"/><text x="35" y="30" text-anchor="middle" font-size="12" font-weight="900" fill="#4f7a95">CO2</text><circle cx="35" cy="46" r="5" fill="#4f7a95"/></svg><b>温湿度計<br>（CO2センサー付き）</b><small>Zoneの撮影で<br>表示を映す</small></div></div></div><div class="two"><div class="grp" style="--gc:#4f7a95"><div class="gh">保管・発送用</div><div class="gi" style="grid-template-columns:repeat(3,1fr)"><div class="it"><svg width="70" height="64" viewBox="0 0 70 64"><rect x="12" y="10" width="46" height="46" rx="6" fill="#e6eef3" stroke="#4f7a95" stroke-width="3.5"/><path d="M12 22h46" stroke="#4f7a95" stroke-width="3.5"/></svg><b>保冷袋<br>（アルミ製）</b><small>集まったチューブを<br>入れて発送</small></div><div class="it"><svg width="70" height="64" viewBox="0 0 70 64"><rect x="10" y="14" width="50" height="36" rx="6" fill="#e0f0fa" stroke="#4f7a95" stroke-width="3.5"/><path d="M35 22v20M25 32h20M28 25l14 14M42 25L28 39" stroke="#4f7a95" stroke-width="2.5"/></svg><b>保冷剤</b></div><div class="it"><svg width="70" height="64" viewBox="0 0 70 64"><rect x="12" y="8" width="46" height="50" rx="4" fill="#fff" stroke="#4f7a95" stroke-width="3.5"/><path d="M20 20h30M20 30h30M20 40h18" stroke="#9aa8a1" stroke-width="3"/><rect x="38" y="38" width="14" height="12" fill="#b55a4f"/></svg><b>発送表</b><small>保冷袋に貼って<br>冷凍便で</small></div></div></div><div class="grp" style="--gc:#5d6a64"><div class="gh">その他</div><div class="gi" style="grid-template-columns:repeat(2,1fr)"><div class="it"><svg width="70" height="64" viewBox="0 0 70 64"><rect x="14" y="8" width="42" height="52" rx="5" fill="#987f43"/><rect x="19" y="16" width="32" height="40" fill="#fff"/><rect x="26" y="4" width="18" height="9" rx="2" fill="#4a4f4c"/><path d="M24 26h22M24 34h22M24 42h16" stroke="#9aa8a1" stroke-width="2.5"/></svg><b>バインダー<br>聞き取りシート</b><small>A4・表裏（印刷済み）</small></div><div class="it"><svg width="70" height="64" viewBox="0 0 70 64"><path d="M14 14h42v36H14z" fill="#fdeceb" stroke="#b55a4f" stroke-width="3.5"/><circle cx="22" cy="21" r="3" fill="#fff" stroke="#b55a4f" stroke-width="2"/><text x="40" y="44" text-anchor="middle" font-size="17" font-weight="900" fill="#b55a4f">期限</text></svg><b>期限札</b><small>「◯月◯日まで」</small></div></div></div></div>
+<div class="cont"><svg width="96" height="70" viewBox="0 0 96 70"><rect x="6" y="18" width="84" height="46" rx="6" fill="#e8f0e7" stroke="#56795c" stroke-width="3.5"/><rect x="2" y="10" width="92" height="12" rx="4" fill="#56795c"/><path d="M36 38h24" stroke="#56795c" stroke-width="4" stroke-linecap="round"/></svg><div><b>コンテナは農場の隅に置かせてもらう</b><small>採材できるときに開けて使う。採ったチューブはスワブごと冷凍庫へ（家庭用冷凍庫でOK）</small></div></div>
+<div class="note">別に送るもの：糞便用チューブ（糞便の病原体解析を希望する農場のみ。頭数をメールで連絡）</div>
+</div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><div class="pg-step" id="step4"><span class="pg-no">4</span><div><small>STEP 4</small><b>期限までに（または実施日に）、採材・撮影</b></div></div><section class="pg-sec" id="s-o_kvideo"><h2>実践ガイド動画</h2><p class="pg-cap">はじめての方は、先に動画で実施のコツを確認。K式とのちがいは下の枠で</p><div class="pg-fig" id="xo_kvideo"><div class="w">
+<a class="yt" href="https://youtu.be/no0Gnvm21ps?si=VB3FtnRJIXhM50e8" target="_blank" rel="noopener"><div class="th"><img src="https://img.youtube.com/vi/no0Gnvm21ps/hqdefault.jpg" alt="YouTube 実践ガイド動画" loading="lazy"><div class="pl"><span>▶</span></div></div><div><b>はじめての方は、先にこの動画で実施のコツを確認</b><p>【牛臨床獣医師必見】10分でわかる農場プロファイル実践ガイド！「意外と簡単」な実施のコツを解説</p></div></a>
+<div class="dif"><b class="t">動画とK式でちがうところ</b>（保定・NPSの採り方・胸囲の測り方は同じです）<ul>
+<li>チューブに番号が印刷済みなので、<b>番号の書き込みと「採材シート」は不要</b>。胸囲とZone名は、個体の動画の中で声で記録</li>
+<li>牛舎の撮影は、Zoneごとに1本（下の「Zoneの撮影」）</li></ul></div>
+</div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><section class="pg-sec" id="s-fig5"><span class="pg-tagst">STEP 4</span><h2>牛1頭ずつ：個体の撮り方</h2><p class="pg-cap">スマホは縦・1頭1本：チューブ → 胸囲（声）→ Zone名（声）→ 耳標 → 顔 → 横 → 後ろ</p><div class="pg-fig" id="xfig5"><div class="w">
+<div class="hd"><div><h1>個体の撮り方（牛1頭ずつ）<span style="display:inline-block;vertical-align:8px;margin-left:12px;font-size:20px;font-weight:900;color:#fff;background:#56795c;border-radius:999px;padding:0 14px;line-height:1.7">K式</span></h1><div class="sub" style="margin-bottom:0">スマホを<b>縦</b>にして、1頭1本の動画（30秒前後）</div></div>
+<svg width="92" height="128" viewBox="0 0 92 128"><rect x="22" y="6" width="48" height="96" rx="9" fill="#fff" stroke="#1c2622" stroke-width="4"/><circle cx="46" cy="92" r="4" fill="#1c2622"/><rect x="30" y="20" width="32" height="60" rx="3" fill="#e6eef3"/><text x="46" y="124" text-anchor="middle" font-size="16" font-weight="900" fill="#1c2622">縦</text></svg></div>
+<div class="leg"><span><i style="background:#56795c">撮</i>カメラに写す</span><span><i style="background:#4f7a95">声</i>撮りながら声に出す</span></div>
+<div class="blk k"><div class="bh">測った牛すべて</div><div class="bb">
+ <div class="pgh">🎬 動画を撮る前に</div>
+ <div class="pre"><span class="lab">NPSを採る牛</span><div class="pc"><svg width="30" height="34" viewBox="0 0 30 34"><rect x="8" y="2" width="14" height="5" rx="1" fill="#5b9a76"/><path d="M7 7h16v18q0 7-8 7t-8-7z" fill="#fff" stroke="#5b9a76" stroke-width="2"/></svg>NPS採材</div><span class="ar">▶</span><div class="pc">胸囲を測る</div><span class="ar">▶</span><div class="pc go">動画スタート</div></div>
+ <div class="pre p2"><span class="lab">0〜45日齢・胸囲だけの牛</span><div class="pc" style="border-color:#987f43;background:#fbf3d2"><svg width="44" height="30" viewBox="0 0 44 30"><rect x="3" y="3" width="38" height="24" rx="3" fill="#fff" stroke="#5d6a64" stroke-width="2.5"/><text x="22" y="20" text-anchor="middle" font-size="12" font-weight="900" fill="#5d6a64">W03</text></svg>0〜45日齢・胸囲だけ</div><span class="ar">▶</span><div class="pc">胸囲を測る</div><span class="ar">▶</span><div class="pc go">動画スタート</div><span class="ar">▶</span><div class="pc" style="border-color:#b55a4f;color:#b55a4f">白カード破棄</div></div>
+ <div class="pgh">📹 動画の中で撮る順番</div>
+ <div class="chain"><div class="cut s"><div class="top"><span class="t" style="background:#56795c">撮</span><b style="font-size:18px;line-height:1.25">採取後チューブ<br>or 白カード</b></div><svg width="120" height="62" viewBox="0 0 120 62"><rect x="8" y="4" width="22" height="8" rx="2" fill="#5b9a76"/><path d="M6 12h26v34q0 12-13 12t-13-12z" fill="#fff" stroke="#5b9a76" stroke-width="2.5"/><rect x="9" y="22" width="20" height="12" fill="#e6eef3"/><text x="19" y="32" text-anchor="middle" font-size="10" font-weight="900" fill="#1c2622">G12</text><text x="53" y="36" text-anchor="middle" font-size="12" font-weight="700" fill="#5d6a64">または</text><rect x="76" y="18" width="40" height="26" rx="3" fill="#fff" stroke="#5d6a64" stroke-width="2.5"/><text x="96" y="36" text-anchor="middle" font-size="13" font-weight="900" fill="#5d6a64">W03</text></svg><small>番号と色を写す</small></div><div class="cut v"><div class="top"><span class="t" style="background:#4f7a95">声</span><b>胸囲</b></div><svg width="190" height="66" viewBox="0 0 190 66"><path d="M10 26h44q8 0 10 8v6q-2 6-10 6H14q-6 0-6-8z" fill="#fff" stroke="#1c2622" stroke-width="2.5"/><path d="M24 24v24" stroke="#d39c66" stroke-width="5"/><path d="M14 46v14M24 46v14M48 46v14M56 46v14" stroke="#1c2622" stroke-width="2.5"/><path d="M76 6h96q4 0 4 4v14q0 4-4 4H98l-8 7v-7h-6q-4 0-4-4V10q0-4 4-4z" fill="#e6eef3" stroke="#4f7a95" stroke-width="2"/><text x="124.0" y="22" text-anchor="middle" font-size="13" font-weight="900" fill="#4f7a95">胸囲：82cm</text></svg><small>測った数字</small></div><div class="cut v"><div class="top"><span class="t" style="background:#4f7a95">声</span><b>Zone名</b></div><svg width="190" height="66" viewBox="0 0 190 66"><rect x="6" y="22" width="40" height="30" rx="4" fill="#fbf3d2" stroke="#987f43" stroke-width="2.5"/><text x="26" y="43" text-anchor="middle" font-size="15" font-weight="900" fill="#6a5a2c">Z3</text><path d="M56 6h124q4 0 4 4v14q0 4-4 4H78l-8 7v-7h-6q-4 0-4-4V10q0-4 4-4z" fill="#e6eef3" stroke="#4f7a95" stroke-width="2"/><text x="118.0" y="22" text-anchor="middle" font-size="13" font-weight="900" fill="#4f7a95">ゾーン：Z3ハッチ</text></svg><small>いる場所の名前</small></div><div class="cut split"><div class="ea"><div class="top"><span class="t" style="background:#56795c">撮</span><b>耳標</b></div><svg width="70" height="44" viewBox="0 0 50 44"><path d="M4 30q12-28 38-24q-5 19-26 30z" fill="#fff" stroke="#1c2622" stroke-width="2.5"/><rect x="21" y="12" width="16" height="11" rx="2" fill="#f2c94c" stroke="#987f43" stroke-width="2"/></svg><small>耳標の番号を写す</small></div><div class="eb"><div class="if">耳標がなければ</div><div class="top"><span class="t" style="background:#4f7a95">声</span><b>個体名・生年月日</b></div><span class="bub">「はなこの子：3月13日生まれ」</span></div></div><div class="cut s"><div class="top"><span class="t" style="background:#56795c">撮</span><b>顔</b></div><svg width="110" height="62" viewBox="0 0 110 62"><path d="M36 8h38q6 0 6 8l-4 30q-2 12-21 12t-21-12l-4-30q0-8 6-8z" fill="#fff" stroke="#1c2622" stroke-width="2.5"/><path d="M34 12l-14-4 10 12M76 12l14-4-10 12" fill="#fff" stroke="#1c2622" stroke-width="2.5"/><circle cx="45" cy="24" r="2.5" fill="#1c2622"/><circle cx="65" cy="24" r="2.5" fill="#1c2622"/><ellipse cx="55" cy="47" rx="12" ry="7" fill="#f3e0d3" stroke="#1c2622" stroke-width="2"/><circle cx="50" cy="47" r="1.8" fill="#1c2622"/><circle cx="60" cy="47" r="1.8" fill="#1c2622"/><path d="M50 50q-1 6 1 9" stroke="#7fb2d4" stroke-width="2.5" fill="none"/></svg><small>鼻汁・眼脂・耳の傾き</small></div><div class="cut s"><div class="top"><span class="t" style="background:#56795c">撮</span><b>横から全体</b></div><svg width="110" height="62" viewBox="0 0 110 62"><path d="M18 18h52q10 0 12 10v8q-2 8-12 8H24q-8 0-8-10z" fill="#fff" stroke="#1c2622" stroke-width="2.5"/><path d="M78 22l10-12h10q6 2 6 9l-4 9q-4 4-10 2l-8-2z" fill="#fff" stroke="#1c2622" stroke-width="2.5"/><circle cx="96" cy="16" r="1.8" fill="#1c2622"/><path d="M90 11l-2-7 6 5" fill="#fff" stroke="#1c2622" stroke-width="2"/><path d="M24 44v14M34 44v14M64 44v14M74 44v14" stroke="#1c2622" stroke-width="3" stroke-linecap="round"/><path d="M16 22q-8 4-6 16" fill="none" stroke="#1c2622" stroke-width="2"/></svg><small>体格</small></div><div class="cut s"><div class="top"><span class="t" style="background:#56795c">撮</span><b>後ろから</b></div><svg width="110" height="62" viewBox="0 0 110 62"><path d="M30 8q25-6 50 0q8 16 4 30q-2 8-29 8t-29-8q-4-14 4-30z" fill="#fff" stroke="#1c2622" stroke-width="2.5"/><path d="M55 10v30" stroke="#1c2622" stroke-width="2.5"/><path d="M48 32q7 4 14 0" fill="#c9a96e" stroke="#987f43" stroke-width="2"/><path d="M36 44v14M46 46v12M64 46v12M74 44v14" stroke="#1c2622" stroke-width="2.5" stroke-linecap="round"/></svg><small>下痢便スコア</small></div></div>
+ <div class="vnote"><span class="t">声</span>発症している牛のときは、症状など詳しい内容も声で入れる</div>
+</div></div>
+<div class="fold"><div class="fh">アップロード先：「2. 個体撮影」の、牛の日齢のフォルダ</div>
+ <div class="fs"><span>0〜45日齢</span><span>46〜90日齢</span><span>91〜135日齢</span></div>
+ <div class="fn">赤の牛・白カードの牛も日齢で入れる。アップロードは後日まとめてOK（Wi-Fiなど）</div></div>
+</div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><section class="pg-sec" id="s-fig10"><span class="pg-tagst">STEP 4</span><h2>NPSの採り方</h2><p class="pg-cap">下・斜め内側へ入れ、咽頭壁で10回まわす。スワブごと立てたまま冷凍庫へ（家庭用冷凍庫でOK）</p><div class="pg-fig" id="xfig10"><div class="w">
+<h1>NPS（深部鼻咽頭スワブ）の採り方</h1>
+<div class="sub">スワブ：メンディップ 1P3005（30.3 cm。30 cm以上ないと咽頭まで届かない）</div>
+<div class="head">
+<svg viewBox="0 0 940 380" width="100%">
+ <!-- swab handle outside -->
+ <!-- head outline (facing left) -->
+ <path d="M250 225 Q236 185 270 160 L460 95 Q560 62 660 82 Q770 104 820 170 Q850 230 830 290 Q800 345 700 350 L470 320 Q320 300 268 268 Q248 250 250 225Z" fill="#fff" stroke="#1c2622" stroke-width="4"/>
+ <!-- ear -->
+ <path d="M760 110 Q820 50 880 70 Q850 110 800 140Z" fill="#fff" stroke="#1c2622" stroke-width="4"/>
+ <!-- eye -->
+ <ellipse cx="610" cy="150" rx="22" ry="13" fill="#1c2622"/>
+ <circle cx="588" cy="152" r="7" fill="#b55a4f"/>
+ <!-- nostril -->
+ <ellipse cx="262" cy="222" rx="8" ry="12" fill="#1c2622"/>
+ <!-- measurement bracket -->
+ <path d="M262 60V40M588 60V40M262 50H588" stroke="#987f43" stroke-width="3.5"/>
+ <path d="M262 50l12-7v14zM588 50l-12-7v14z" fill="#987f43"/>
+ <text x="425" y="32" text-anchor="middle" font-size="22" font-weight="900" fill="#6a5a2c">鼻の穴 〜 目頭 ＝ 入れる長さの目安</text>
+ <line x1="262" y1="62" x2="262" y2="205" stroke="#987f43" stroke-width="2" stroke-dasharray="5 5"/>
+ <line x1="588" y1="62" x2="588" y2="140" stroke="#987f43" stroke-width="2" stroke-dasharray="5 5"/>
+ <!-- dorsal (wrong) path -->
+ <path d="M270 214 Q400 150 540 178" fill="none" stroke="#b55a4f" stroke-width="5" stroke-dasharray="10 8"/>
+ <path d="M528 166l24 24M552 166l-24 24" stroke="#b55a4f" stroke-width="6" stroke-linecap="round"/>
+ <text x="20" y="120" font-size="20" font-weight="900" fill="#b55a4f">✕ 上の道（背側鼻道）</text><text x="20" y="146" font-size="17" fill="#b55a4f">短い・途中で抵抗がある</text><text x="20" y="168" font-size="17" fill="#b55a4f">→ 入れ直す</text><path d="M210 160 Q260 170 330 190" fill="none" stroke="#b55a4f" stroke-width="2"/>
+ <!-- ventral (correct) path: swab -->
+ <line x1="120" y1="218" x2="268" y2="226" stroke="#987f43" stroke-width="7" stroke-linecap="round"/>
+ <path d="M268 226 L700 262" stroke="#56795c" stroke-width="7" stroke-linecap="round"/>
+ <ellipse cx="704" cy="262" rx="14" ry="9" fill="#fff" stroke="#56795c" stroke-width="4"/>
+ <!-- pharynx wall -->
+ <path d="M722 222 Q735 262 722 302" fill="none" stroke="#4f7a95" stroke-width="6" stroke-linecap="round"/>
+ <text x="745" y="252" font-size="19" font-weight="900" fill="#4f7a95">咽頭壁</text>
+ <text x="745" y="276" font-size="17" fill="#4f7a95">当たるまで</text>
+ <text x="470" y="292" text-anchor="middle" font-size="21" font-weight="900" fill="#56795c">◎ 下の道（腹鼻道）：下・斜め内側へ</text>
+ <text x="120" y="250" font-size="17" fill="#5d6a64">スワブ</text>
+</svg>
+</div>
+<div class="grid">
+ <div class="sp"><div class="n">1</div><svg width="250" height="104" viewBox="0 0 250 104">
+ <!-- fence post -->
+ <rect x="4" y="8" width="12" height="84" rx="2" fill="#c9d3cd" stroke="#5d6a64" stroke-width="2"/>
+ <!-- slack rope -->
+ <path d="M16 40 Q60 78 104 52" fill="none" stroke="#987f43" stroke-width="3.5"/>
+ <text x="22" y="101" font-size="14" font-weight="700" fill="#6a5a2c">遊び 約50 cm</text>
+ <!-- calf neck + head (facing right) -->
+ <path d="M96 92 Q100 50 128 34 L170 26 Q196 24 210 40 Q220 54 206 62 L176 66 Q150 72 140 92Z" fill="#fff" stroke="#1c2622" stroke-width="3"/>
+ <path d="M132 34 Q122 14 108 16 Q118 28 126 38Z" fill="#fff" stroke="#1c2622" stroke-width="2.5"/>
+ <circle cx="166" cy="38" r="3.5" fill="#1c2622"/>
+ <ellipse cx="208" cy="46" rx="3" ry="4" fill="#1c2622"/>
+ <!-- halter -->
+ <path d="M150 30 L146 66 M146 52 Q126 50 104 52" fill="none" stroke="#987f43" stroke-width="3"/>
+ <!-- person's arm headlock -->
+ <path d="M100 10 Q150 0 182 22 Q196 34 186 64 Q178 80 150 80" fill="none" stroke="#4f7a95" stroke-width="13" stroke-linecap="round" opacity=".85"/>
+ <text x="160" y="101" font-size="14" font-weight="900" fill="#4f7a95">腕で抱える</text>
+</svg><b>保定する</b><small>50 cmほど遊びをもたせ、<br>腕でヘッドロック<br><em>柵にきつく固定すると折れやすい</em></small></div>
+ <div class="sp"><div class="n">2</div><svg width="120" height="76" viewBox="0 0 120 76"><rect x="8" y="28" width="104" height="22" rx="4" fill="#fbf3d2" stroke="#987f43" stroke-width="3"/><path d="M22 28v10M38 28v6M54 28v10M70 28v6M86 28v10M102 28v6" stroke="#987f43" stroke-width="2.5"/></svg><b>長さを確かめる</b><small>鼻の穴から目頭までの<br>距離をだいたい見ておく</small></div>
+ <div class="sp"><div class="n">3</div><svg width="120" height="76" viewBox="0 0 120 76"><path d="M12 20L96 56" stroke="#56795c" stroke-width="7" stroke-linecap="round"/><path d="M96 56l-18 2 8-14z" fill="#56795c"/></svg><b>下・斜め内側へ入れる</b><small>咽頭壁に当たるまで進める<br><em>短い・途中で抵抗 → 入れ直す</em></small></div>
+ <div class="sp"><div class="n">4</div><svg width="120" height="76" viewBox="0 0 120 76"><path d="M60 14a24 24 0 1 1-22 14" fill="none" stroke="#56795c" stroke-width="5"/><path d="M38 28l-4-14 14 6z" fill="#56795c"/><text x="60" y="47" text-anchor="middle" font-size="22" font-weight="900" fill="#56795c">10</text></svg><b>10回まわして、10数える</b><small>そのあと素早く抜く</small></div>
+ <div class="sp"><div class="n">5</div><svg width="120" height="76" viewBox="0 0 120 76"><rect x="46" y="6" width="28" height="8" rx="2" fill="#5b9a76"/><path d="M44 14h32v44q0 12-16 12t-16-12z" fill="#fff" stroke="#5b9a76" stroke-width="3"/><path d="M60 62V26l14-16" fill="none" stroke="#987f43" stroke-width="4" stroke-linecap="round"/></svg><b>チューブの中で折る</b><small>底から少し浮かせて、<br>チューブの壁で柄を折る→蓋</small></div>
+ <div class="sp"><div class="n">6</div><svg width="120" height="76" viewBox="0 0 120 76"><rect x="24" y="16" width="72" height="54" rx="6" fill="#e6eef3" stroke="#4f7a95" stroke-width="3"/><path d="M48 28h10v30q0 6-5 6t-5-6z" fill="#fff" stroke="#5b9a76" stroke-width="2.5"/><path d="M64 28h10v30q0 6-5 6t-5-6z" fill="#fff" stroke="#d39c66" stroke-width="2.5"/></svg><b>立てて保冷袋へ</b><small>胸囲を測る → 手袋・手を<br>除菌ウェットティッシュで拭く</small></div>
+</div>
+<div class="after"><div class="af k"><b>K式</b>：チューブに番号があるので書き込み不要。帰ったら<b>スワブごと、立てたまま冷凍庫</b>へ（家庭用冷凍庫でOK）</div></div>
+</div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><section class="pg-sec" id="s-fig8"><span class="pg-tagst">STEP 4</span><h2>Zoneの撮影</h2><p class="pg-cap">時間のあるときに。スマホは横・1Zone 1本・止めずに：カード → Zone全体（消毒槽、水槽・水桶に寄る）→ ＋α</p><div class="pg-fig" id="xfig8"><div class="w">
+<div class="hd"><div><h1>Zoneの撮影<span style="display:inline-block;vertical-align:8px;margin-left:12px;font-size:20px;font-weight:900;color:#fff;background:#56795c;border-radius:999px;padding:0 14px;line-height:1.7">K式</span></h1><div class="sub" style="margin-bottom:0">時間のあるときに。<b>1Zoneで1本</b>、途中で止めずに撮る</div></div>
+<svg width="130" height="92" viewBox="0 0 130 92"><rect x="8" y="14" width="114" height="64" rx="12" fill="#fff" stroke="#1c2622" stroke-width="4"/><circle cx="110" cy="46" r="4" fill="#1c2622"/><rect x="18" y="22" width="80" height="48" rx="3" fill="#fbf3d2"/><text x="58" y="54" text-anchor="middle" font-size="22" font-weight="900" fill="#6a5a2c">横</text></svg></div>
+<div style="height:12px"></div>
+<div class="grp prep"><div class="gh">準備<small>撮影の直前でなくてOK</small></div><div class="gb">
+ <div class="st"><div class="n">1</div><div><b>牛房を測る</b><small>Zoneの代表的な牛房 1〜2か所でOK</small></div></div>
+ <div class="st" style="margin-bottom:0"><div class="n">2</div><div><b>Zoneカードに縦・横の長さを書いて、柱などに貼る</b><small>油性マジックと養生テープはキットに入っています</small></div></div>
+</div></div>
+<div class="grp shoot"><div class="gh">撮影<small>スマホは横。録画を始めたら、最後まで止めない</small></div><div class="gb">
+ <div class="ex"><div class="et"><span>例1</span>哺乳牛Zone（ハッチ）。哺乳具・流し場が別の建物</div>
+  <div class="tl"><div class="rec"><i></i>録画</div>
+   <div class="sg c">1 カード<small>牛房サイズ</small></div><div class="ar">▶</div>
+   <div class="sg z">2 Zone全体<small>移動しながら、すべての牛</small><em>途中で寄る：消毒槽、水槽・水桶</em></div><div class="ar">▶</div>
+   <div class="sg walk">止めずに<br>歩いて移動</div><div class="ar">▶</div>
+   <div class="sg a">3 哺乳具・流し場</div>
+   <div class="stop"><i></i>停止</div></div></div>
+ <div class="ex"><div class="et"><span>例2</span>ロボットZone</div>
+  <div class="tl"><div class="rec"><i></i>録画</div>
+   <div class="sg c">1 カード<small>牛房サイズ</small></div><div class="ar">▶</div>
+   <div class="sg z">2 Zone全体<small>移動しながら、すべての牛</small><em>途中で寄る：消毒槽、水槽・水桶</em></div><div class="ar">▶</div>
+   <div class="sg a">3 ロボットのライン</div>
+   <div class="stop"><i></i>停止</div></div></div>
+ <div class="ex"><div class="et"><span>例3</span>母牛Zone・離乳後のZone</div>
+  <div class="tl"><div class="rec"><i></i>録画</div>
+   <div class="sg c">1 カード<small>牛房サイズ</small></div><div class="ar">▶</div>
+   <div class="sg z">2 Zone全体<small>移動しながら、すべての牛</small><em>途中で寄る：消毒槽、水槽・水桶</em></div>
+   <div class="stop"><i></i>停止</div></div></div>
+ <div class="note">共有クラウドの「3. Zone」フォルダへ<small>撮影後すぐでなくてOK。Wi-Fiなど通信が安定した場所で、後日まとめてアップロード</small></div>
+</div></div>
+</div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><section class="pg-sec" id="s-fig9"><span class="pg-tagst">STEP 4</span><h2>Zoneカードの例</h2><p class="pg-cap">牛房サイズを書いて、撮るところを番号順に</p><div class="pg-fig" id="xfig9"><div class="w"><div class="card">
+ <div class="top"><div class="zn">Z3　ハッチ</div><div class="rt"><b>Zoneカード（K式）</b><br>スマホは<b>横</b>・1Zone 1本<br><b>止めずに</b>続けて撮る</div></div>
+ <div class="sz"><div class="h">牛房サイズ<small>代表1〜2か所を測って、マジックで書く</small></div>
+  <div class="pen"><span class="l">牛房A</span>縦<span class="ln"></span>m　×　横<span class="ln"></span>m</div>
+  <div class="pen"><span class="l">牛房B</span>縦<span class="ln"></span>m　×　横<span class="ln"></span>m</div></div>
+ <div class="pts"><div class="h">撮るところ（番号の順に）</div>
+  <div class="pt"><div class="no">1</div><svg width="58" height="56" viewBox="0 0 58 56"><rect x="8" y="10" width="40" height="36" rx="5" fill="#fbf3d2" stroke="#987f43" stroke-width="3"/><path d="M15 22h26M15 31h18" stroke="#987f43" stroke-width="3"/></svg><div><b>このカード</b><small>牛房サイズが読めるように</small></div></div>
+  <div class="pt big"><div class="no">2</div><svg width="64" height="56" viewBox="0 0 64 56"><path d="M6 38q26-30 52 0" fill="none" stroke="#1c2622" stroke-width="3.5"/><path d="M6 38l-1-11M6 38l12-2M58 38l1-11M58 38l-12-2" stroke="#1c2622" stroke-width="3.5" stroke-linecap="round"/><circle cx="24" cy="46" r="4" fill="#987f43"/><circle cx="34" cy="48" r="4" fill="#987f43"/><circle cx="44" cy="46" r="4" fill="#987f43"/></svg><div><b>Zone全体</b><small>Zoneの中を移動しながら、すべての牛が映るように</small>
+   <div class="yrow"><span class="yo">途中で寄る</span><span class="yi">消毒槽</span><span class="yi">水槽・水桶</span></div></div></div>
+  <div class="pt" style="border-style:dashed;border-color:var(--zone)"><div class="no">3</div><svg width="58" height="56" viewBox="0 0 58 56"><path d="M18 22h16v26q0 4-4 4h-8q-4 0-4-4z" fill="#fff" stroke="#1c2622" stroke-width="3"/><path d="M20 22q6-14 12 0" fill="#e6c9a8" stroke="#1c2622" stroke-width="3"/></svg>
+   <div><b>＋α　このZoneにあれば</b>
+   <div class="pg">
+    <div><span class="cd">哺乳牛Zone</span><b class="pb">哺乳具・流し場</b><small>別の建物なら、止めずに歩いて移動して撮る</small></div>
+    <div><span class="cd">ロボットZone</span><b class="pb">哺乳ロボットのライン</b></div>
+   </div></div></div></div>
+ </div>
+</div></div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><section class="pg-sec" id="s-o_kfarm"><span class="pg-tagst">STEP 4</span><h2>従業員動線と温湿度計</h2><p class="pg-cap">Zoneの撮影と同じ日でOK。従業員動線を1本、温湿度計（CO2センサー付き）の表示も映す</p><div class="pg-fig" id="xo_kfarm"><div class="w">
+<div class="two">
+<div class="c" style="--c:#987f43"><h3>🚶 従業員動線（1本）</h3><div class="b">ふだんの作業の順に、Zoneの間を歩いて撮る（スマホは横・止めずに）
+<ul><li>どこから入って、どの順に回るか（母牛 → 子牛 など）</li><li>途中の長靴の履き替え・消毒槽・手洗い場</li></ul><small>「3. Zone」フォルダへ。Zoneの撮影と同じ日でOK</small></div></div>
+<div class="c" style="--c:#4f7a95"><h3>🌡 温湿度計（CO2センサー付き）</h3><div class="b">キットに入っています
+<ul><li>子牛のいるZoneに置き、Zoneの撮影のときに<b>表示（温度・湿度・CO2）を映す</b></li><li>使い終わったら、コンテナに戻す</li></ul><small>換気や寒暖差の評価に使います</small></div></div>
+</div>
+</div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><section class="pg-sec" id="s-fig7"><span class="pg-tagst">STEP 4</span><h2>農場の聞き取り</h2><p class="pg-cap">時間のあるときに。紙に手書きして写真、またはPDFに直接入力。どちらでもOK</p><div class="pg-fig" id="xfig7"><div class="w">
+<div style="display:flex;justify-content:space-between;align-items:center"><div><h1>農場の聞き取り<span style="display:inline-block;vertical-align:8px;margin-left:12px;font-size:20px;font-weight:900;color:#fff;background:#56795c;border-radius:999px;padding:0 14px;line-height:1.7">K式</span></h1>
+<div class="sub">聞き取りシート（A4・表裏）。いつでもOK、Zoneの撮影とは別に</div></div>
+<svg width="110" height="130" viewBox="0 0 110 130"><rect x="14" y="14" width="82" height="110" rx="8" fill="#987f43"/><rect x="22" y="26" width="66" height="90" fill="#fff"/><rect x="38" y="6" width="34" height="18" rx="4" fill="#4a4f4c"/><path d="M30 46h50M30 62h50M30 78h50M30 94h34" stroke="#9aa8a1" stroke-width="4"/></svg></div>
+<div class="two">
+ <div class="way"><div class="wh">A　紙に手書き</div><div class="wb">
+  <div class="st"><i>1</i><div>キットのバインダーと<br>シートで、聞きながら記入</div></div>
+  <div class="st"><i>2</i><div>表と裏をスマホで撮る<br><small style="color:var(--muted)">字が読めるように</small></div></div></div></div>
+ <div class="way"><div class="wh">B　PDFに直接入力</div><div class="wb">
+  <div class="st"><i>1</i><div>「4. 聞き取りシート」にある<br>PDFを開く</div></div>
+  <div class="st"><i>2</i><div>PDFに入力して保存</div></div></div></div>
+</div>
+<div class="dn">▼　どちらでもOK　▼</div>
+<div class="up">共有クラウドの「4. 聞き取りシート」フォルダへ<small>撮影後すぐでなくてOK。Wi-Fiなど通信が安定した場所で、後日まとめてアップロード</small></div>
+</div></div><div class="pg-fig" id="xo_sheetlink"><div class="w"><a class="dl" href="docs/農場聞き取りシート_260626版.pdf" target="_blank" rel="noopener">📄 農場聞き取りシートを開く（PDF）</a></div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><div class="pg-step" id="step5"><span class="pg-no">5</span><div><small>STEP 5</small><b>終わりにする（先生が判断）</b></div></div><section class="pg-sec" id="s-fig11"><h2>なぜ、この頭数なの？</h2><p class="pg-cap">目安の数が集まったら、または期限が来たら終わり。NPS（緑・橙）は目標15頭（各日齢5頭）→ 目安8頭以上 → 最低5頭</p><div class="pg-fig" id="xfig11"><div class="w">
+<h1>なぜ、この頭数なの？<span style="display:inline-block;vertical-align:8px;margin-left:12px;font-size:20px;font-weight:900;color:#fff;background:#56795c;border-radius:999px;padding:0 14px;line-height:1.7">K式</span></h1>
+<div class="sub" style="margin-bottom:10px">3つの時期に分けて、各時期5頭ずつ。時期によって、知りたいことが違うからです</div>
+<div class="bar">
+ <div class="seg s1"><div class="h">0〜45日齢<small>スタートの時期</small></div><div class="b"><b class="q">初乳・哺乳はうまくいっている？ 母牛の栄養は？</b>生まれてからの体格が、その後の病気への強さの土台（基礎体力）になる
+  <div class="ch2"><div class="c1"><b>胸囲充足率（HGR）</b>が基礎体力の指標</div><div class="a2">▼</div><div class="c2"><b>NPS 5頭＋胸囲</b><small>緑5（足りなければ橙で）。NPSの牛が5頭に届かないときは、白カードで胸囲だけ補う</small></div></div></div></div>
+ <div class="seg s2"><div class="h">46〜90日齢<small>鼻咽頭の乱れが見えやすい時期</small></div><div class="b"><b class="q">自分の免疫で、病原体に抵抗できている？</b>BRDCは主に日和見感染。鼻咽頭の細菌叢が乱れ（ディスバイオーシス）、病気を起こす微生物が優勢になることで始まる。この乱れを健常牛鼻咽頭スワブスクリーニングで評価する
+  <div class="ch2"><div class="c1">スワブ中の<b>病原微生物の保有率</b>が、BRDCリスクにつながる</div><div class="a2">▼</div><div class="c2"><b>NPS 5頭＋胸囲</b><small>緑5（足りなければ橙で）</small></div></div></div></div>
+ <div class="seg s3"><div class="h">91〜135日齢<small>群編成・離乳などのあと</small></div><div class="b"><b class="q">群編成・離乳などのストレスに、耐えられていた？</b>ストレスがかかる時期を越えたあとの鼻咽頭と発育で確かめる
+  <div class="ch2"><div class="c1">ストレスの影響は、<b>鼻咽頭と発育</b>にあらわれる</div><div class="a2">▼</div><div class="c2"><b>NPS 5頭＋胸囲</b><small>緑5（足りなければ橙で）</small></div></div></div></div>
+</div>
+<div class="goal"><div class="gl">NPSの頭数<br><span style="font-size:15px;font-weight:400;color:var(--muted)">緑・橙の合計</span></div>
+ <div class="steps"><div class="st a">目標<b>15頭</b><span style="display:block;font-size:14px;font-weight:400">各日齢5頭</span></div><div class="arw">▶</div><div class="st b">届かなければ 目安<b>8頭以上</b></div><div class="arw">▶</div><div class="st c">どうしても<br>むずかしければ<b>5頭</b></div><div class="arw">▶</div><div class="st d"><b>それでも届かないとき</b>期限が来たら、集まった分で<br>発送OK（メールで一言）</div></div></div>
+<div class="eq">
+ <div class="ei e1"><b>病原体の量（曝露圧）</b>健常牛鼻咽頭スワブスクリーニング（NPS）</div><div class="op">＋</div>
+ <div class="ei e2"><b>基礎体力・発育：胸囲充足率（HGR）</b>その日齢の標準に対する胸囲の割合。0〜45日齢の値を基礎体力として読む</div><div class="op">＝</div>
+ <div class="ei e3"><b>農場プロファイルレポート</b>聞き取り・動画・気象とあわせて、農場のリスクを読み解きます</div>
+</div>
+<h2 class="exh">採材の例</h2>
+<div class="ex"><div class="exr head"><div></div><div>0〜45日齢</div><div>46〜90日齢</div><div>91〜135日齢</div><div>結果</div></div><div class="exr"><div class="pl"><span class="pk">A</span><b>ふつうの農場</b><small>各日齢に牛がいる（1日でまとめても）</small></div><div class="ec"><div class="ic"><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg></div><div class="cp">緑5</div></div><div class="ec"><div class="ic"><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg></div><div class="cp">緑5</div></div><div class="ec"><div class="ic"><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg></div><div class="cp">緑5</div></div><div class="rs ok"><div class="ln"><b>NPS 15頭</b><span class="bok">目標クリア</span></div><div class="ln"><b>胸囲（0〜45日齢）5頭</b><span class="bok">クリア</span></div><div class="act">→ 発送</div></div></div><div class="exr"><div class="pl"><span class="pk">B</span><b>子牛が少ない農場</b><small>期限が来ても目安に届かない</small></div><div class="ec"><div class="ic"><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="24" height="18" viewBox="0 0 24 18"><rect x="1.5" y="1.5" width="21" height="15" rx="2" fill="#fff" stroke="#5d6a64" stroke-width="2"/><text x="12" y="12.5" text-anchor="middle" font-size="8" font-weight="900" fill="#5d6a64">W</text></svg></div><div class="cp">緑1＋白1</div></div><div class="ec"><div class="ic"><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg></div><div class="cp">緑4</div></div><div class="ec"><div class="ic"><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg></div><div class="cp">緑1</div></div><div class="rs mid"><div class="ln"><b>NPS 6頭</b><span class="bmid">最低5頭クリア</span></div><div class="ln" style="font-size:13px;color:var(--muted)">目安8頭には届かない</div><div class="ln"><b>胸囲（0〜45日齢）2頭</b><span class="bmid">いる牛だけOK</span></div><div class="act">→ 期限が来たら<br>6頭で発送OK</div></div></div><div class="exr"><div class="pl"><span class="pk">C</span><b>発症が多い農場</b><small>発症していない牛が少ない日齢がある</small></div><div class="ec"><div class="ic"><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#d39c66"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#d39c66" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#d39c66"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#d39c66" opacity="0.85"/></svg></div><div class="cp">緑3＋橙2</div></div><div class="ec"><div class="ic"><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#d39c66"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#d39c66" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#d39c66"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#d39c66" opacity="0.85"/></svg></div><div class="cp">緑3＋橙2</div><div class="redc"><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#b55a4f"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#b55a4f" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#b55a4f"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#b55a4f" opacity="0.85"/></svg><span>赤2（治療中の牛）</span></div></div><div class="ec"><div class="ic"><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg></div><div class="cp">緑5</div></div><div class="rs ok"><div class="ln"><b>NPS 15頭</b><span class="bok">目標クリア</span></div><div class="ln"><b>胸囲（0〜45日齢）5頭</b><span class="bok">クリア</span></div><div class="ln" style="color:#b55a4f;font-size:14px">赤2本は頭数に数えない</div><div class="act">→ 発送</div></div></div><div class="lg2"><b style="color:#1c2622;margin-right:4px">NPSチューブ：</b><svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#5b9a76"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#5b9a76" opacity="0.85"/></svg>緑　<svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#d39c66"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#d39c66" opacity="0.85"/></svg>橙　<svg width="14" height="30" viewBox="0 0 14 30"><rect x="3" y="0" width="8" height="4" rx="1" fill="#b55a4f"/><path d="M2 4h10v18q0 6-5 6t-5-6z" fill="#b55a4f" opacity="0.85"/></svg>赤　<b style="color:#1c2622;margin:0 4px 0 10px">胸囲だけ：</b><svg width="24" height="18" viewBox="0 0 24 18"><rect x="1.5" y="1.5" width="21" height="15" rx="2" fill="#fff" stroke="#5d6a64" stroke-width="2"/><text x="12" y="12.5" text-anchor="middle" font-size="8" font-weight="900" fill="#5d6a64">W</text></svg>白カード</div></div>
+</div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><div class="pg-step" id="step6"><span class="pg-no">6</span><div><small>STEP 6</small><b>冷凍便で発送とアップロード</b></div></div><section class="pg-sec" id="s-fig12"><h2>検体の保存と発送</h2><p class="pg-cap">採材したらスワブごと冷凍（家庭用冷凍庫でOK）→ ある程度集まったら保冷袋（アルミ製）へ → 発送表を貼って冷凍便</p><div class="pg-fig" id="xfig12"><div class="w">
+<h1>検体の保存と発送</h1>
+<div class="sub">採材から発送まで、凍ったままにするのがポイント</div>
+<div class="flow">
+ <div class="sp"><div class="n">1</div><span class="when">採材したら</span>
+  <svg width="150" height="96" viewBox="0 0 150 96"><rect x="30" y="6" width="90" height="86" rx="8" fill="#eef4f8" stroke="#4f7a95" stroke-width="3.5"/><path d="M30 34h90" stroke="#4f7a95" stroke-width="3"/><rect x="104" y="14" width="6" height="14" rx="2" fill="#4f7a95"/><rect x="104" y="42" width="6" height="22" rx="2" fill="#4f7a95"/><path d="M54 48h10v32q0 6-5 6t-5-6z" fill="#fff" stroke="#5b9a76" stroke-width="2.5"/><rect x="53" y="44" width="12" height="6" rx="1.5" fill="#5b9a76"/><path d="M74 48h10v32q0 6-5 6t-5-6z" fill="#fff" stroke="#d39c66" stroke-width="2.5"/><rect x="73" y="44" width="12" height="6" rx="1.5" fill="#d39c66"/><path d="M59 54v22M79 54v22" stroke="#987f43" stroke-width="2"/><text x="64" y="26" text-anchor="middle" font-size="15" font-weight="900" fill="#4f7a95">❄ 冷凍庫</text></svg>
+  <b>スワブごと冷凍保存</b><small>チューブの中で折ったスワブは<br>入れたまま。<em>立てたまま</em>冷凍庫へ</small><span class="ok">家庭用冷凍庫でOK</span></div>
+ <div class="arw">▶</div>
+ <div class="sp"><div class="n">2</div><span class="when">ある程度集まったら</span>
+  <svg width="150" height="96" viewBox="0 0 150 96"><path d="M26 22h98v62q0 6-6 6H32q-6 0-6-6z" fill="#e3e7ea" stroke="#7a8a94" stroke-width="3.5"/><path d="M26 22l8-12h82l8 12" fill="#f1f3f5" stroke="#7a8a94" stroke-width="3"/><path d="M40 34l10 44M70 34l6 44M104 34l-8 44" stroke="#fff" stroke-width="3" opacity=".8"/><path d="M58 40h10v30q0 6-5 6t-5-6z" fill="#fff" stroke="#5b9a76" stroke-width="2.5"/><path d="M80 40h10v30q0 6-5 6t-5-6z" fill="#fff" stroke="#d39c66" stroke-width="2.5"/></svg>
+  <b>同梱の保冷袋<br>（アルミ製）に入れる</b><small>凍ったチューブを<br>立てたまま袋へ</small></div>
+ <div class="arw">▶</div>
+ <div class="sp"><div class="n">3</div><span class="when">発送</span>
+  <svg width="150" height="96" viewBox="0 0 150 96"><text x="75" y="18" text-anchor="middle" font-size="16" font-weight="900" fill="#4f7a95">❄ 冷凍便 ❄</text><path d="M22 28h106v62H22z" fill="#e3e7ea" stroke="#7a8a94" stroke-width="3.5"/><rect x="46" y="40" width="58" height="40" rx="3" fill="#fff" stroke="#b55a4f" stroke-width="3"/><path d="M54 50h42M54 59h42M54 68h26" stroke="#9aa8a1" stroke-width="2.5"/><rect x="84" y="64" width="14" height="10" fill="#b55a4f"/></svg>
+  <b>同梱の発送表を貼り付けて、<br>冷凍便で発送</b><small>保冷袋に発送表を貼るだけ<br>（宛先・品名は記入済み）</small></div>
+</div>
+<div class="mail"><svg width="40" height="30" viewBox="0 0 40 30"><rect x="2" y="2" width="36" height="26" rx="3" fill="#fff" stroke="#56795c" stroke-width="3"/><path d="M2 4l18 13L38 4" fill="none" stroke="#56795c" stroke-width="3"/></svg><div><b>発送したら、センターにメールで一言</b><br>動画・聞き取りシートのアップロードは、後日まとめてでもOK</div></div>
+</div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><section class="pg-sec" id="s-fig6"><span class="pg-tagst">STEP 6</span><h2>共有フォルダとアップロード</h2><p class="pg-cap">アップロードは後日まとめてOK。発送したらセンターにメール。個体の動画は牛の日齢のフォルダへ</p><div class="pg-fig" id="xfig6"><div class="w">
+<h1>共有フォルダの中身<span style="display:inline-block;vertical-align:8px;margin-left:12px;font-size:20px;font-weight:900;color:#fff;background:#56795c;border-radius:999px;padding:0 14px;line-height:1.7">K式</span></h1>
+<div class="sub">アップロードは撮影後すぐでなくてOK。Wi-Fiなど通信が安定した場所で、後日まとめて</div>
+<div class="root"><svg width="44" height="36" viewBox="0 0 44 36"><path d="M2 6q0-4 4-4h10l4 5h20q4 0 4 4v19q0 4-4 4H6q-4 0-4-4z" fill="#fff"/></svg>農場名</div>
+<div class="tree">
+ <div class="r cen"><div class="no">1.</div><div><div class="nm">農場配置ファイル</div><div class="ds">センターが作った配置図。先生がZoneを修正・登録する</div></div><span class="tg">センター→先生</span></div>
+ <div class="r me"><div class="no">2.</div><div><div class="nm">個体撮影</div><div class="ds">牛1頭ずつの動画（スマホは縦。白カードの牛も）。牛の日齢のフォルダへ</div>
+  <div class="sub3"><span>0〜45日齢</span><span>46〜90日齢</span><span>91〜135日齢</span></div></div><span class="tg">先生が入れる</span></div>
+ <div class="r z"><div class="no">3.</div><div><div class="nm">Zone</div><div class="ds">Zoneの動画（スマホは横）。Zoneごとに1本</div></div><span class="tg">先生が入れる</span></div>
+ <div class="r me" style="border-color:#555"><div class="no" style="color:#555">4.</div><div><div class="nm">聞き取りシート</div><div class="ds">シートの写真（表・裏）か、入力したPDF（空のPDFもここに）</div></div><span class="tg" style="background:#555">先生が入れる</span></div>
+ <div class="r cen"><div class="no">5.</div><div><div class="nm">センターフィードバック</div><div class="ds">センターからのプロファイル結果など</div></div><span class="tg">センターが入れる</span></div>
+</div>
+</div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><div class="pg-step" id="step7"><span class="pg-no">7</span><div><small>STEP 7</small><b>結果レポートが返ってくる</b></div></div><section class="pg-sec" id="s-g5"><h2>プロファイル結果</h2><p class="pg-cap">１か月以内に返送。獣医師向けの「SeF生データ」と、農家さん向けの「SeFレポート」</p><div class="pg-fig" id="xg5"><div class="w"><div class="sec"><div class="sh">プロファイル結果</div>
 <div class="tl"><span class="b">発送・アップロード</span><svg width="40" height="20"><path d="M2 10h28" stroke="#efb486" stroke-width="4"/><path d="M28 2l10 8-10 8z" fill="#efb486"/></svg><span class="b big">１か月以内に返送</span></div>
 <div class="cards">
  <div class="cd p"><div class="ch">SeF生データ</div><span class="who">獣医師向け</span>
@@ -643,7 +1642,7 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:"Noto Sans JP"
   <div style="text-align:right;padding-right:44px;height:20px"><svg width="20" height="20"><path d="M10 0v12" stroke="#4f7a95" stroke-width="4"/><path d="M2 10h16l-8 10z" fill="#4f7a95"/></svg></div>
   <div class="addon" style="margin-top:2px">＋ <span>Add-on解析</span> で Act を支援</div>
  </div>
-</div></div></div></div><div class="pg-fig" id="xo_report"><div class="w"><a class="dl" href="docs/プロファイル診断レポート_例.pdf" target="_blank" rel="noopener">📄 SeFレポート（農家さん向け）の例を開く（PDF）</a><a class="dl" href="psp.html" style="margin-left:10px;background:#1b5159">📖 農場プロファイルの読み方（曝露圧と感染症レジリエンス）</a></div></div><a class="pg-back" href="#s-apply">▲ 上にもどる</a></section><section class="pg-sec" id="s-addon"><h2>追加解析（Add-on）</h2><p class="pg-cap">SeFレポートで問題が見えたところだけを深く調べ、対策（Act）とその効果の確認まで支援します。申込みはメールでセンターへ</p><div class="pg-fig" id="xg6"><div class="w"><div class="sec"><div class="sh">Add-on解析で「Act」まで</div>
+</div></div></div></div><div class="pg-fig" id="xo_report"><div class="w"><a class="dl" href="docs/プロファイル診断レポート_例.pdf" target="_blank" rel="noopener">📄 SeFレポート（農家さん向け）の例を開く（PDF）</a><a class="dl" href="psp.html" style="margin-left:10px;background:#1b5159">📖 農場プロファイルの読み方（曝露圧と感染症レジリエンス）</a></div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><section class="pg-sec" id="s-g6"><span class="pg-tagst">STEP 7</span><h2>Add-on解析で「Act」まで</h2><p class="pg-cap">問題が見えたところだけを深く調べ、対策につなげて、効果まで確かめる</p><div class="pg-fig" id="xg6"><div class="w"><div class="sec"><div class="sh">Add-on解析で「Act」まで</div>
 <div class="lead">問題が見えたところだけを<b>深く調べ</b>、対策につなげて、<b>効果まで確かめる</b></div>
 <div class="mcyc"><div style="--c:#cf7c4e">📊 <b>農場プロファイル</b><small>農場全体を広く見る</small></div><i>▼</i><div style="--c:#b4944f;background:#fdf5dc">🔍 <b>Check！</b><small>SeFレポートで問題発見</small></div><i>▼</i><div style="--c:#4f7a95;background:#e6eef3">🔬 <b>Add-on解析</b><small>原因を深く調べる</small></div><i>▼</i><div style="--c:#4e8a5c;background:#eaf5eb">🛠️ <b>Act</b><small>対策を決めて実行</small></div><i>▼</i><div style="--c:#7d67a2">🔁 <b>Re-profile</b><small>対策した段階を測り直す</small></div><i class="up">↺ 農場プロファイルにもどって、くり返す</i></div><svg class="dcyc" viewBox="0 0 944 560" width="944" style="display:block;margin:0 auto">
  <defs><marker id="ar" markerWidth="10" markerHeight="10" refX="6" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#efb486"/></marker></defs>
@@ -671,7 +1670,7 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:"Noto Sans JP"
  <g transform="translate(200,270)"><rect x="-110" y="-62" width="220" height="116" rx="16" fill="#fff" stroke="#7d67a2" stroke-width="4"/>
   <text y="-22" text-anchor="middle" font-size="30">🔁</text><text y="16" text-anchor="middle" font-size="23" font-weight="900" fill="#7d67a2">Re-profile</text><text y="40" text-anchor="middle" font-size="15" font-weight="700" fill="#5d6a64">対策した段階を測り直す</text></g>
 </svg>
-</div></div></div><div class="pg-fig" id="xg7"><div class="w"><div class="sec"><div class="sh">Add-on解析　お悩み別メニュー</div>
+</div></div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><section class="pg-sec" id="s-g7"><span class="pg-tagst">STEP 7</span><h2>Add-on解析　お悩み別メニュー</h2><p class="pg-cap">SeFレポートの提案を見て、センターへメールでご相談ください</p><div class="pg-fig" id="xg7"><div class="w"><div class="sec"><div class="sh">Add-on解析　お悩み別メニュー</div>
 <div class="grid">
  <div class="t" style="--c:#ad7556;--b:#fbeee6"><div class="th"><span>🐄</span>母牛の栄養・代謝</div>
   <div class="q">こんなとき<b>分娩前後の母牛の<br>状態が気になる</b></div><div class="dn">▼</div><div class="a">母牛の血液検査<small>代謝プロファイル（MPT）</small></div></div>
@@ -688,10 +1687,47 @@ body{margin:0;background:var(--page);color:var(--ink);font-family:"Noto Sans JP"
   <div class="s">SeFレポートの提案を見て<br>センターへ<b>メール</b>でご相談ください<br>→ 必要なキットをお送りします</div></div>
 </div>
 <div style="text-align:center;font-size:16px;font-weight:700;color:#5d6a64;padding:0 0 12px">頭数・方法など、くわしくはセンターへお問い合わせください</div>
-</div></div></div><a class="pg-back" href="#s-apply">▲ 上にもどる</a></section><section class="pg-sec" id="s-open"><div class="pg-fig" id="xo_open"><div class="w"><details><summary>データのオープン化（オープンサイエンス）について</summary><div class="b">
+</div></div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><div class="pg-step pg-band" id="detail"><span class="pg-no">📖</span><div><b>詳細SOP（困ったときに）</b></div></div><section class="pg-sec" id="s-detail"><div class="pg-fig" id="xo_kdetail"><div class="w">
+<details><summary>事前準備</summary><div class="b"><ul>
+<li><b>Googleアカウントの取得</b>：個人で所有されているものでも問題ありません。動画などはセンター側の共有フォルダに保存されるので、アカウント所有者のDriveを圧迫しません</li>
+<li><b>「農場聞き取りシート」</b>への記入はいつでもOK。キットのバインダーのシートに手書きしてスマホで写真（表・裏）、または共有フォルダのPDFに直接入力。「4. 聞き取りシート」フォルダへ</li></ul></div></details>
+<details><summary>実施申請</summary><div class="b"><ul>
+<li><b>Google Map情報</b>（共有リンク、Plus Code、緯度・経度のどれか1つ）を用意し、申請フォームから申請（方式は「K式」）</li>
+<li>数日以内に、センターから共有フォルダのアドレスがメールで届く</li></ul></div></details>
+<details><summary>配置図の修正・Zone登録・進め方の連絡</summary><div class="b"><ul>
+<li>「1. 農場配置ファイル」の配置図で、センターがGoogle Mapの航空写真から番号をふった牛舎の<b>番号を修正</b>し、表に<b>牛舎の詳細</b>を書く</li>
+<li><b>Zoneを登録</b>：分娩60日前からの母牛と、135日齢までの子牛がいる場所。牛の段階・収容方法・空間と換気・飼料と哺乳の4つが同じ場所を1つのZoneにする</li>
+<li>Zone登録のメールで、あわせて連絡：<b>1日でまとめるときは実施日</b>（キット発送があるので1週間以上先に。複数日に分けるときはその日程）、<b>採材頭数が増える場合はその頭数</b>、<b>糞便の病原体解析を希望する場合はその頭数</b></li></ul></div></details>
+<details><summary>キットが届く</summary><div class="b"><ul>
+<li>1農場に1コンテナ。少しずつのときは期限札（「◯月◯日まで」、約1か月）つきで届き、農場の隅に置かせてもらう。1日でまとめるときは実施3日前までに届く</li>
+<li>中身：NPS採取用チューブ24本（緑15・橙6・赤3。番号入り）、白カード5枚、スワブ30本、胸囲用メジャー、除菌ウェットティッシュ、Zoneカード、養生テープ、油性マジック、牛房サイズ測定用メジャー、CO2センサー付き温湿度計、保冷袋（アルミ製）、保冷剤、発送表、バインダーと聞き取りシート。糞便用チューブは希望した農場にだけ別に送る</li></ul></div></details>
+<details><summary>採材する牛の条件と頭数</summary><div class="b"><ul>
+<li><b>0〜45日齢・46〜90日齢・91〜135日齢</b>の3群について、<b>各群5頭ずつ（計15頭）</b>。5頭いなければ、その群は全頭</li>
+<li><b>緑</b>：発症していない牛（採材前14日以内に抗菌薬を使っていない）。各日齢5本</li>
+<li><b>橙</b>：発症した牛（初診で治療歴なし）。緑の牛が5頭に届かない日齢で使う。各日齢2本。緑と橙の合計を頭数に数える</li>
+<li><b>赤</b>：発症して治療している牛で、原因病原体を調べたいとき（Multiplex RT-qPCR）。日齢の区分なし・3本。<span class="r">頭数に数えない</span></li>
+<li><b>白カード</b>：0〜45日齢で、NPSの牛が5頭に届かないときに胸囲だけ測る牛。NPSは採らない。撮影したら破棄</li>
+<li>大型農場で牛舎ごとに病気の傾向の違いを感じている場合は、獣医師の判断で追加。スモール導入などで、導入後〜45日齢が上の区分に収まらない場合は、別に採材。<span class="r">頭数が増える場合は、キットが届く前にセンターへ連絡</span></li></ul></div></details>
+<details><summary>採材・撮影（少しずつでも、1日でまとめても同じ）</summary><div class="b"><ol>
+<li>牛の日齢に合った色・番号のチューブを選び、<b>NPSを採る</b>（下・斜め内側へ入れ、咽頭壁で10回まわして10数える → チューブの中で折る）。<b>番号は印刷済みなので書き込み不要</b></li>
+<li><b>胸囲を測る</b> → 手袋・手を除菌ウェットティッシュで拭く</li>
+<li><b>個体の動画</b>（スマホは縦・1頭1本・30秒前後）：チューブ（白カード）の番号と色 → 胸囲（声）→ Zone名（声）→ 耳標 → 顔 → 横から全体 → 後ろから。発症している牛は症状も声で</li>
+<li>採ったチューブは、<b>スワブごと立てたまま冷凍庫へ</b>（家庭用冷凍庫でOK）</li>
+<li>時間のあるときに：<b>Zoneの撮影</b>（スマホは横・1Zone 1本・止めずに。Zoneカード → Zone全体（消毒槽、水槽・水桶に寄る）→ ＋α）、<b>従業員動線</b>（1本）、<b>温湿度計の表示</b>を映す</li></ol></div></details>
+<details><summary>終わりにする（獣医師が判断）</summary><div class="b"><ul>
+<li>NPS（緑・橙）は、目標15頭（各日齢5頭）→ 届かなければ目安8頭以上 → どうしてもむずかしければ最低5頭</li>
+<li>それでも届かないときは、期限が来たら集まった分で発送OK（センターにメールで一言）</li></ul></div></details>
+<details><summary>発送とアップロード</summary><div class="b"><ul>
+<li><b>サンプル</b>：凍ったチューブを立てたまま保冷袋（アルミ製）に入れ、同梱の発送表（宛先・品名「チューブ（生理食塩水入り）」記入済み）を貼って<b>冷凍便</b>で発送。発送したらセンターにメール</li>
+<li><b>アップロード</b>（後日まとめてOK。Wi-Fiなどで）：個体の動画は「2. 個体撮影」の牛の日齢のフォルダ（赤の牛・白カードの牛も）、Zone・従業員動線の動画は「3. Zone」、聞き取りシートは「4. 聞き取りシート」</li>
+<li>スマホからそのままアップロードできます。センターで確認できたら返信するので、そのあとスマホの動画は削除してOK</li></ul></div></details>
+<details><summary>結果</summary><div class="b"><ul>
+<li>１か月以内に、共有フォルダの「5. センターフィードバック」に入ります（獣医師向けの「SeF生データ」と、農家さん向けの「SeFレポート」）</li>
+<li>問題が見えたところは、Add-on解析で深く調べられます（センターへメールで相談）</li></ul></div></details>
+</div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section><section class="pg-sec" id="s-open"><div class="pg-fig" id="xo_open"><div class="w"><details><summary>データのオープン化（オープンサイエンス）について</summary><div class="b">
 <p>実施いたしましたプロファイルデータにつきましては、個々の農家様への貢献はもちろんのこと、ひいては<b>日本の畜産全体の技術向上と発展に寄与するため</b>、公共の財産として活用させていただきたいと考えております。</p>
 <p>具体的には、<b>農場や個体に関わるプライバシー情報は厳格に保護（匿名化）した上で</b>、データをオープン化し、業界全体の研究開発を加速させるために役立てさせていただきます。</p>
 <p>ご協力いただいた皆様には、詳細な解析結果をお返しいたします。これらは皆様自身の貴重な知財ですので、<b>今後のご研究や農場経営の改善などに、どうぞ自由にご活用ください</b>。</p>
-</div></details></div></div><a class="pg-back" href="#s-apply">▲ 上にもどる</a></section>
+</div></details></div></div><a class="pg-back" href="#s-fig2k">▲ 流れにもどる</a></section>
 <p class="pg-foot">© BRDC Frontiers プロファイルセンター</p>
 </body></html>

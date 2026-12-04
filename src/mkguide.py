@@ -9,10 +9,11 @@ body{background:#fff!important}
 .pg-top{padding:14px 16px!important}
 *{animation:none!important;transition:none!important}
 a{color:inherit!important;text-decoration:none!important}
+#s-apply,#s-open{display:none!important}
 '''
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':1100,'height':1400})
-    pg.goto('file://'+os.path.abspath('k-shiki.html')); pg.wait_for_timeout(800)
+    pg.goto('file://'+os.path.abspath('index.html')); pg.wait_for_timeout(800)
     pg.add_style_tag(content=css)
-    pg.pdf(path=sys.argv[1],format='A4',print_background=True,scale=0.66,margin={'top':'8mm','bottom':'8mm','left':'7mm','right':'7mm'},display_header_footer=True,header_template='<span></span>',footer_template='<div style="font-size:8px;width:100%;text-align:center;color:#888">蓄積型（K式）実施ガイド　<span class="pageNumber"></span>/<span class="totalPages"></span>　BRDC Frontiers</div>')
+    pg.pdf(path=sys.argv[1],format='A4',print_background=True,scale=0.66,margin={'top':'8mm','bottom':'8mm','left':'7mm','right':'7mm'},display_header_footer=True,header_template='<span></span>',footer_template='<div style="font-size:8px;width:100%;text-align:center;color:#888">K式 実施ガイド　<span class="pageNumber"></span>/<span class="totalPages"></span>　BRDC Frontiers</div>')
     b.close()

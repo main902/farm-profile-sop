@@ -1,8 +1,15 @@
 # ビルド元（説明ページの生成スクリプト）
 
-- `pages.py` … index.html / odan.html / k-shiki.html を生成（`python3 pages.py` → `../site/` に出力されるので、リポジトリ直下へコピー）
+- `pages.py` … index.html（K式の実施SOP。1ページに統合）と、odan.html / k-shiki.html（index.html への転送ページ）を生成（`python3 pages.py` → `../site/` に出力されるので、リポジトリ直下へコピー）
 - `fig*.html`, `g*.html`, `p*.html`, `haichi.html`, `o/*.html` … 各図・各セクションの元HTML（PC幅1000px基準）
 - `m/*.css` … スマホ（960px以下）用の上書きCSS（図ごと）
 - `pg.css`, `pgm.css`, `base.css` … ページ共通CSS
 - 出力先ディレクトリ `../site/` と `../site/docs`（PDF）, `../site/img` を用意してから実行
 - 表記ルール：正式名「診療・農場フロー蓄積型パッケージ（K式）」はK式ページ題名のみ。目次のフロー箱・カードは「診療・農場フロー／蓄積型（K式）」2行。それ以外は「蓄積型（K式）」。フォームの選択肢は「K式」。
+
+## 2026-12-04 改訂：K式に一本化（横断式を融合）
+- 農場プロファイルはK式だけで実施。index.html 1ページに「2つの進め方（少しずつ／1日でまとめて）」として横断式を取り込んだ。odan.html・k-shiki.html は index.html への転送（odan は #s-ways へ）。
+- 日齢区分は横断式・レポートv0.8にそろえて 0〜45／46〜90／91〜135日齢、各5頭（計15頭）。チューブは 緑15（各5）・橙6（各2）・赤3、白カード5（0〜45日齢の胸囲だけ）。
+- 横断式から取り込んだもの：1日でまとめる段取り（実施日を1週間以上先にメール、キットは実施3日前まで）、YouTube実践ガイド動画（o_kvideo、K式とのちがいを注記）、詳細SOP（o_kdetail）、糞便解析・従業員動線・CO2センサー付き温湿度計（o_kmail・o_kfarm・fig4）。
+- 使わなくなった元ファイル：g2、o_choose、o_routes、o_flow、o_cows、o_day、o_kit、o_mail、o_after、o_detail、haichi（履歴として残す）。
+- 表記：ページ題名は「農場プロファイル実施SOP」＋副題「診療・農場フロー蓄積型パッケージ（K式）」。フロー図・カードの表記はこれまでどおり。
