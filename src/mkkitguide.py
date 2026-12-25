@@ -11,7 +11,8 @@ body{background:#fff!important}
 .pg-top{padding:14px 16px!important}
 #s-fig4{zoom:.92}
 *{animation:none!important;transition:none!important}
-a{color:inherit!important;text-decoration:none!important}
+a{text-decoration:none!important}
+a:not(.go):not(.dl){color:inherit!important}
 .kitnote{max-width:1040px;margin:10px auto 0;border:2px solid #3f6b45;background:#e8f0e7;border-radius:12px;padding:10px 16px;font-size:17px;line-height:1.6}
 '''+''.join('#%s{display:none!important}'%h for h in HIDE)
 js='''()=>{
