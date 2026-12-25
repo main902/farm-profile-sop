@@ -69,38 +69,52 @@ details.more>div{padding:0 14px 8px}
 .cl .sign{display:flex;gap:10mm;margin-top:6mm;font-size:3.6mm}
 .cl .sign span{flex:1;border-bottom:.3mm solid #000;padding-bottom:1mm}
 
-.zsheet{width:210mm;height:297mm;page-break-after:always}
-.zc{width:210mm;height:148.5mm;padding:9mm 12mm 8mm;border-bottom:.3mm dashed #999;font-family:"Noto Sans JP","Noto Sans CJK JP",sans-serif;color:#000;position:relative}
+.lab .band.fb{font-size:4mm;letter-spacing:0}
+
+.zsheet{width:210mm;height:297mm;page-break-after:always;overflow:hidden}
+.zsheet:last-child{page-break-after:auto}
+.zc{width:210mm;height:148.5mm;padding:9mm 12mm 7mm;border-bottom:.3mm dashed #999;font-family:"Noto Sans JP","Noto Sans CJK JP",sans-serif;color:#000;position:relative;overflow:hidden;line-height:1.4}
 .zc:last-child{border-bottom:0}
-.zc .zh{display:flex;justify-content:space-between;align-items:flex-start;gap:6mm}
-.zc .zname{font-size:17mm;font-weight:900;line-height:1.05;border:1mm solid #000;border-radius:3mm;padding:2mm 5mm;max-width:118mm;word-break:keep-all}
-.zc .zr{font-size:4mm;line-height:1.45;text-align:right}
-.zc .zr b{font-size:4.6mm}
-.zc .zf{font-size:4.6mm;font-weight:900;margin-top:2mm}
-.zc .zm{margin-top:5mm;font-size:5mm;font-weight:900}
-.zc .zrow{display:flex;align-items:center;gap:3mm;margin-top:2.5mm;font-size:5.6mm;font-weight:900}
-.zc .zrow i{display:inline-block;width:28mm;height:10mm;border-bottom:.5mm solid #000;font-style:normal}
-.zc .zshot{margin-top:5mm;display:grid;grid-template-columns:1fr 1.6fr 1.4fr;gap:3mm;font-size:3.7mm;line-height:1.4}
-.zc .zshot div{border:.4mm solid #000;border-radius:2mm;padding:2mm 2.5mm}
-.zc .zshot b{display:block;font-size:4.6mm}
-.zc .zshot b span{display:inline-block;width:6mm;height:6mm;border-radius:50%;background:#000;color:#fff;text-align:center;line-height:6mm;font-size:4mm;margin-right:1.5mm}
+.zc .zh{display:flex;justify-content:space-between;align-items:center;gap:6mm}
+.zc .zname{font-weight:900;line-height:1.1;border:1mm solid #000;border-radius:3mm;padding:2mm 5mm;white-space:nowrap}
+.zc .zf{font-size:5mm;font-weight:900;text-align:right}
+.zc .zi{display:flex;gap:4mm;margin-top:4mm}
+.zc .zi div{flex:1;border:.4mm solid #000;border-radius:2mm;padding:1mm 3mm;font-size:5mm;font-weight:900}
+.zc .zi small{display:block;font-size:3.2mm;font-weight:400}
+.zc .zp{margin-top:4mm;border:1mm solid #000;border-radius:3mm;padding:2.5mm 6mm 4mm}
+.zc .zp b{display:block;font-size:7mm}
+.zc .zp small{font-size:4.2mm}
+.zc .zrow{display:flex;align-items:flex-end;gap:3mm;margin-top:8mm;font-size:8mm;font-weight:900;line-height:1.1;white-space:nowrap}
+.zc .zrow i{display:inline-block;width:33mm;border-bottom:.7mm solid #000}
+.zc .zrow i.n{width:24mm}
+.zc .zflow{display:grid;grid-template-columns:1fr 1fr;gap:1.5mm 5mm;margin-top:3.5mm;font-size:4.4mm;line-height:1.35}
+.zc .zflow div{display:flex;gap:2mm}
+.zc .zflow p{margin:0}
+.zc .zflow span{flex:none;width:6.4mm;height:6.4mm;line-height:6.4mm;border-radius:50%;background:#000;color:#fff;text-align:center;font-weight:900;font-size:4.2mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.zc .zbt{display:flex;justify-content:space-between;align-items:baseline;font-size:7mm;font-weight:900}
+.zc .zbt small{font-size:4.4mm}
+.zc .zlist{display:grid;grid-template-columns:1fr 1fr;gap:3mm;margin-top:3mm}
+.zc .zlist div{border:.5mm solid #000;border-radius:2mm;padding:2mm 3.5mm;font-size:4.5mm}
+.zc .zlist b{display:block;font-size:5.6mm}
+.zc .zlist .wide{grid-column:1/3}
 </style>
 </head>
 <body>
 <div class="screen">
 <header class="top"><h1>K式キット作成SOP（センター用）</h1><p>採材キット（1農場1コンテナ）を作って発送するまで。ラベル・Zoneカード・梱包チェックリストはこのページから印刷します。</p></header>
-<nav class="nav"><a href="#s1">1 全体の流れ</a><a href="#s2">2 番号のルール</a><a href="#s3">3 ラベル印刷</a><a href="#s4">4 チューブ準備</a><a href="#s4b">4.5 Zoneカードなど</a><a href="#s5">5 梱包チェック</a><a href="#s6">6 発送</a></nav>
+<nav class="nav"><a href="#s1">1 全体の流れ</a><a href="#s2">2 番号のルール</a><a href="#s3">3 ラベル印刷</a><a href="#s4">4 チューブ準備</a><a href="#s4b">4.5 Zoneカードなど</a><a href="#s5">5 梱包チェック</a><a href="#s6">6 発送</a><a href="#s7">7 耳標の番号の確認</a></nav>
 
 <section class="sec" id="s1"><h2>1. 全体の流れ（1農場あたり）</h2>
 <ol class="steps">
 <li><b>Zone登録が終わった農場</b>に農場コードをつけ、台帳に書く（例：<code>K27-001</code>）</li>
-<li><b>ラベルを印刷</b>（「3」）：チューブ24枚＋コンテナ用・保冷袋用を1シートに</li>
-<li><b>チューブを準備</b>（「4」）：ラベルを貼り、生理食塩水4 mL（緑15・橙6・赤3）。糞便用チューブ5本も用意</li>
+<li><b>ラベルを印刷</b>（「3」）：チューブ24枚＋コンテナ用・保冷袋用を1シートに。糞便用10枚は別のシートに</li>
+<li><b>チューブを準備</b>（「4」）：ラベルを貼り、生理食塩水4 mL（緑15・橙6・赤3）。糞便用チューブ10本（健常便F・下痢便D 各5）も用意</li>
 <li><b>Zoneカード・期限札・キット同梱ガイドを印刷</b>（「4.5」）</li>
 <li><b>2人で梱包チェック</b>（「5」）</li>
 <li><b>常温便で発送</b>し、台帳に書いて獣医師にメール（「6」）</li>
 </ol>
 <div class="ways"><div><b>🩺 少しずつ（蓄積）の農場</b>Zone登録が済んだら発送。期限は届いてから約1か月</div><div><b>📅 1日でまとめる農場</b>実施日の3日前までに届くように発送。期限札は実施日のあとの日付に</div></div>
+<p class="small">検体と動画が届いたあとの、耳標の番号の確かめ方は「7」。</p>
 <p class="small">ラベルは冷凍前に24時間以上おく（のりをなじませる）。まとめて作り置きしてよい。</p>
 </section>
 
@@ -111,13 +125,14 @@ details.more>div{padding:0 14px 8px}
 <tr><td><span class="chip cg">G 緑</span></td><td>発症していない牛</td><td>G01〜G05</td><td>G06〜G10</td><td>G11〜G15</td><td>15</td></tr>
 <tr><td><span class="chip co">O 橙</span></td><td>発症した牛（初診・治療歴なし）</td><td>O01〜O02</td><td>O03〜O04</td><td>O05〜O06</td><td>6</td></tr>
 <tr><td><span class="chip cr">R 赤</span></td><td>発症して治療している牛（頭数に数えない）</td><td colspan="3">日齢の区分なし（R01〜R03）</td><td>3</td></tr>
-<tr><td>糞便</td><td>NPSを採った牛から（獣医師の判断）</td><td colspan="3">25 mL遠沈管・空（番号ラベルなし）</td><td>5</td></tr>
+<tr><td><span class="chip" style="background:#7f6248">F 健常便</span></td><td>NPSのためにつないだ牛が、つないでいる間に便をしたとき</td><td colspan="3">日齢の区分なし（F01〜F05）。スプーン付きチューブ（サンプラテック S-25C）・空</td><td>5</td></tr>
+<tr><td><span class="chip" style="background:#4b5f8a">D 下痢便</span></td><td>下痢の原因を調べたい牛（直腸から）</td><td colspan="3">日齢の区分なし（D01〜D05）。25 mL遠沈管・空</td><td>5</td></tr>
 </table>
-<div class="note">キャップの色とラベルの記号（G・O・R）が必ず一致するように貼る。ラベルの左の帯にも色名が入るので、貼ったあとに<b>キャップの色と帯の文字</b>を照合する。</div>
+<div class="note">キャップの色とラベルの記号（G・O・R）が必ず一致するように貼る。糞便用は、<b>スプーン付きがF、25 mL遠沈管がD</b>。ラベルの左の帯にも色名が入るので、貼ったあとに<b>キャップの色と帯の文字</b>を照合する。</div>
 </section>
 
 <section class="sec" id="s3"><h2>3. 番号ラベルの印刷</h2>
-<p>用紙：<b>エーワン 31375</b>（レーザープリンタ専用・マット紙・耐水、53.3×25.4 mm、3列×10段＝30面）。1農場1シート：チューブ24枚＋コンテナ用1＋保冷袋用1＋予備4（空白）。</p>
+<p>用紙：<b>エーワン 31375</b>（レーザープリンタ専用・マット紙・耐水、53.3×25.4 mm、3列×10段＝30面）。1農場1シート：チューブ24枚＋コンテナ用1＋保冷袋用1＋予備4（空白）。<b>糞便用は別のシート</b>：1農場10枚（F01〜F05・D01〜D05）、1シートに3農場分。</p>
 <div class="form">
 <div><label>農場コード（1行に1農場。複数可）</label><textarea id="codes" rows="3">K27-001</textarea></div>
 <div><label>農場名（農場コードと同じ順。保冷袋・コンテナ用）</label><textarea id="names" rows="3">○○牧場</textarea></div>
@@ -127,7 +142,7 @@ details.more>div{padding:0 14px 8px}
 <div><label>列のすき間（mm）</label><input id="gx" type="number" step="0.1" value="2.5"></div>
 <div><label>段のすき間（mm）</label><input id="gy" type="number" step="0.1" value="0"></div>
 </div>
-<div class="btns"><button onclick="printLabels(false)">🖨 ラベルを印刷</button><button class="sub" onclick="printLabels(true)">位置合わせ用（枠線つき・普通紙に）</button></div>
+<div class="btns"><button onclick="printLabels(false)">🖨 ラベルを印刷</button><button onclick="printFecal()">🖨 糞便用ラベルを印刷</button><button class="sub" onclick="printLabels(true)">位置合わせ用（枠線つき・普通紙に）</button></div>
 <div class="warn">インクジェットでは印刷しない（31375はレーザー専用。にじんで番号が読めなくなる）。</div>
 <details class="more"><summary>印刷の手順・位置合わせ（はじめての人は開く）</summary><div><ol class="steps">
 <li><b>最初の1回だけ位置合わせ</b>：「位置合わせ用」を<b>普通紙</b>に印刷し、ラベル用紙と重ねて光にすかし、枠とラベルのずれを確認。ずれていたら余白の数字を直す（右にずれる→左の余白を減らす、下にずれる→上の余白を減らす）。決まった数字は台帳にメモ。</li>
@@ -144,25 +159,25 @@ details.more>div{padding:0 14px 8px}
 <li>キャップの色と、ラベルの帯の色名・記号を照合（G＝緑、O＝橙、R＝赤）。</li>
 <li>生理食塩水を <b>4 mL</b> 入れ、キャップを固く閉める（ラベルを濡らしたら拭く）。</li>
 <li>色ごと・日齢区分ごとに小袋（チャック袋）に分ける：緑3袋（0〜45／46〜90／91〜135）、橙3袋、赤1袋。袋に区分を油性ペンで書く。</li>
-<li><b>糞便用チューブ</b>（25 mL遠沈管・空）5本を小袋1つにまとめる。</li>
+<li><b>糞便用チューブ</b>：健常便用（スプーン付き）5本にF、下痢便用（25 mL遠沈管）5本にDのラベルを貼る。<b>Dは、ラベルの下の端を15 mLの目盛りに合わせる</b>（「ラベルの下の端まで」が量の目印になる）。どちらも中は空のまま、FとDを別の小袋に入れる。</li>
 <li><b>CO2センサー付き温湿度計</b>：電池を入れ、上のボタンで表示が出ることを確かめる。</li>
 <li>冷凍しないで保管（キットは常温で送る）。冷凍に耐えることは確認済みだが、貼ってから24時間はおく。</li>
 </ol>
 </section>
 
 <section class="sec" id="s4b"><h2>4.5 Zoneカード・期限札・同梱ガイドの印刷</h2>
-<p>A5サイズ・A4に2枚（真ん中で切る）。<b>Zoneの数だけ</b>作り、台帳のZone名と同じにする。カードには、撮影前にCO2センサーを置いてボタンを押すこと、途中で寄るところ（消毒槽・水槽・水桶・換気扇）が入ります。</p>
-<details class="more"><summary>用紙と印刷のしかた</summary><div><p>用紙：<b>オキナ プロジェクト耐水用紙 PW3045（A4）</b>。インクジェット（顔料インク推奨）で印刷。ラミネートはしない。最初の1枚で、油性マジックの書き味と、水をつけてにじまないかを確認。</p></div></details>
+<p>A5サイズ・A4に2枚（真ん中で切る）・<b>両面</b>。<b>Zoneの数だけ</b>作り、台帳のZone名と同じにする。おもてにZoneの情報と牛房の記入欄、うらに撮るものの一覧が入ります。</p>
+<details class="more"><summary>用紙と印刷のしかた</summary><div><p>用紙：<b>オキナ プロジェクト耐水用紙 PW3045（A4）</b>。インクジェット（顔料インク推奨）で、<b>両面・長辺とじ・倍率100%</b>で印刷。ラミネートはしない。最初の1枚で、油性マジックの書き味と、水をつけてにじまないかを確認。</p></div></details>
 <div class="form">
 <div><label>農場コード</label><input id="zcode" value="K27-001"></div>
 <div><label>農場名</label><input id="zname" value="○○牧場"></div>
-<div><label>Zone（1行に1つ。「Z番号 名前」）</label><textarea id="zones" rows="5">Z1 分娩房
-Z2 分娩前の母牛
-Z3 ハッチ
-Z4 ロボット
-Z5 離乳後・群飼い</textarea></div>
+<div style="grid-column:1/-1"><label>Zone（1行に1つ。「Z番号 名前｜牛舎番号｜牛の段階｜飼い方」）</label><textarea id="zones" rows="5">Z1 分娩房｜牛舎 5｜母牛｜群飼育
+Z2 分娩前の母牛｜牛舎 6｜母牛｜群飼育
+Z3 ハッチ｜牛舎 8｜哺乳① 生後すぐ｜カーフハッチ
+Z4 ロボット｜牛舎 8｜哺乳② ロボット等｜群飼育
+Z5 離乳後・群飼い｜牛舎 7｜育成③ 離乳後｜群飼育</textarea></div>
 </div>
-<div class="btns"><button onclick="printZone()">🖨 Zoneカードを印刷</button><a href="../K式_キット同梱ガイド_A4.pdf" target="_blank" rel="noopener" style="display:inline-block;border:2px solid var(--k);color:var(--k);border-radius:999px;padding:6px 16px;font-weight:900;text-decoration:none">📄 キット同梱ガイド（A4・8ページ）</a></div>
+<div class="btns"><button onclick="printZone()">🖨 Zoneカードを印刷</button><a href="../K式_キット同梱ガイド_A4.pdf" target="_blank" rel="noopener" style="display:inline-block;border:2px solid var(--k);color:var(--k);border-radius:999px;padding:6px 16px;font-weight:900;text-decoration:none">📄 キット同梱ガイド（A4・9ページ）</a></div>
 <p class="small">期限札「◯月◯日まで」も1枚入れる（1日でまとめる農場は、実施日のあとの日付）。</p>
 </section>
 
@@ -176,9 +191,21 @@ Z5 離乳後・群飼い</textarea></div>
 <ol class="steps">
 <li>コンテナのふたに「コンテナ用ラベル」（農場名・農場コード・期限）を貼る。</li>
 <li>常温便で発送。返送用の<b>発送表</b>（冷凍便の着払伝票。宛先・品名「チューブ（生理食塩水入り）」記入済み）と<b>保冷袋（アルミ製）</b>を入れたか確認。</li>
-<li>台帳に：発送日、期限日（1日でまとめる農場は実施日も）、チューブ番号の範囲（例 K27-001-G01〜R03）、担当者。</li>
+<li>台帳に：発送日、期限日（1日でまとめる農場は実施日も）、チューブ番号の範囲（例 K27-001-G01〜R03、F01〜F05、D01〜D05）、担当者。</li>
 <li>獣医師にメール：発送したこと、期限、共有フォルダのアドレス、説明ページ（<a href="../index.html">農場プロファイル実施SOP（K式）</a>）。</li>
 </ol>
+</section>
+<section class="sec" id="s7"><h2>7. 検体と動画が届いたら：耳標の番号から、日齢・性別・品種を確かめる</h2>
+<ol class="steps">
+<li>動画から耳標の<b>10桁の番号</b>を読み、解析ファイルの「10桁」の列に入れる。</li>
+<li><b>読み違いを調べる</b>：下の式を空いている列に入れておく。「番号を確認」と出たら、動画を見直す。</li>
+<li><a href="https://www.id.nlbc.go.jp/" target="_blank" rel="noopener">牛の個体識別情報検索サービス</a>で検索し、生年月日・性別・品種を入れる。</li>
+<li><b>検索に出ない牛</b>は、備考に「未登録・◯月◯日に検索」と書き、<b>1〜2週間後</b>と<b>レポートを作る直前</b>にもう一度検索する（出生の届出がまだ登録されていないことがある）。</li>
+<li><b>それでも出ない牛だけ</b>、番号と、動画の顔の画像を付けて、先生か農場に聞く。性別は後ろからの映像、品種は毛色と聞き取りシートで見当を付けておき、確認だけしてもらう。</li>
+<li><b>耳標がない牛</b>は、動画の声（生年月日・性別・品種）から入れる。声が入っていなければ、先生か農場に聞く。</li>
+</ol>
+<details class="more" open><summary>読み違いを調べる式（番号が D4 のセルにあるとき）</summary><div><p><code style="display:block;white-space:pre-wrap;word-break:break-all;background:#f3f6f4;border:1px solid var(--line);border-radius:8px;padding:8px 10px;user-select:all">=IF(D4="","",IF(MOD(SUMPRODUCT(VALUE(MID(TEXT(D4,"0000000000"),{1,3,5,7,9},1)))*3+SUMPRODUCT(VALUE(MID(TEXT(D4,"0000000000"),{2,4,6,8,10},1))),10)=0,"OK","番号を確認"))</code></p>
+<p class="small">10桁目が、前の9桁から計算で決まる確認用の数字であることを使う。1桁の読み違いは必ず見つかる。隣り合う2桁の入れ替わりは、見つからないことがある。「OK」は番号の形が正しいという意味で、その牛の番号だという確認ではない。</p></div></details>
 </section>
 <p class="small" style="max-width:1000px;margin:0 auto 30px;padding:0 16px">センター内部用のページです（説明サイトの目次からはリンクしていません）。物品と購入先はNotion「K式キット 物品と購入先」を参照。</p>
 </div>
@@ -191,19 +218,21 @@ function add(c,from,to,age,ageS){for(let i=from;i<=to;i++)TUBES.push({c,n:c+Stri
 add('G',1,5,'0〜45日齢','発症なし');add('G',6,10,'46〜90日齢','発症なし');add('G',11,15,'91〜135日齢','発症なし');
 add('O',1,2,'0〜45日齢','発症・初診');add('O',3,4,'46〜90日齢','発症・初診');add('O',5,6,'91〜135日齢','発症・初診');
 add('R',1,3,'日齢区分なし','治療中');
-const COL={G:['#2e7d32','緑'],O:['#e07b00','橙'],R:['#c62828','赤']};
+const COL={G:['#2e7d32','緑'],O:['#e07b00','橙'],R:['#c62828','赤'],F:['#7f6248','健常便'],D:['#4b5f8a','下痢便']};
+const FECAL=[];
+for(const [c,a,s] of [['F','健常便','山盛り2杯'],['D','下痢便','下の端まで']])for(let i=1;i<=5;i++)FECAL.push({c,n:c+String(i).padStart(2,'0'),age:a,ageS:s});
 const ITEMS=[
  ['コンテナ（NCボックス #25）','1','ふたにコンテナ用ラベル'],
  ['期限札「◯月◯日まで」','1','1日でまとめる農場は実施日のあと'],
  ['NPS採取用チューブ 緑（G01〜G15）','15','日齢区分で3袋'],
  ['NPS採取用チューブ 橙（O01〜O06）','6','日齢区分で3袋'],
  ['NPS採取用チューブ 赤（R01〜R03）','3','1袋'],
- ['糞便用チューブ（25 mL遠沈管・空）','5','小袋1つ'],
+ ['健常便用チューブ（スプーン付き・空。F01〜F05）','5','小袋1つ'],
+ ['下痢便用チューブ（25 mL遠沈管・空。D01〜D05）','5','小袋1つ'],
  ['スワブ メンティップ 1P3005','30本（1箱）',''],
  ['除菌ウェットティッシュ','1',''],
  ['胸囲用メジャー','1',''],
- ['Zoneカード（耐水紙）','Zone数','台帳のZone数と照合'],
- ['養生テープ','1',''],
+ ['Zoneカード（耐水紙・両面）','Zone数','台帳のZone数と照合'],
  ['油性マジック（マッキーノック細字）','1',''],
  ['牛房サイズ測定用メジャー（5.5 m）','1',''],
  ['CO2センサー付き温湿度計','1','電池・表示を確認'],
@@ -211,7 +240,7 @@ const ITEMS=[
  ['保冷剤','2',''],
  ['発送表（冷凍便の着払伝票・宛先と品名記入済み）','1',''],
  ['バインダー＋農場聞き取りシート（A4表裏）','1',''],
- ['キット同梱ガイド（A4・全8ページ）','1','片面・カラー推奨'],
+ ['キット同梱ガイド（A4・全9ページ）','1','片面・カラー推奨'],
 ];
 const v=id=>document.getElementById(id).value;
 function farms(){const c=v('codes').split('\n').map(s=>s.trim()).filter(Boolean);const n=v('names').split('\n').map(s=>s.trim());return c.map((code,i)=>({code,name:n[i]||''}));}
@@ -222,7 +251,7 @@ function sheet(f,cal){
   const cells=[];
   TUBES.forEach(t=>cells.push(`<div class="band" style="background:${COL[t.c][0]}">${COL[t.c][1]}</div><div class="id">${t.n}</div><div class="age">${t.age}<small>${t.ageS}</small></div><div class="farm">${esc(f.code)}</div><div class="org">BRDC Frontiers</div>`));
   cells.push(`<b>${esc(f.name)}</b><span>${esc(f.code)}　K式キット</span><span>期限：${esc(v('due'))}</span>`);
-  cells.push(`<b>${esc(f.name)}</b><span>${esc(f.code)}　NPSチューブ（冷凍）</span><span>採材日：　　　　　</span>`);
+  cells.push(`<b>${esc(f.name)}</b><span>${esc(f.code)}　検体チューブ（冷凍）</span><span>採材日：　　　　　</span>`);
   for(let i=0;i<30;i++){
     const r=Math.floor(i/3),c=i%3;
     const top=mt+r*(25.4+gy),left=ml+c*(53.3+gx);
@@ -233,30 +262,42 @@ function sheet(f,cal){
   return h+'</div>';
 }
 function printLabels(cal){document.getElementById('print').innerHTML=farms().map(f=>sheet(f,cal)).join('');window.print();}
+function printFecal(){
+  const mt=+v('mt'),ml=+v('ml'),gx=+v('gx'),gy=+v('gy');const cells=[];
+  farms().forEach(f=>FECAL.forEach(t=>cells.push(`<div class="band fb" style="background:${COL[t.c][0]}">${COL[t.c][1]}</div><div class="id">${t.n}</div><div class="age">${t.age}<small>${t.ageS}</small></div><div class="farm">${esc(f.code)}</div><div class="org">BRDC Frontiers</div>`)));
+  let h='';
+  for(let p=0;p<cells.length;p+=30){h+='<div class="sheet">';
+    cells.slice(p,p+30).forEach((c,i)=>{const r=Math.floor(i/3),k=i%3;h+=`<div class="lab" style="top:${mt+r*(25.4+gy)}mm;left:${ml+k*(53.3+gx)}mm">${c}</div>`;});
+    h+='</div>';}
+  document.getElementById('print').innerHTML=h;window.print();
+}
 function checklist(f){
   let rows=ITEMS.map(it=>`<tr><td class="box">□</td><td class="box">□</td><td>${it[0]}</td><td>${it[1]}</td><td>${it[2]}</td></tr>`).join('');
   return `<div class="cl"><h1>K式キット 梱包チェックリスト</h1>
   <p>農場コード：<b>${esc(f.code)}</b>　　農場名：<b>${esc(f.name)}</b>　　期限：<b>${esc(v('due'))}</b></p>
   <table><tr><th>詰めた</th><th>確認</th><th>物品</th><th>数</th><th>メモ</th></tr>${rows}</table>
-  <p style="margin-top:4mm">□ チューブのキャップの色とラベルの帯（G緑・O橙・R赤）がすべて一致　□ ラベルの農場コードがこの農場　□ 生理食塩水4 mL・キャップ固く</p>
+  <p style="margin-top:4mm">□ チューブのキャップの色とラベルの帯（G緑・O橙・R赤）がすべて一致　□ 糞便用：Fはスプーン付き、Dは25 mL遠沈管でラベルの下の端が15 mL　□ ラベルの農場コードがこの農場　□ 生理食塩水4 mL・キャップ固く</p>
   <div class="sign"><span>詰めた人：</span><span>確認した人：</span><span>発送日：</span></div></div>`;
 }
 
-function zcard(code,name,z){
+function zcard(code,name,line){
+  const [z,barn,stage,house]=line.split(/[｜|]/).map(t=>t.trim());
   const m=z.match(/^(Z\d+)\s*(.*)$/i);const zz=m?m[1].toUpperCase()+'　'+m[2]:z;
-  return `<div class="zc"><div class="zh"><div><div class="zname" style="font-size:${zz.length>8?12:17}mm">${esc(zz)}</div><div class="zf">${esc(name)}（${esc(code)}）</div></div>
-  <div class="zr"><b>Zoneカード</b><br>スマホは<b>横</b>・1 Zone 1本<br><b>止めずに</b>続けて撮る</div></div>
-  <div class="zm">牛房サイズ（代表1〜2か所を測って、マジックで書く）</div>
-  <div class="zrow">牛房A　縦<i></i>m　×　横<i></i>m</div>
-  <div class="zrow">牛房B　縦<i></i>m　×　横<i></i>m</div>
-  <div class="zm">撮影の前に：CO2センサーをZoneに置き、上のボタンを押す</div>
-  <div class="zshot"><div><b><span>1</span>このカード</b>牛房サイズが読めるように</div>
-  <div><b><span>2</span>Zone全体</b>Zoneの中を移動しながら、すべての牛が映るように。途中で<b style="display:inline;font-size:3.9mm">消毒槽、水槽・水桶、換気扇</b>に寄る</div>
-  <div><b><span>3</span>＋α（あれば）</b>哺乳牛Zone：哺乳具・流し場<br>ロボットZone：哺乳ロボットのライン<br>別の建物なら、止めずに歩いて移動</div></div></div>`;
+  return `<div class="zc"><div class="zh"><div class="zname" style="font-size:${zz.length>10?9:13}mm">${esc(zz)}</div><div class="zf">${esc(name)}<br>${esc(code)}</div></div>
+  <div class="zi"><div><small>牛舎番号</small>${esc(barn||'')}&nbsp;</div><div><small>牛の段階</small>${esc(stage||'')}&nbsp;</div><div><small>飼い方</small>${esc(house||'')}&nbsp;</div></div>
+  <div class="zp"><b>いちばん混んでいる牛房</b><small>1か所だけ。マジックで書く（1頭ずつの飼い方なら1頭）</small><div class="zrow">縦<i></i>m　×　横<i></i>m　　<i class="n"></i>頭</div></div>
+  <div class="zflow"><div><span>1</span><p>上の牛房の<b>大きさを測り、頭数を数えて</b>書く</p></div><div><span>3</span><p>録画を始め、<b>この面</b>を写す</p></div><div><span>2</span><p>その牛房の前に<b>CO2センサー</b>を置き、上のボタンを押す</p></div><div><span>4</span><p>止めずに、<b>うらの面のもの</b>を撮りやすい順に写す</p></div></div></div>`;
 }
+const ZBACK=`<div class="zc"><div class="zbt">撮るもの（順番は自由）<small>スマホは横・1 Zone 1本・止めずに</small></div><div class="zlist">
+  <div><b>CO2センサーの画面</b>数字が読めるように</div><div><b>おもてに書いた牛房に寄る</b>床（敷料）、柵・壁、餌箱、水桶</div>
+  <div><b>Zone全体</b>すべての牛。換気扇、窓のシート、防鳥ネット</div><div><b>入口</b>消毒槽、長靴洗い場</div>
+  <div><b>通路と道具</b>一輪車、掃除道具など</div><div><b>哺乳中の牛がいれば</b>乳首などの哺乳具、流し場</div>
+  <div class="wide"><b>哺乳ロボットがあれば</b>ロボットのライン。別の建物なら、止めずに歩いて移動</div></div></div>`;
 function printZone(){
   const code=v('zcode'),name=v('zname');const zs=v('zones').split('\n').map(s=>s.trim()).filter(Boolean);let h='';
-  for(let k=0;k<zs.length;k+=2){h+='<div class="zsheet">'+zcard(code,name,zs[k])+(zs[k+1]?zcard(code,name,zs[k+1]):'')+'</div>';}
+  for(let k=0;k<zs.length;k+=2){const two=!!zs[k+1];
+    h+='<div class="zsheet">'+zcard(code,name,zs[k])+(two?zcard(code,name,zs[k+1]):'')+'</div>';
+    h+='<div class="zsheet">'+ZBACK+(two?ZBACK:'')+'</div>';}
   document.getElementById('print').innerHTML=h;window.print();
 }
 function printChecklist(){document.getElementById('print').innerHTML=farms().map(checklist).join('');window.print();}

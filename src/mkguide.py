@@ -8,7 +8,8 @@ body{background:#fff!important}
 .pg-step{break-after:avoid;page-break-after:avoid;margin-top:14px!important}
 .pg-top{padding:14px 16px!important}
 *{animation:none!important;transition:none!important}
-a{color:inherit!important;text-decoration:none!important}
+a{text-decoration:none!important}
+a:not(.go):not(.dl){color:inherit!important}
 #s-apply,#s-open{display:none!important}
 '''
 with sync_playwright() as p:
